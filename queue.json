@@ -117,6 +117,17 @@
       "id": "ai-24",
       "status": "pending",
       "text": "最严的审查，不一定是最好的审查。\n\n作者让模型审每一个合并请求，一份请求被连续退回三轮，第一轮12条，第二轮10条，第三轮8条，后两轮大多是第一轮的延伸，要好几件事同时发生才会出问题。\n\n后来他把审查分成两级，只有算错钱、丢数据、越权、发错消息、让发布出事故，并且说得出怎么发生的，才挡上线，其余只记下来，最多审两轮。\n\n这是作者在原文里写下的经历，我没有照着跑过一遍。\n\n审查卡三轮，还是两轮就拍板，你选哪一个？"
+    },
+    {
+      "id": "miu-20261130-67",
+      "status": "pending",
+      "text": "笔尖停在纸上，茶已经凉了。\n\n韩国朋友们🇰🇷\n\n好奇问一下，本子只写了半页，字写得慢，手却不想停。\n\n在中国，很多人把日记写在手机备忘录里，纸本子越来越少。\n\n你们还手写日记吗？写在纸上，还是记在手机里？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/2026-11-29-lienkhoai-post34-journal-main.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/2026-11-29-lienkhoai-post34-journal-main.webp",
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/2026-11-29-lienkhoai-post34-journal-variant1.webp",
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/2026-11-29-lienkhoai-post34-journal-variant2.webp"
+      ]
     }
   ]
 }
