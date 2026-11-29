@@ -2,8 +2,14 @@
   "jobs": [
     {
       "id": "miu-test-001",
-      "status": "pending",
+      "status": "done",
       "text": "好奇问一下，冬天早上起床，你们是先喝一杯热水，还是先洗脸？实话就好。"
+    },
+    {
+      "id": "miu-test-002",
+      "status": "pending",
+      "text": "今天中午吃烤龙虾，端上来的时候还在冒热气，上面铺了一层芝士和虾籽，挤点柠檬汁刚刚好。你们先吃虾身还是先吃虾钳？实话就好。",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/miu-test-002-lobster.jpg"
     }
   ]
 }
