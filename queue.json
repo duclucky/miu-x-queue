@@ -137,6 +137,15 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-68-overtime.webp"
       ]
+    },
+    {
+      "id": "miu-20261130-69",
+      "status": "pending",
+      "text": "药房门口，账单贴在玻璃上。\n\n美国朋友们🇺🇸\n\n好奇问一下，在中国，看一次普通的病，挂个号，开点药，花费不会特别吓人。\n\n听说在美国，有保险和没保险，差别很大。\n\n你们选交保险，还是不交？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-69-insurance.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-69-insurance.webp"
+      ]
     }
   ]
 }
