@@ -1,0 +1,46 @@
+{
+  "bannerText": "Muse X Poster: bài đã điền sẵn (đã bỏ tag Binance). Bấm Post trên X để đăng, rồi báo Muse là xong.",
+  "composerButtonPatterns": [
+    "^post$"
+  ],
+  "composerButtonTestIds": [
+    "SideNav_NewTweet_Button"
+  ],
+  "configVersion": 10,
+  "delays": {
+    "fieldRetries": 10,
+    "fieldRetryMs": 500,
+    "waitAfterComposerClick": 1500,
+    "waitAfterFill": 800,
+    "waitAfterImage": 1200,
+    "waitAfterPostClick": 6000,
+    "waitBeforeComposer": 2500,
+    "waitBeforePostClick": 1000
+  },
+  "editorSelectors": [
+    "div[data-testid=\"tweetTextarea_0\"]",
+    "div[contenteditable=\"true\"][aria-label*=\"Post text\" i]",
+    "div[contenteditable=\"true\"]"
+  ],
+  "imageButtonPatterns": [
+    "add photos or video",
+    "media",
+    "image",
+    "photo"
+  ],
+  "imageButtonTestIds": [
+    "uploadImage"
+  ],
+  "minExtensionVersion": "1.9.0",
+  "note": "Muse X Poster v1.9: REMOVED THE WRONG ORBIT POKE (user 2026-11-16 ~13:51, screenshot). The paused extension is X AI: Auto Reply + Smart Scheduler v2.3.0 (id abnianljjegaphncoioigdmojljkfc), a third-party extension on the SAME Chrome as this poster; the Orbit poster runs on ANOTHER Chrome and is never paused. v1.8 sent ORBIT_POLL_NOW to the resumed id, built on the wrong assumption it was Orbit; v1.9 removes the poke entirely. Chrome offers no API for one extension to press another extension’s popup button; the only hooks are enable/disable and external messages the target opts into, and X AI publishes no such API. v1.7 watchdog + postClicked milestone are unchanged.",
+  "pollJitterSeconds": 600,
+  "postButtonPatterns": [
+    "^post$"
+  ],
+  "postButtonTestIds": [
+    "tweetButtonInline",
+    "tweetButton"
+  ],
+  "updated": "2026-11-16T06:52:12Z",
+  "xUrl": "https://x.com/home"
+}
