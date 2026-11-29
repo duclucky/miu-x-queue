@@ -178,6 +178,15 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-72-marriage.webp"
       ]
+    },
+    {
+      "id": "miu-20261130-73",
+      "status": "pending",
+      "text": "地铁站台，风先到了。\n\n纸杯还烫手，我两只手捂着它。\n\n呼出的气是白的，车还没来。\n\n先喝，还是等车？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-73-subway.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-73-subway.webp"
+      ]
     }
   ]
 }
