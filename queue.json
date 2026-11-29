@@ -155,6 +155,11 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-70-nap.webp"
       ]
+    },
+    {
+      "id": "ai-25",
+      "status": "pending",
+      "text": "沉默两三个小时的模型，不一定是模型的问题。\n\n作者受不了 Antigravity 闷头干活两三个小时才给结论，喜欢 Claude 和 Codex 那种边做边汇报的感觉；在 GEMINI.md 里只加了一句话：动手前先说要做什么，有发现、换方向、卡住，或者连着干了四五步时再说一句，沉默不行。\n\n加完这一句，模型就开始边做边说了。\n\n这是作者在原文里写下的做法，我没有照着跑过一遍。\n\n改一句话，还是换一个工具，你选哪一个？"
     }
   ]
 }
