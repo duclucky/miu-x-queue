@@ -328,6 +328,15 @@
       "status": "pending",
       "text": "火柴人动画看着最省事，拆开看却最费眼睛。\n\n作者把20条播放最高的视频逐帧拆了一遍，约33000帧：96.6%的帧里有东西在动，83.5%的帧镜头在走，画面约每2.1秒换一次。\n\n他让Claude用代码画2D角色，再用Blender搭3D世界，重的渲染不在云端烧额度，而是发一个文件到自己的电脑上跑，显卡不行就慢。\n\n这是作者在原文里写下的做法，我没有照着跑过一遍，数字是他测的。\n\n先学留人节奏，还是先搭渲染流程，你选哪一个？",
       "quote_url": "https://x.com/caesarscales/status/2125199782557991411"
+    },
+    {
+      "id": "miu-20261130-87",
+      "status": "pending",
+      "text": "椅背上，搭着我的外套。\n\n端托盘的人，从旁边走过去。\n店里满座，我抬头看了一眼。\n\n收起来，还是搭着？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-87-cafechair.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-87-cafechair.webp"
+      ]
     }
   ]
 }
