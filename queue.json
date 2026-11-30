@@ -337,6 +337,15 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-87-cafechair.webp"
       ]
+    },
+    {
+      "id": "miu-20261130-88",
+      "status": "pending",
+      "text": "水开了，热气扑到脸上。\n\n锅里是面，窗外是夜里的灯。\n\n楼下的便利店，还亮着灯。\n\n先吃面，还是先喝汤？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-88-nightnoodles.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-88-nightnoodles.webp"
+      ]
     }
   ]
 }
