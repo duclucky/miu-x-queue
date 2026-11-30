@@ -346,6 +346,15 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-88-nightnoodles.webp"
       ]
+    },
+    {
+      "id": "miu-20261130-89",
+      "status": "pending",
+      "text": "路灯亮了，她说这条街太吵。\n\n他立刻点头，说：“对。”\n\n她说电影无聊，他也说：“对。”\n\n自己的想法，他一句也没说。\n\n附和，还是说真话？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-89-agree.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-89-agree.webp"
+      ]
     }
   ]
 }
