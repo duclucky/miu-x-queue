@@ -115,13 +115,13 @@
     },
     {
       "id": "ai-24",
-      "status": "pending",
+      "status": "done",
       "text": "最严的审查，不一定是最好的审查。\n\n作者让模型审每一个合并请求，一份请求被连续退回三轮，第一轮12条，第二轮10条，第三轮8条，后两轮大多是第一轮的延伸，要好几件事同时发生才会出问题。\n\n后来他把审查分成两级，只有算错钱、丢数据、越权、发错消息、让发布出事故，并且说得出怎么发生的，才挡上线，其余只记下来，最多审两轮。\n\n这是作者在原文里写下的经历，我没有照着跑过一遍。\n\n审查卡三轮，还是两轮就拍板，你选哪一个？",
       "quote_url": "https://x.com/Khazix0918/status/2124680457623425334"
     },
     {
       "id": "miu-20261130-67",
-      "status": "pending",
+      "status": "done",
       "text": "笔尖停在纸上，茶已经凉了。\n\n韩国朋友们🇰🇷\n\n好奇问一下，本子只写了半页，字写得慢，手却不想停。\n\n在中国，很多人把日记写在手机备忘录里，纸本子越来越少。\n\n你们还手写日记吗？写在纸上，还是记在手机里？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/2026-11-29-lienkhoai-post34-journal-main.webp",
       "image_urls": [
@@ -132,7 +132,7 @@
     },
     {
       "id": "miu-20261130-68",
-      "status": "pending",
+      "status": "done",
       "text": "周日晚上，系统入口关了。\n\n日本朋友们🇯🇵\n\n好奇问一下，加班申请要提前在系统里报备，报备入口周末是关着的。\n\n在中国，有些公司说周末加班是自愿的，可是不去，又怕名字从名单里被拿掉。\n\n你们选拒绝，还是接受？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-68-overtime.webp",
       "image_urls": [
@@ -141,7 +141,7 @@
     },
     {
       "id": "miu-20261130-69",
-      "status": "pending",
+      "status": "done",
       "text": "药房门口，账单贴在玻璃上。\n\n美国朋友们🇺🇸\n\n好奇问一下，在中国，看一次普通的病，挂个号，开点药，花费不会特别吓人。\n\n听说在美国，有保险和没保险，差别很大。\n\n你们选交保险，还是不交？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-69-insurance.webp",
       "image_urls": [
@@ -150,7 +150,7 @@
     },
     {
       "id": "miu-20261130-70",
-      "status": "pending",
+      "status": "done",
       "text": "下午两点，眼皮开始打架。\n\n韩国朋友们🇰🇷\n\n好奇问一下，在中国，很多人午饭后趴在桌上睡二十分钟。\n\n在韩国，午休也睡一会儿，还是喝杯咖啡硬撑到下班？\n\n你们选午睡，还是咖啡？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-70-nap.webp",
       "image_urls": [
@@ -159,13 +159,13 @@
     },
     {
       "id": "ai-25",
-      "status": "pending",
+      "status": "done",
       "text": "沉默两三个小时的模型，不一定是模型的问题。\n\n作者受不了 Antigravity 闷头干活两三个小时才给结论，喜欢 Claude 和 Codex 那种边做边汇报的感觉；在 GEMINI.md 里只加了一句话：动手前先说要做什么，有发现、换方向、卡住，或者连着干了四五步时再说一句，沉默不行。\n\n加完这一句，模型就开始边做边说了。\n\n这是作者在原文里写下的做法，我没有照着跑过一遍。\n\n改一句话，还是换一个工具，你选哪一个？",
       "quote_url": "https://x.com/Khazix0918/status/2126294658431201385"
     },
     {
       "id": "miu-20261130-71",
-      "status": "pending",
+      "status": "done",
       "text": "六点半，面包房刚开门。\n\n热气从纸袋里冒出来，袋子还是暖的。\n\n街上很安静，面包的香味先到了。\n\n刚出炉的面包，趁热吃，还是带回家？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-71-morningbakery.webp",
       "image_urls": [
@@ -174,7 +174,7 @@
     },
     {
       "id": "miu-20261130-72",
-      "status": "pending",
+      "status": "done",
       "text": "婚纱店门口，橱窗亮着灯。\n\n日本朋友们🇯🇵，好奇问一下：\n\n在中国，身边很多年轻人说不着急结婚，房子贵，工作又忙。\n\n在日本，年轻人还想结婚吗？最大的压力是什么？\n\n钱，还是时间？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-72-marriage.webp",
       "image_urls": [
@@ -183,7 +183,7 @@
     },
     {
       "id": "miu-20261130-73",
-      "status": "pending",
+      "status": "done",
       "text": "地铁站台，风先到了。\n\n纸杯还烫手，我两只手捂着它。\n\n呼出的气是白的，车还没来。\n\n先喝，还是等车？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-73-subway.webp",
       "image_urls": [
@@ -192,7 +192,7 @@
     },
     {
       "id": "miu-20261130-74",
-      "status": "pending",
+      "status": "done",
       "text": "楼下，垃圾袋排成一排。\n\n日本朋友们🇯🇵\n\n好奇问一下，在中国，很多小区也要分干湿垃圾，扔错了会被说。\n\n在日本，是不是每种垃圾都有固定的日子，错过一天，就要等一周？\n\n先扔，还是等一周？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-74-trashsorting.webp",
       "image_urls": [
@@ -201,13 +201,13 @@
     },
     {
       "id": "ai-26",
-      "status": "pending",
+      "status": "done",
       "text": "复杂留给谁，决定了产品好不好用。\n\n作者最近做产品时用了两个提示词：第一个让模型按一条原则审整个项目，系统能判断的别留给用户，此刻没用的别出现，能替人做的直接做，审完直接修好，亲手用一遍，再让另一个模型审查后合并上线。\n\n第二个是把动效做到细腻顺滑：不按部件列，按状态变化找，任何东西一变就问用户看得懂吗，动效要解释发生了什么，同一类变化用同一种节奏，克制、跟手、可打断，量过性能再交付。\n\n这是作者在原文里写下的做法，我没有照着跑过一遍。\n\n先定一条体验原则，还是先逐个修界面，你选哪一个？",
       "quote_url": "https://x.com/Khazix0918/status/2125110224143171669"
     },
     {
       "id": "miu-20261130-75",
-      "status": "pending",
+      "status": "done",
       "text": "杯子冒着热气，指尖还是凉的。\n\n两只手捧着柚子茶，热气往上飘。\n\n窗外天亮了，屋里还带着凉意。\n\n先喝，还是先看？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/2026-11-30-lienkhoai-post35-yuja-main.webp",
       "image_urls": [
@@ -218,7 +218,7 @@
     },
     {
       "id": "miu-20261130-76",
-      "status": "pending",
+      "status": "done",
       "text": "钱包里，只剩几枚硬币。\n\n中国朋友们🇨🇳\n\n在韩国住久了，好奇问一下，中国现在出门还带现金吗？\n\n这边刷卡刷手机，到处都行，硬币越攒越多。\n\n只带手机，还是带现金？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-76-cashless.webp",
       "image_urls": [
@@ -227,7 +227,7 @@
     },
     {
       "id": "miu-20261130-77",
-      "status": "pending",
+      "status": "done",
       "text": "菜单递过来，他先看我点了什么。\n\n“吃这么多，晚上不怕撑吗？”\n\n一句话，胃口先没了。\n\n点菜是我的事，不用他替我算热量。\n\n问我，还是替我点？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-77-menu.webp",
       "image_urls": [
@@ -236,18 +236,18 @@
     },
     {
       "id": "miu-20261130-78",
-      "status": "pending",
+      "status": "done",
       "text": "玻璃门上，贴着一张手写的纸条。\n\n上面写着，十分钟后回来。\n我手里的纸杯，还冒着热气。\n\n先等，还是先走？"
     },
     {
       "id": "ai-27",
-      "status": "pending",
+      "status": "done",
       "text": "不用换软件，也能让另一个模型替你干活。\n\n作者给 Muse 装了一个工具，让它在后台直接调用 Gemini：要配图、短视频、配音配乐时直接生成落盘，超长 PDF、录屏和录音丢过去啃完出结论，竞品调研则丢给后台托管的调研 Agent 跑。\n\n全程不用打断对话，也不用把背景从头再讲一遍，遇到活顺手敲一行命令就行。\n\n这是作者在原文里写下的做法，我没有照着跑过一遍。\n\n一个窗口里用两个模型，还是一个模型用到头，你选哪一个？",
       "quote_url": "https://x.com/fzc8848848/status/2125757157517783152"
     },
     {
       "id": "miu-20261130-79",
-      "status": "pending",
+      "status": "done",
       "text": "纸杯在手里，门却关了。\n\n韩国朋友们🇰🇷\n\n好奇问一下，在中国，路边小店中午也会拉下半扇门，门口贴一张手写的纸条，写着几点回来。\n\n在韩国，小店也这样吗？还是门一直开着，等客人进来？\n\n贴纸条，还是开着门？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-79-shutternote.webp",
       "image_urls": [
@@ -256,7 +256,7 @@
     },
     {
       "id": "miu-20261130-80",
-      "status": "pending",
+      "status": "done",
       "text": "文具店里，试笔纸上划了一道蓝线。\n\n这支笔写起来很顺，蓝线一次也没有断。\n\n我按着纸的边角，又划了一道。\n\n一支，还是两支？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-80-pen.webp",
       "image_urls": [
@@ -265,7 +265,7 @@
     },
     {
       "id": "miu-20261130-81",
-      "status": "pending",
+      "status": "done",
       "text": "高跟鞋敲在石板路上。\n\n他在前面走得很快，一次也没有回头，我的脚跟已经开始疼了。\n\n约会不是赶路，走慢半步，问一句累不累，比一路领先强得多。\n\n走得快，还是走得慢？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-81-walkpace.webp",
       "image_urls": [
@@ -274,7 +274,7 @@
     },
     {
       "id": "miu-20261130-82",
-      "status": "pending",
+      "status": "done",
       "text": "桌上摆着账单，还有几枚硬币。\n\n韩国、日本的朋友们🇰🇷🇯🇵\n\n好奇问一下，在中国，和朋友吃饭，账单常常大家平摊。\n\n吃完坐着，谁也不先伸手拿账单。\n\n平摊，还是轮流？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-82-tip.webp",
       "image_urls": [
@@ -283,13 +283,13 @@
     },
     {
       "id": "ai-28",
-      "status": "pending",
+      "status": "done",
       "text": "第二大脑最怕的不是记不住，是记了一堆却找不到。\n\n作者把 Grok Bot 接上 Obsidian 后，先让它不动旧文件，只看现有内容，缺什么再问；新笔记按人、项目、决定、想法、来源、每日分开，每条只记一个想法，还要连到相关的人和项目上。\n\n用的时候不让它通读整个库，只搜最相关的两三条；做完一件大事再回写一条短笔记，每天晚上写一份带链接的当日小结，星期天只整理本周改过的笔记，删之前先问一声。\n\n这是作者在原文里写下的做法，我没有照着跑过一遍。\n\n只搜两三条，还是通读整个库，你选哪一个？",
       "quote_url": "https://x.com/Mahaximus_/status/2126687341498564715"
     },
     {
       "id": "miu-20261130-83",
-      "status": "pending",
+      "status": "done",
       "text": "电梯门，快合上了。\n\n走廊那头，有人端着咖啡走过来。\n我的手指，停在按钮上。\n\n按住，还是松手？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-83-elevator.webp",
       "image_urls": [
@@ -298,7 +298,7 @@
     },
     {
       "id": "miu-20261130-84",
-      "status": "pending",
+      "status": "done",
       "text": "红灯，还亮着。\n\n纸袋里，青菜的叶子探了出来。\n街灯刚亮，身后的店灯很暖。\n\n先洗菜，还是先淘米？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-84-crosswalk.webp",
       "image_urls": [
@@ -307,7 +307,7 @@
     },
     {
       "id": "miu-20261130-85",
-      "status": "pending",
+      "status": "done",
       "text": "他只回一个字。\n\n我问周末去哪儿，他说：“嗯。”\n\n再问，他说：“还行。”\n\n一句话没接住，聊天就凉了。\n\n接话，还是冷场？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-85-oneword.webp",
       "image_urls": [
@@ -316,7 +316,7 @@
     },
     {
       "id": "miu-20261130-86",
-      "status": "pending",
+      "status": "done",
       "text": "地板烫得脚心发暖。\n\n韩国朋友们🇰🇷\n\n好奇问一下，在中国，很多人睡床，冬天盖厚被子。\n\n地板下面通着暖气，铺一床薄褥子就能睡。\n\n冬天，你们睡床，还是睡地板？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-86-floorheat.webp",
       "image_urls": [
@@ -331,7 +331,7 @@
     },
     {
       "id": "miu-20261130-87",
-      "status": "pending",
+      "status": "done",
       "text": "椅背上，搭着我的外套。\n\n端托盘的人，从旁边走过去。\n店里满座，我抬头看了一眼。\n\n收起来，还是搭着？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-87-cafechair.webp",
       "image_urls": [
@@ -340,7 +340,7 @@
     },
     {
       "id": "miu-20261130-88",
-      "status": "pending",
+      "status": "done",
       "text": "水开了，热气扑到脸上。\n\n锅里是面，窗外是夜里的灯。\n\n楼下的便利店，还亮着灯。\n\n先吃面，还是先喝汤？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-88-nightnoodles.webp",
       "image_urls": [
@@ -349,7 +349,7 @@
     },
     {
       "id": "miu-20261130-89",
-      "status": "pending",
+      "status": "done",
       "text": "路灯亮了，她说这条街太吵。\n\n他立刻点头，说：“对。”\n\n她说电影无聊，他也说：“对。”\n\n自己的想法，他一句也没说。\n\n附和，还是说真话？",
       "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-89-agree.webp",
       "image_urls": [
