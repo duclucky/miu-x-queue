@@ -290,6 +290,15 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-83-elevator.webp"
       ]
+    },
+    {
+      "id": "miu-20261130-84",
+      "status": "pending",
+      "text": "红灯，还亮着。\n\n纸袋里，青菜的叶子探了出来。\n街灯刚亮，身后的店灯很暖。\n\n先洗菜，还是先淘米？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-84-crosswalk.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-84-crosswalk.webp"
+      ]
     }
   ]
 }
