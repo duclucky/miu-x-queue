@@ -393,6 +393,12 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-93-turkey.webp"
       ]
+    },
+    {
+      "id": "ai-31",
+      "status": "pending",
+      "text": "Agent 越顺手，脑子越容易悄悄交出去。\n\n作者把手头大部分日常工作都塞进了 Agent 流程，同时开十个窗口并行跑，结果发现流程里再也没有哪个环节逼他停下来想一想，端上来的答案看着都文笔流畅、逻辑通顺，根本勾不起再看一眼的警惕。\n\n他的办法很笨：按下回车前，先写下自己猜答案大概长什么样；收到完工通知后，先不看写得漂亮的总结，先翻它实际跑了哪行命令、终端原样吐出了什么；每周还留一次关掉所有 Agent 裸写一小段代码，只为保住手感。\n\n这是原文作者写下的经历，我没有照着跑过一遍。\n\n先写下自己的假设，还是直接问 Agent，你选哪一个？",
+      "quote_url": "https://x.com/ChrisHKAI/status/2127233446582091963"
     }
   ]
 }
