@@ -240,6 +240,15 @@
       "id": "ai-27",
       "status": "pending",
       "text": "不用换软件，也能让另一个模型替你干活。\n\n作者给 Muse 装了一个工具，让它在后台直接调用 Gemini：要配图、短视频、配音配乐时直接生成落盘，超长 PDF、录屏和录音丢过去啃完出结论，竞品调研则丢给后台托管的调研 Agent 跑。\n\n全程不用打断对话，也不用把背景从头再讲一遍，遇到活顺手敲一行命令就行。\n\n这是作者在原文里写下的做法，我没有照着跑过一遍。\n\n一个窗口里用两个模型，还是一个模型用到头，你选哪一个？"
+    },
+    {
+      "id": "miu-20261130-79",
+      "status": "pending",
+      "text": "纸杯在手里，门却关了。\n\n韩国朋友们🇰🇷\n\n好奇问一下，在中国，路边小店中午也会拉下半扇门，门口贴一张手写的纸条，写着几点回来。\n\n在韩国，小店也这样吗？还是门一直开着，等客人进来？\n\n贴纸条，还是开着门？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-79-shutternote.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-79-shutternote.webp"
+      ]
     }
   ]
 }
