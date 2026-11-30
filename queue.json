@@ -187,6 +187,15 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-73-subway.webp"
       ]
+    },
+    {
+      "id": "miu-20261130-74",
+      "status": "pending",
+      "text": "楼下，垃圾袋排成一排。\n\n日本朋友们🇯🇵\n\n好奇问一下，在中国，很多小区也要分干湿垃圾，扔错了会被说。\n\n在日本，是不是每种垃圾都有固定的日子，错过一天，就要等一周？\n\n先扔，还是等一周？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-74-trashsorting.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-74-trashsorting.webp"
+      ]
     }
   ]
 }
