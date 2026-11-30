@@ -221,6 +221,15 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-76-cashless.webp"
       ]
+    },
+    {
+      "id": "miu-20261130-77",
+      "status": "pending",
+      "text": "菜单递过来，他先看我点了什么。\n\n“吃这么多，晚上不怕撑吗？”\n\n一句话，胃口先没了。\n\n点菜是我的事，不用他替我算热量。\n\n问我，还是替我点？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-77-menu.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-77-menu.webp"
+      ]
     }
   ]
 }
