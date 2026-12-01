@@ -568,6 +568,15 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-116-cafe.webp"
       ]
+    },
+    {
+      "id": "miu-20261202-117",
+      "status": "pending",
+      "text": "街口的小摊，鱼饼汤冒着热气。\n\n早上出门，手冻得发红。\n\n买了一串鱼饼，站在路边喝了两口热汤。\n\n汤很烫，手一下子就暖了。\n\n先喝汤，还是先吃饼？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-117-fishcake.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-117-fishcake.webp"
+      ]
     }
   ]
 }
