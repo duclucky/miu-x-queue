@@ -440,6 +440,15 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-100-phonecheck.webp"
       ]
+    },
+    {
+      "id": "miu-20261201-101",
+      "status": "pending",
+      "text": "绿灯亮着，风把头发吹起来。\n\n斑马线就在脚边，手里提着纸袋。\n\n对面的车停着，落叶贴在路面上。\n\n我站在路边，看了一眼对面。\n\n跑过去，还是等下轮？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-101-crosswalk.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-101-crosswalk.webp"
+      ]
     }
   ]
 }
