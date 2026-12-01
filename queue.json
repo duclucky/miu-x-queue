@@ -431,6 +431,12 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-97-trainphone.webp"
       ]
+    },
+    {
+      "id": "ai-32",
+      "status": "pending",
+      "text": "设计最难的活，不是画界面，是先分清问题是不是真问题。\n\n作者把一个 Bot 封成首席设计工程师，让它每周读数据找最陡的流失点：30 天里看了导师主页的人，94.6% 连预约表都没打开；打开的人里，约 70% 能订完。预约流程没坏，坏的是入口。\n\nBot 先质疑需求，再写工单，然后一次出三个方案，每个方案开头先写删掉了什么，只有一个标推荐；没经过他在聊天里点头，什么都不交给工程，14 天后再回头读同一条漏斗，看有没有真变好。\n\n这是作者在原文里写下的经历，我没有照着跑过一遍，数字是他测的。\n\n先问需求真不真，还是先画三个方案，你选哪一个？",
+      "quote_url": "https://x.com/felixleezd/status/2126009136550949009"
     }
   ]
 }
