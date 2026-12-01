@@ -482,6 +482,15 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-106-laundry.webp"
       ]
+    },
+    {
+      "id": "miu-20261201-107",
+      "status": "pending",
+      "text": "手机上，视频停在三分钟。\n\n韩国朋友们🇰🇷\n\n好奇问一下，在中国，很多人发短视频。\n\n拍长一点，收益会多一点吗？\n\n长视频，还是短视频？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-107-video.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-107-video.webp"
+      ]
     }
   ]
 }
