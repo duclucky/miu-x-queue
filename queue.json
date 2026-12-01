@@ -413,6 +413,15 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-97-trainphone.webp"
       ]
+    },
+    {
+      "id": "miu-20261201-98",
+      "status": "pending",
+      "text": "拿起手机，只剩一格电。\n\n冷风一吹，电量掉得比平时快。\n\n我想看一眼时间，又怕它关机。\n\n看一眼，还是不看？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-98-coldbattery.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-98-coldbattery.webp"
+      ]
     }
   ]
 }
