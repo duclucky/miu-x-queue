@@ -622,6 +622,15 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-123-japantrip.webp"
       ]
+    },
+    {
+      "id": "miu-20261202-124",
+      "status": "pending",
+      "text": "过完一条马路，他绕到了外侧。\n\n一句话也没说。\n我愣了一下，才明白他是怕车溅到我。\n\n其实一句话就够了：\n“这边有车，小心。”\n\n说一句，还是不说？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-124-roadside.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-124-roadside.webp"
+      ]
     }
   ]
 }
