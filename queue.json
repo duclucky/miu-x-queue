@@ -604,6 +604,15 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-121-breakfast.webp"
       ]
+    },
+    {
+      "id": "miu-20261202-122",
+      "status": "pending",
+      "text": "橘子堆成小山，一个挨着一个。\n\n袋子拎在手里，沉甸甸的。\n\n旁边的摊子上，橘子还堆得满满的。\n\n灯亮起来了，天也暗下来了。\n\n先尝一个，还是先回家？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-122-mandarins.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-122-mandarins.webp"
+      ]
     }
   ]
 }
