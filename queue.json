@@ -742,6 +742,15 @@
       "id": "miu-20261203-141",
       "status": "pending",
       "text": "纸袋里的面包，还烫手。\n\n黄油的香味，从袋口飘出来。\n\n街上风很冷，手指先暖和了。\n\n走两步，就想咬一口。\n\n现在吃，还是回家吃？"
+    },
+    {
+      "id": "miu-20261203-142",
+      "status": "pending",
+      "text": "袋口露出一截金黄的面包。\n\n韩国朋友们🇰🇷\n\n好奇问一下，在中国，早上常吃馒头和包子，面包店里软面包更多。\n\n在韩国，面包店里硬皮面包多，还是软面包多？\n\n硬面包，还是软面包？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-141-bakery.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-141-bakery.webp"
+      ]
     }
   ]
 }
