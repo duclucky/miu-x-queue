@@ -908,6 +908,15 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-167-noplan.webp"
       ]
+    },
+    {
+      "id": "miu-20261204-170",
+      "status": "pending",
+      "text": "桌上有两杯咖啡。\n\n我只喝完了一杯。\n\n对面那杯，一口都没动过。\n\n坐在这里，越坐越觉得安静得发慌。\n\n端走，还是留着？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-170-coldcup.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-170-coldcup.webp"
+      ]
     }
   ]
 }
