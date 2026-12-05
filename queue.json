@@ -1080,6 +1080,15 @@
       "id": "miu-20261205-200",
       "status": "pending",
       "text": "服务员把菜放错了桌。\n\n他先说了声谢谢，再轻轻说，我们点的不是这一道。\n\n一句话，没让气氛冷下来。\n\n对服务员客气，不是装出来的。\n\n先谢谢，还是先抱怨？"
+    },
+    {
+      "id": "miu-20261205-201",
+      "status": "pending",
+      "text": "空盘子放在面前，沙拉在桌边。\n\n窗外下着雪，树上积了白。\n\n屋里很暖和，灯光是黄的。\n\n手放在桌上，我先坐了一会儿。\n\n先吃，还是再坐坐？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-200-waiter.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-200-waiter.webp"
+      ]
     }
   ]
 }
