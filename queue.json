@@ -1236,6 +1236,15 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-223-doorway.webp"
       ]
+    },
+    {
+      "id": "miu-20261206-225",
+      "status": "pending",
+      "text": "黄线边上，只剩我一个人。\n\n头顶的灯亮着，轨道那边黑黑的。\n\n他说最后一班车之前到。\n\n车走了，站台空了。\n\n等，还是走？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-225-platform.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-225-platform.webp"
+      ]
     }
   ]
 }
