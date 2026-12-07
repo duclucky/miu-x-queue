@@ -1291,6 +1291,15 @@
       "image_urls": [
         "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-240-reservation.webp"
       ]
+    },
+    {
+      "id": "miu-20261207-242",
+      "status": "pending",
+      "text": "门口的灯暖暖的，街上没人了。\n\n分开之前，先把下次定下来。\n哪天，在哪，一句话说清楚。\n\n回家再约，热乎劲就凉了。\n当场定好的事，路上都踏实。\n\n当场定，还是回家定？",
+      "image_url": "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-242-nextdate.webp",
+      "image_urls": [
+        "https://raw.githubusercontent.com/duclucky/miu-x-queue/main/images/commissioned-242-nextdate.webp"
+      ]
     }
   ]
 }
