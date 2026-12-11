@@ -79,6 +79,11 @@
       "id": "miu-20261212-02",
       "status": "pending",
       "text": "Claude 能直接改你的账本了，点错一个选项就不再问你\n\n12 月 8 日，Intuit QuickBooks 插件上线 Claude。仅限美国，所有套餐，网页和桌面端；部分功能看你的 QuickBooks 套餐。Team/企业版需 Owner 先添加。\n\n它能做：\n分类积压的交易、匹配发票和账单、对账\n找出谁欠你钱，起草催款邮件\n看利润表和现金流，查这个月发不发得出工资\n\n上手：\n1. Plugins 里搜 QuickBooks，点 Add\n2. 点 Try in chat，用 Intuit 账号登录，选公司和权限\n3. 让 Claude 帮你连银行账户和信用卡（也能导入 Shopify、PayPal、Stripe、Square 的销售）\n4. 试问（意思是帮我梳理 11 月账目）：「Catch me up on my books for November.」\n5. Claude 提议改账时会弹确认：Allow once（只这一次）、Always allow（以后都不问）、Decline（拒绝），改动有日志。想按工具单独设，去连接器设置\n\n坑：选 Always allow、Auto 或 Skip 模式后，Claude 改账不再逐次问你，连发送、删除类操作也有 Always allow。官方提醒它会犯错，改动先核对，财税决定找会计。\n我加的：新手先用 Allow once。\n不想用了：Plugins → Intuit QuickBooks → ... → Disconnect。\n\n收藏：下次对账、月底催款，直接照这 5 步。\n\n你敢让 AI 改账本吗？评论区打 A/B\nA 敢，只开 Allow once 逐笔核对\nB 只让它查账、催款，不让它改账\n\n来源：Claude 帮助中心\nhttps://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude"
+    },
+    {
+      "id": "miu-20261212-03",
+      "status": "pending",
+      "text": "Ponytail 让 AI 少写 53% 代码，高风险逻辑带测试 68%→98%\n\nPonytail 是一段 MIT 开源的提示词，装进 Claude Code 或 Codex，让 AI 先翻已有代码再动手。\nGitHub 仓库页数据（12 月 12 日）：209,283 星，MIT。\n\nREADME 的一个例子：让 AI 给前端加日期选择器\n没装：335 行，装日期库或自己造日历\n装了：10 行，复用项目里已有的 Input，让浏览器自带日历\n\n作者自测基准：Claude Code + Opus 5.5，39 个任务，各跑 5 次\n同一个 agent，装了 vs 没装，结果是：\n代码 −53%，token −45%\n时间 −41%，成本 −26%\n高风险逻辑带测试的比例：装了 98%，没装 68%\n\nREADME 写明的底线：校验、错误处理、安全、无障碍不删。\n基准是作者自己跑的，换模型和项目要自己验证（我加的）。\n\nClaude Code 安装（两条分别输入）：\n1. /plugin marketplace add DietrichGebert/ponytail\n2. /plugin install ponytail@ponytail\n装好后：改完代码输入 /ponytail-review；想扫整个仓库输入 /ponytail-audit\n\nCodex 安装：\ncodex plugin marketplace add DietrichGebert/ponytail\ncodex plugin add ponytail@ponytail\n装完在 Codex 里打开 /hooks，信任它的两个 hook，再开新对话\nCodex 里命令写成 $ponytail:ponytail-review\n\n收藏（我加的）：下次新建项目，先粘这几条命令装上，再让 AI 写第一行代码。\n\n你会让 AI 默认走「能复用就不新写」吗？评论区打 A/B\nA 默认常开（作者的基准就是装着跑的）\nB 只在大改动时开，小改动不想让它多翻代码（我加的）\n\n来源：GitHub README（星数和 MIT 来自仓库页面）\nhttps://github.com/DietrichGebert/ponytail"
     }
   ]
 }
