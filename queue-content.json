@@ -69,6 +69,11 @@
       "id": "miu-20261211-07",
       "status": "pending",
       "text": "Claude Duet 不等你开口就开工，还吃你的周额度\n\n12 月 10 日，Claude Duet 结束研究预览（官方更新日志）。\n它是 Claude 的独立 app：你像给人发消息一样交代事，它在云端自己的电脑上干，关掉 app 也继续。\n每天早上给你发一份简报，还每隔几小时查一遍你连上的应用。\n要 Pro、Max、Ultra 或 Team 套餐，不另收费；Free 用不了。能不能用看付费账单所在国，官方列了 153 个国家；账单在英国、瑞士或 EEA 的付费套餐暂时用不了。\n\n上手（顺序来自官方教程，提示词是官方英文示例的意译）：\n1. 下载 app（iPhone、Android、Mac），或打开 claude.ai/duet，用现有 Claude 账号登录\n2. 先连邮箱和日历，再连其他常用应用\n3. 打开通知\n4. 问它：「你对我和我的工作了解多少？」，答错的纠正，缺的补上\n5. 只交一件小事：「这周你能替我接手哪些事？」\n\n坑（官方原话要点）：\n早间简报和定时检查算进周额度，不算 5 小时额度，可能比纯聊天更快用完周额度；想省就关早间简报或检查\n发邮件这类重要动作它会先问你，但跑你定的定时任务、照你设的规则办事、原文照发你给的话时，不一定先问；批准前自己读一遍\n它按固定间隔查账号，急事可能晚到\n\n我加的：官方只列了 iPhone、Android、Mac 的 app，Windows 用网页 claude.ai/duet。\n我加的：先只交一件事，第二天留意周额度掉得是不是比平时快。\n\n收藏这条：开通当天照上面 5 步走一遍。\n\n邮件这件事，你会怎么放权？\nA 永远我自己点发送\nB 设条规则，固定几类事让它不用先问我\n评论区选一个。\n\nhttps://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+    },
+    {
+      "id": "miu-20261212-01",
+      "status": "pending",
+      "text": "career-ops 最狠的功能：低于 4.0 分，它劝你别投\n\ncareer-ops：开源的 AI 求职助手，GitHub 8.8 万星，MIT 协议。\n你贴一个岗位链接，它查岗位还开不开，按你的简历打分，再起草简历、求职信和表单答案。\n低于 4.0/5，它会劝你别投（你可以不听）。\n它不会自动提交申请，也不会发邮件，Submit 你自己点。\n披露：作者 santifer 的 740 个岗位、投 68 个、12 次面试、1 个 offer，均为作者自述；README 还有赞助商 SerpApi 和网页版候补名单。\n\n上手：\n1. 装 Node.js（npx 随它附带）\n2. 终端运行 npx @santifer/career-ops init（下载项目并装依赖，生成 career-ops 文件夹）\n3. cd career-ops（进入文件夹）\n4. 启动你已有的 AI 命令行（能在终端里对话的 AI 工具，如 claude、codex、opencode）\n5. 首次启动，它在聊天里问你的简历、目标岗位和你不接受的条件\n6. 贴一个你今晚要投的岗位链接，看它说投不投\n\n坑（README 写的）：\n前几次结果粗糙，它还不了解你\nREADME 写明不许编造简历，代码会拦下简历里没有的数字，但改写措辞拦不全，每份发出去前自己读\n简历会发给你选的 AI 服务商，不会传到作者那\nWindows 有已知的坑（找 Git Bash、换行符、任务计划程序），看 docs/WINDOWS.md\n没有 AI 命令行：README 说有 Gemini、Ollama 等独立脚本，见 docs/SCRIPTS.md\n\n收藏：下次对一个岗位犹豫，先贴给它。\n\n它说低于 4.0 分别投，你会听吗？\nA 听，省下这一晚\nB 不听，投了再说\n评论区选一个。\n\nhttps://github.com/career-ops-hq/career-ops"
     }
   ]
 }
