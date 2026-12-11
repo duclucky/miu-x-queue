@@ -74,6 +74,11 @@
       "id": "miu-20261212-01",
       "status": "pending",
       "text": "career-ops 最狠的功能：低于 4.0 分，它劝你别投\n\ncareer-ops：开源的 AI 求职助手，GitHub 8.8 万星，MIT 协议。\n你贴一个岗位链接，它查岗位还开不开，按你的简历打分，再起草简历、求职信和表单答案。\n低于 4.0/5，它会劝你别投（你可以不听）。\n它不会自动提交申请，也不会发邮件，Submit 你自己点。\n披露：作者 santifer 的 740 个岗位、投 68 个、12 次面试、1 个 offer，均为作者自述；README 还有赞助商 SerpApi 和网页版候补名单。\n\n上手：\n1. 装 Node.js（npx 随它附带）\n2. 终端运行 npx @santifer/career-ops init（下载项目并装依赖，生成 career-ops 文件夹）\n3. cd career-ops（进入文件夹）\n4. 启动你已有的 AI 命令行（能在终端里对话的 AI 工具，如 claude、codex、opencode）\n5. 首次启动，它在聊天里问你的简历、目标岗位和你不接受的条件\n6. 贴一个你今晚要投的岗位链接，看它说投不投\n\n坑（README 写的）：\n前几次结果粗糙，它还不了解你\nREADME 写明不许编造简历，代码会拦下简历里没有的数字，但改写措辞拦不全，每份发出去前自己读\n简历会发给你选的 AI 服务商，不会传到作者那\nWindows 有已知的坑（找 Git Bash、换行符、任务计划程序），看 docs/WINDOWS.md\n没有 AI 命令行：README 说有 Gemini、Ollama 等独立脚本，见 docs/SCRIPTS.md\n\n收藏：下次对一个岗位犹豫，先贴给它。\n\n它说低于 4.0 分别投，你会听吗？\nA 听，省下这一晚\nB 不听，投了再说\n评论区选一个。\n\nhttps://github.com/career-ops-hq/career-ops"
+    },
+    {
+      "id": "miu-20261212-02",
+      "status": "pending",
+      "text": "Claude 能直接改你的账本了，点错一个选项就不再问你\n\n12 月 8 日，Intuit QuickBooks 插件上线 Claude。仅限美国，所有套餐，网页和桌面端；部分功能看你的 QuickBooks 套餐。Team/企业版需 Owner 先添加。\n\n它能做：\n分类积压的交易、匹配发票和账单、对账\n找出谁欠你钱，起草催款邮件\n看利润表和现金流，查这个月发不发得出工资\n\n上手：\n1. Plugins 里搜 QuickBooks，点 Add\n2. 点 Try in chat，用 Intuit 账号登录，选公司和权限\n3. 让 Claude 帮你连银行账户和信用卡（也能导入 Shopify、PayPal、Stripe、Square 的销售）\n4. 试问（意思是帮我梳理 11 月账目）：「Catch me up on my books for November.」\n5. Claude 提议改账时会弹确认：Allow once（只这一次）、Always allow（以后都不问）、Decline（拒绝），改动有日志。想按工具单独设，去连接器设置\n\n坑：选 Always allow、Auto 或 Skip 模式后，Claude 改账不再逐次问你，连发送、删除类操作也有 Always allow。官方提醒它会犯错，改动先核对，财税决定找会计。\n我加的：新手先用 Allow once。\n不想用了：Plugins → Intuit QuickBooks → ... → Disconnect。\n\n收藏：下次对账、月底催款，直接照这 5 步。\n\n你敢让 AI 改账本吗？评论区打 A/B\nA 敢，只开 Allow once 逐笔核对\nB 只让它查账、催款，不让它改账\n\n来源：Claude 帮助中心\nhttps://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude"
     }
   ]
 }
