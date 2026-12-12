@@ -28,7 +28,12 @@ MIN_SPACING_MINUTES = 50
 SOURCE_REUSE_DAYS = 3
 MIN_TEXT = 50
 MAX_TEXT = 2500
-LINES = {"L1", "L2", "L3", "L4", "L5", "L6", "L7"}
+LINES = {"L1", "L2", "L3", "L4", "L5", "L6", "L7", "L8"}
+REPO_LINE = "L8"                          # repo roundup for Grok Bot / Muse users
+MIN_REPOS, MAX_REPOS = 5, 10              # distinct github.com/owner/repo links an L8 post must carry
+REPO_REUSE_DAYS = 3                       # an L8 post may not reuse a repo logged in the last N days
+GH_REPO_RE = re.compile(r"https?://(?:www\.)?github\.com/([A-Za-z0-9][A-Za-z0-9-]{0,38})/([A-Za-z0-9._-]+)", re.I)
+GH_NON_OWNERS = {"topics", "orgs", "features", "sponsors", "marketplace", "apps", "settings", "about", "collections", "trending", "search"}
 OPINION_LINE = "L7"                       # Miu 观点: first-person opinion post, no source
 OPINION_SOURCE_SENTINELS = {"", "none", "opinion"}   # accepted values of source_url for L7
 LINK_RE = re.compile(r"(?:https?://|www\.)\S+|\b[\w-]+\.(?:com|cn|dev|ai|io|app|net|org|co|xyz|me)\b(?:/\S*)?", re.I)
@@ -178,7 +183,24 @@ def norm_url(u):
     return urlunsplit(("https", host, parts.path.rstrip("/"), query, ""))
 
 
-def check_file(text_raw, existing_texts, recent_urls):
+def repo_key(owner, name):
+    name = name.rstrip(".")
+    if name.lower().endswith(".git"):
+        name = name[:-4]
+    return ("%s/%s" % (owner, name)).lower()
+
+
+def repos_in(text):
+    """Distinct github.com/owner/repo keys (lowercase) linked in text."""
+    found = set()
+    for m_ in GH_REPO_RE.finditer(text):
+        if m_.group(1).lower() in GH_NON_OWNERS:
+            continue
+        found.add(repo_key(m_.group(1), m_.group(2)))
+    return found
+
+
+def check_file(text_raw, existing_texts, recent_urls, recent_repos=frozenset()):
     """Return (obj, None) if valid else (None, reason)."""
     try:
         data = json.loads(text_raw)
@@ -202,7 +224,7 @@ def check_file(text_raw, existing_texts, recent_urls):
         return None, "text is identical to an existing job in queue-content.json or queue.json"
     line = data.get("line")
     if line is not None and line not in LINES:
-        return None, '"line" must be one of L1..L7'
+        return None, '"line" must be one of L1..L8'
     src = data.get("source_url")
     if line == OPINION_LINE:
         if src is not None and (not isinstance(src, str) or src.strip().lower() not in OPINION_SOURCE_SENTINELS):
@@ -218,6 +240,21 @@ def check_file(text_raw, existing_texts, recent_urls):
         return None, '"source_url" is required for source-based posts and must be an http(s) URL'
     if norm_url(src) in recent_urls:
         return None, "source_url was already used in the last %d days" % SOURCE_REUSE_DAYS
+    if line == REPO_LINE:
+        sm = GH_REPO_RE.match(src.strip())
+        if not sm or sm.group(1).lower() in GH_NON_OWNERS:
+            return None, 'L8 repo roundup: "source_url" must be a https://github.com/<owner>/<repo> link'
+        repos = repos_in(text)
+        if repo_key(sm.group(1), sm.group(2)) not in repos:
+            return None, "L8 repo roundup: the source_url repo must also be linked in the text"
+        if not MIN_REPOS <= len(repos) <= MAX_REPOS:
+            return None, "L8 repo roundup must link %d-%d distinct github.com/<owner>/<repo> repos (found %d)" % (
+                MIN_REPOS, MAX_REPOS, len(repos))
+        reused = sorted(repos & set(recent_repos))
+        if reused:
+            return None, "L8 repo roundup reuses repos already posted in the last %d days: %s" % (
+                REPO_REUSE_DAYS, ", ".join(reused[:5]))
+        return {"text": text, "source_url": src, "line": line, "repos": sorted(repos)}, None
     return {"text": text, "source_url": src, "line": line}, None
 
 
@@ -265,7 +302,9 @@ def run(root, now):
     existing = {str(j.get("text", "")).strip() for j in jobs + other_jobs}
 
     cutoff = now - timedelta(days=SOURCE_REUSE_DAYS)
+    repo_cutoff = now - timedelta(days=REPO_REUSE_DAYS)
     recent_urls = set()
+    recent_repos = set()
     last_added = None
     for e in log["entries"]:
         try:
@@ -276,11 +315,13 @@ def run(root, now):
             last_added = at
         if at >= cutoff and e.get("source_url"):
             recent_urls.add(norm_url(e["source_url"]))
+        if at >= repo_cutoff and isinstance(e.get("repos"), list):
+            recent_repos.update(str(x).lower() for x in e["repos"])
 
     rejects = []
     chosen = None
     for name in files:
-        obj, reason = check_file(read_text(os.path.join(inbox, name)), existing, recent_urls)
+        obj, reason = check_file(read_text(os.path.join(inbox, name)), existing, recent_urls, recent_repos)
         if reason:
             rejects.append((name, reason))
             continue
@@ -300,6 +341,8 @@ def run(root, now):
         new_raw = insert_job(raw, jobs, job)
         entry = {"id": job_id, "source_url": obj["source_url"], "line": obj["line"],
                  "appended_at": now.astimezone(TZ).isoformat(timespec="seconds"), "inbox_file": name}
+        if obj.get("repos"):
+            entry["repos"] = obj["repos"]
 
     # ---- apply (everything was validated above; nothing was written before this point) ----
     stamp = now.astimezone(TZ).isoformat(timespec="seconds")
