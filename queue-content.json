@@ -84,6 +84,11 @@
       "id": "miu-20261212-03",
       "status": "pending",
       "text": "Ponytail 让 AI 少写 53% 代码，高风险逻辑带测试 68%→98%\n\nPonytail 是一段 MIT 开源的提示词，装进 Claude Code 或 Codex，让 AI 先翻已有代码再动手。\nGitHub 仓库页数据（12 月 12 日）：209,283 星，MIT。\n\nREADME 的一个例子：让 AI 给前端加日期选择器\n没装：335 行，装日期库或自己造日历\n装了：10 行，复用项目里已有的 Input，让浏览器自带日历\n\n作者自测基准：Claude Code + Opus 5.5，39 个任务，各跑 5 次\n同一个 agent，装了 vs 没装，结果是：\n代码 −53%，token −45%\n时间 −41%，成本 −26%\n高风险逻辑带测试的比例：装了 98%，没装 68%\n\nREADME 写明的底线：校验、错误处理、安全、无障碍不删。\n基准是作者自己跑的，换模型和项目要自己验证（我加的）。\n\nClaude Code 安装（两条分别输入）：\n1. /plugin marketplace add DietrichGebert/ponytail\n2. /plugin install ponytail@ponytail\n装好后：改完代码输入 /ponytail-review；想扫整个仓库输入 /ponytail-audit\n\nCodex 安装：\ncodex plugin marketplace add DietrichGebert/ponytail\ncodex plugin add ponytail@ponytail\n装完在 Codex 里打开 /hooks，信任它的两个 hook，再开新对话\nCodex 里命令写成 $ponytail:ponytail-review\n\n收藏（我加的）：下次新建项目，先粘这几条命令装上，再让 AI 写第一行代码。\n\n你会让 AI 默认走「能复用就不新写」吗？评论区打 A/B\nA 默认常开（作者的基准就是装着跑的）\nB 只在大改动时开，小改动不想让它多翻代码（我加的）\n\n来源：GitHub README（星数和 MIT 来自仓库页面）\nhttps://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "id": "miu-20261212-04",
+      "status": "pending",
+      "text": "你丢给 ChatGPT 的录屏，它可能只看了一部分：官方给了补救问法\n\nOpenAI 12 月 11 日发布说明：GPT-6.3 Astra 能分析你上传的视频。\n视频理解帮助页写明：它可能只检查录像的一部分。\n会漏掉的：短暂的事件、快速动作、小字。\n\n谁能用（官方）：\nPlus、Pro、Business、Enterprise 的 ChatGPT Work 和 Codex\nTemporary Chat 和 Lockdown Mode 里不能用\nWork 和 Codex 的权限可能不同\n受管工作区还要看工作区设置\n分阶段推出，你的账号不一定已开\n\n上手（官方步骤）：\n1. 打开 Work，在模型选择器里选 GPT-6.3 Astra\nCodex：在应用里选，或在命令行输入 /model\n已有的旧对话可能还显示 GPT-6.2 Astra（手机上尤其常见），先看选择器能不能切换\n想让它听视频里的声音，也要选这个模型\n2. 附上 MP4 或 WebM 视频，最大 512 MB，必须是你有权分享的\n3. 提问。官方示例（中文意译）：\n「总结视频内容，并给出关键时刻的时间戳」\n「00:10 到 00:20 之间，屏幕上变了什么？」\n「00:30 到 00:45 说了什么，同时画面里有什么？」\n4. 重要细节对照原视频核对；答案漏了，就缩小时间范围再问\n\n发布说明里的场景：上传一段屏幕录像，问警报响起前一刻屏幕上变了什么，并带上时间戳。\n\n官方写的坑：\n1. 答案、时间戳、语音识别、说话人识别都可能不全或不准\n2. 就算模型没收到那一段音频，回答里也可能出现时间戳\n3. 追问更细的时间段，也不保证认出小字、快速动作\n4. 音频支持因模型和客户端而异\n5. 被 EKM 加密的源文件不能分析\n\n收藏（我加的）：三句问法模板，下次录屏找报错直接套。\n\n你上次录屏它漏过什么？评论区打 A/B\nA 整段直接丢：省事，代价是它只看部分画面，漏了你得重问\nB 先剪出可疑 10 秒：范围小，代价是你得先知道大概在哪一段\n（A/B 的利弊是我加的）\n\n来源：OpenAI 帮助中心：12 月 11 日发布说明、视频理解帮助页（12 月 12 日读取）\nhttps://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding"
     }
   ]
 }
