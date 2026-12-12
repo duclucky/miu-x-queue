@@ -1,1 +1,14 @@
-PLACEHOLDER_WILL_FAIL_BUT_I_WILL_READ_FILE
+{
+  "jobs": [
+    {
+      "id": "miu-20261208-01",
+      "status": "pending",
+      "text": "同一个模型，有人拿到的是\"平均答案\"，有人拿到的是一个会干活的同事。\n\nGreg Isenberg 这篇指南（近 985 万浏览、10.7 万收藏）说得很直白：差距不在模型，在模型外面那一圈——你怎么交代任务、它能读到什么记忆、重复的活有没有写成流程、有没有办法测它到底行不行。\n\n我把能直接抄的拆出来：\n\n1️⃣ 交任务像给新人写 brief\n五行模板：目标和原因 / 背景和要先读的文件 / \"做完\"长什么样 / 不要什么 / 交付前怎么自查。\n最后再加一句：开工前先问我最多 5 个问题。他说这一行的作用比模板其余部分都大。\n\n2️⃣ 记忆 = 一个纯文本文件夹\nme.md（你是谁）、voice.md（你的文风）、facts.md（可以对外说的事实）、decisions.md（决定和理由），再加一个 AGENTS.md 告诉 agent 先读什么。每个文件控制在一页左右，超了就拆。\n判断标准：同一件事要对 agent 说第二遍，说明文件夹里缺东西。\n\n3️⃣ skill：先干一遍，再让它写下来\n带 agent 把活做一次，纠正到满意，再让它把\"什么时候用、步骤、交付前检查、今天被你纠正过的每个错\"写成一页 SKILL.md。\n规则后面要写理由：\"数字绝不估算，因为这封邮件会被转发\"。有理由，agent 才会在你没想到的情况下做对。\n\n4️⃣ eval：先看日志，别急着写测试\n翻最近 30 次运行，每次标 pass/fail 加一句原因。再攒约 20 个真实案例，至少三分之一是难的。评分只用是非题（3 到 6 条），不打 1-5 分；评委换另一个模型，因为模型对自己的输出偏宽松。\n测试集和评分器要锁住，不然 agent 会把考试改简单，而不是把 skill 改好。\n\n5️⃣ 还有三块：taste.md（你反复拒绝的东西，每拒一次写一句原因）、同时跑多个 agent、接工具加定时任务。\n\n他说只做一件事的话：今天先把记忆文件夹建起来，后面都会变容易。\n\n他还给了一段\"让 agent 带你搭\"的提示词（原版 8 步，这里只列前几步）：\n\"我想给 agent 搭一套工作系统。一步一步带我做，每步等我回答再继续：先建 brain/ 文件夹（AGENTS.md、me.md、voice.md、facts.md、decisions.md……），再用不超过 25 个问题采访我来填这些文件，最后挑我最不想做的周任务，做成第一个 skill。\"\n\n你现在卡在哪一步？\nA 写 brief　B 记忆文件夹　C skill　D eval\n评论区回个字母。\n\nhttps://x.com/gregisenberg/status/2128546860163879229"
+    },
+    {
+      "id": "miu-20261212-05",
+      "status": "pending",
+      "text": "你以为 8GB 训不了大模型？Unsloth 用 SSD 卸层做到了\n\nUnsloth AI 12 月 11 日发帖称，现在能本地训练自己的 GGUF 模型。作者是 Unsloth 的开发方。\n他们让 Qwen4 训练在 8GB 显存上可行，靠 SSD、RAM 和 engram 卸载，通过 Unsloth GUI 和 Triton 内核。\n支持 Qwen4、Deepseek、Inkling 等，从 1-bit 到 BF16。\n\n谁适合：有 NVIDIA/AMD 显卡、想微调自己数据又不想上传云端的人。CPU 也能跑，但慢。\n\n上手（帮助页步骤）：\n1. 装 Unsloth Desktop（推荐，Windows/macOS/Linux 都有原生包），或 pip install --upgrade unsloth unsloth_zoo 再 pip install \"gguf>=0.17.0\"\n我加的：如果用 curl -fsSL https://unsloth.ai/install.sh | sh，先下载脚本读一遍再跑。\n2. 打开 Train 页，选已下载的 GGUF 模型（带 GGUF 标），上传你的数据集\n3. 点 Start training。第一次会配好 transformers 版本，跑完在 run 文件夹存 Q8_0 LoRA GGUF adapter\n4. Export 里选 GGUF/Llama.cpp，LoRA Only 或合并模型；Chat 里加载 run 就能用 base + adapter\n\n帮助页写的坑：\n第一步内核编译会慢 1–4 分钟。\n合并后再量化到低 bit 可能把小 LoRA 舍掉，优先用 Q8_0 或 BF16。\nMoE 模型要指定 target_parameters。\n显存不够时 offload_layers = \"auto\" 会先 GPU 再 RAM 再 SSD。\n\n帮助页例子：Qwen4-35B-A3B UD-Q4_K_XL 在 ≥32GB 系统内存下 8GB 显存就能训。\n\n收藏（我加的）：下次想微调自己的对话数据、又不想把数据传到云端时，对着这 4 步装 Desktop 开训。\n\n你现在的显卡够 8GB 吗？评论区选一个\nA 有 8GB 以上，准备本地训\nB 不到 8GB，先用 CPU 或等云端\nC 根本没显卡，只看不训\n\n来源：https://x.com/UnslothAI/status/2131392441144205573"
+    }
+  ]
+}
