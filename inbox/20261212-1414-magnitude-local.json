@@ -1,5 +1,0 @@
-{
-  "text": "别再付200美元月费了：Magnitude让笔记本跑Qwen4，月费压到0\n\nArgona 12月11日帖：停付云端200美元月费，笔记本跑私人AI，零成本。Wi-Fi关掉也能干活，聊天不离开家。\n\nMac装oMLX（25.4k星），Windows装Magnitude（17.1k星）。\n16GB+笔记本选Qwen4，8GB选Gemma 4（4.5GB）。\n再存一个无审查Qwen4 Unbound，避免过滤。\n\n上手：\n1. 取消付费订阅。\n2. Mac下载oMLX dmg，拖到应用。Windows从magnitude.dev下载安装包，或终端（我加的：先读脚本）irm https://magnitude.dev/install.ps1 | iex\n3. 打开app，选模型下载。\n4. 关Wi-Fi，连Hermes Agent或Claude Code（README：一键连Claude Code、Codex等）。\n\n坑：8GB笔记本跑大模型会热，输出慢。换小模型。\n\n收藏：下次想离线干活，直接照这4步装。\n\n你会先取消哪个订阅？评论区选一个\nA 先取消ChatGPT，本地跑Qwen4\nB 先取消Claude，本地连Code\n\n来源：https://x.com/Argona0x/status/2131403930055643160",
-  "source_url": "https://x.com/Argona0x/status/2131403930055643160",
-  "line": "L3"
-}
