@@ -1,5 +1,0 @@
-{
-  "text": "别再空聊天了：Claude Code 的技能文件夹已开源\n\nmeya. 12月9日发帖（35万浏览）：Anthropic 团队把内部 Claude Code 工作放 GitHub，免费。\n\n他们叫它第二大脑。7个仓库，无模板无向导。克隆一个，Claude Code 就知道 Anthropic 团队知道的。\n\n3个官方：\n\nanthropics/claude-code：引擎。v2.1.198 起子代理默认并行。\n\nanthropics/claude-cookbooks：编排-子代理模式的可运行笔记本。\n\nanthropics/skills：Anthropic 团队加载进 Claude 的技能文件夹。PDF、文档、幻灯片。空聊天的修复。\n\n上手（GitHub README）：\n\n1. 装 Claude Code：Windows 推荐 PowerShell 运行 irm https://claude.ai/install.ps1 | iex （我加的：先读脚本）\nMac/Linux：curl -fsSL https://claude.ai/install.sh | bash\n进项目目录运行 claude\n\n2. 装技能：在 Claude Code 里输入 /plugin marketplace add anthropics/skills\n再 /plugin install document-skills@anthropic-agent-skills\n或 example-skills@anthropic-agent-skills\n装完用「用 PDF 技能提取这个文件的表单字段」\n\n3. 子代理：源帖说 v2.1.198 起默认并行。文档页写：主代理继续工作，子代理完成后取结果。每个子代理单独会话，token 大约 3 倍。\n\n坑：并行吃额度，需要结果马上用时它会前台跑。修复：独立任务再并行。\n\n4. 社区：VoltAgent/awesome-claude-code-subagents 100+ 专家子代理，丢进 .claude/agents 就活。\n\n收藏：下次新项目从空聊天起步时，先装技能文件夹再开工。\n\n你现在 Claude Code 是空聊天还是装了技能？评论区选一个\nA 还是空聊天，今晚就装技能\nB 已经装了，想加并行子代理\n\n来源：https://x.com/birmeya/status/2130779349414826410",
-  "source_url": "https://x.com/birmeya/status/2130779349414826410",
-  "line": "L3"
-}
