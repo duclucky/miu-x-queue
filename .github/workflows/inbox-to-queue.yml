@@ -1,0 +1,35 @@
+name: inbox-to-queue
+
+# Moves ONE validated post from inbox/ into queue-content.json (see scripts/inbox_to_queue.py).
+# Writing a job IS publishing it: a browser extension posts new jobs within ~5 minutes.
+# Commits made with GITHUB_TOKEN do not start new workflow runs, and even if one did,
+# the script finds an empty inbox and makes no commit, so this cannot loop.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "inbox/**"
+  workflow_dispatch:
+  schedule:
+    - cron: "*/10 * * * *"   # safety net: picks up files left behind by the 90-minute spacing
+
+permissions:
+  contents: write
+
+concurrency:
+  group: inbox-to-queue
+  cancel-in-progress: false
+
+jobs:
+  inbox-to-queue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Process inbox (stdlib Python only), commit and push
+        run: bash scripts/commit_and_push.sh
