@@ -109,6 +109,11 @@
       "id": "miu-20261212-08",
       "status": "pending",
       "text": "别再空聊天了：Claude Code 的技能文件夹已开源\n\nmeya. 12月9日发帖（35万浏览）：Anthropic 团队把内部 Claude Code 工作放 GitHub，免费。\n\n他们叫它第二大脑。7个仓库，无模板无向导。克隆一个，Claude Code 就知道 Anthropic 团队知道的。\n\n3个官方：\n\nanthropics/claude-code：引擎。v2.1.198 起子代理默认并行。\n\nanthropics/claude-cookbooks：编排-子代理模式的可运行笔记本。\n\nanthropics/skills：Anthropic 团队加载进 Claude 的技能文件夹。PDF、文档、幻灯片。空聊天的修复。\n\n上手（GitHub README）：\n\n1. 装 Claude Code：Windows 推荐 PowerShell 运行 irm https://claude.ai/install.ps1 | iex （我加的：先读脚本）\nMac/Linux：curl -fsSL https://claude.ai/install.sh | bash\n进项目目录运行 claude\n\n2. 装技能：在 Claude Code 里输入 /plugin marketplace add anthropics/skills\n再 /plugin install document-skills@anthropic-agent-skills\n或 example-skills@anthropic-agent-skills\n装完用「用 PDF 技能提取这个文件的表单字段」\n\n3. 子代理：源帖说 v2.1.198 起默认并行。文档页写：主代理继续工作，子代理完成后取结果。每个子代理单独会话，token 大约 3 倍。\n\n坑：并行吃额度，需要结果马上用时它会前台跑。修复：独立任务再并行。\n\n4. 社区：VoltAgent/awesome-claude-code-subagents 100+ 专家子代理，丢进 .claude/agents 就活。\n\n收藏：下次新项目从空聊天起步时，先装技能文件夹再开工。\n\n你现在 Claude Code 是空聊天还是装了技能？评论区选一个\nA 还是空聊天，今晚就装技能\nB 已经装了，想加并行子代理\n\n来源：https://x.com/birmeya/status/2130779349414826410"
+    },
+    {
+      "id": "miu-20261212-09",
+      "status": "pending",
+      "text": "别再从零造小工具了：Claude Explore 点一下就复制同事的改\n\nClaude 12月9日发帖（590万浏览）：Explore 是 Claude 里找同事分享的 artifact 并做成自己版本的页面。\n\nArtifact 就是你用话描述给 Claude 做出来的东西，比如看板、计算器。\n\n公司 Team 和 Enterprise 套餐有自己的 Explore 页，任何人都能看公开页（不用登录）。\n\n公开页不在欧盟和英国。\n\n上手：\n1. 打开 claude.ai/explore，或在侧边栏选 Explore（企业版可能要管理员先开）\n2. 看到想要的，点 Make your own，描述你要改的地方，得到私人副本\n3. 分享自己的：打开 “Show on Explore”\n\nUltra 套餐可以认领用户名，公开个人主页（公开功能不在欧盟英国）。\n\n例子：Anthropic 的团队签名卡，或 Slack 喊话就种花的花园。\n\nKlaviyo 团队今年做了超过7000个 artifact。\n\n坑：公开页的副本不含已存数据；复制时可能带原文件和数据，分享前检查。Anthropic 没验证所有公开 artifact，连接账号前看它要访问什么。\n\n收藏：下次团队要做内部工具时，先翻 Explore 有没有现成的改。\n\n你团队现在有没有人在自己造小工具？评论区选一个\nA 有，下次让他分享到 Explore\nB 没有，我先从公开页找一个改\n\n来源：https://x.com/claudeai/status/2130738235211129256"
     }
   ]
 }
