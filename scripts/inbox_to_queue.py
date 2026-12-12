@@ -24,7 +24,7 @@ except Exception:  # tzdata missing
     TZ = timezone(timedelta(hours=7))
 
 MAX_JOBS_PER_RUN = 1
-MIN_SPACING_MINUTES = 60
+MIN_SPACING_MINUTES = 50
 SOURCE_REUSE_DAYS = 3
 MIN_TEXT = 50
 MAX_TEXT = 2500
