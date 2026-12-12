@@ -1,0 +1,5 @@
+{
+  "text": "你以为沙箱开了就不能克隆？Claude Code 现在允许\n\nClaude Code Changelog 12月12日发帖：Claude Code 2.1.346 已可用。\n\n新加了 sandbox.allowNewRepositories（仅 macOS）。打开后，沙箱里的命令可以在项目内克隆或新建 Git 仓库。\n\n其他实用修复（同一帖）：\n- 删除后台会话不再连带删除其他会话还在用的工作树，未提交改动会留下。\n- 大多数模型上，代码审查在中等及以上努力时会检查项目规则，清理单独处理。\n- 按 Esc 取消 /compact、! 命令或 /rewind 后，下一条消息不再被忽略。\n- 长对话因大 CLAUDE.md 变化报 “Prompt is too long” 的问题修了，摘要也不会在输出上限被截断。\n\nBash 现在会加载你 shell profile 里的别名和函数。\n\n上手：更新到 2.1.346。macOS 用户在配置里打开 sandbox.allowNewRepositories。\n\n坑：这是新允许的，克隆仍要注意权限和安全。沙箱仍限制其他东西。\n\n收藏：下次沙箱里想 git clone 时，先确认这个设置开了。\n\n你会先用哪个？评论区选一个\nA 开 sandbox.allowNewRepositories，沙箱内克隆仓库\nB 更新后测试 Esc 后是否还不理人\n\n来源：https://x.com/ClaudeCodeLog/status/2131563675374743689",
+  "source_url": "https://x.com/ClaudeCodeLog/status/2131563675374743689",
+  "line": "L1"
+}
