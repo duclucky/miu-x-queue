@@ -55,6 +55,13 @@
       "line": "L1",
       "appended_at": "2026-12-12T22:00:42+07:00",
       "inbox_file": "20261212-1659-claude-sandbox-git.json"
+    },
+    {
+      "id": "miu-20261212-13",
+      "source_url": "https://x.com/Voxyz_ai/status/2131539538401255699",
+      "line": "L1",
+      "appended_at": "2026-12-12T23:00:26+07:00",
+      "inbox_file": "20261212-1759-astra-agents-rules.json"
     }
   ]
 }
