@@ -1,0 +1,5 @@
+{
+  "text": "别再从零造小工具了：Claude Explore 点一下就复制同事的改\n\nClaude 12月9日发帖（590万浏览）：Explore 是 Claude 里找同事分享的 artifact 并做成自己版本的页面。\n\nArtifact 就是你用话描述给 Claude 做出来的东西，比如看板、计算器。\n\n公司 Team 和 Enterprise 套餐有自己的 Explore 页，任何人都能看公开页（不用登录）。\n\n公开页不在欧盟和英国。\n\n上手：\n1. 打开 claude.ai/explore，或在侧边栏选 Explore（企业版可能要管理员先开）\n2. 看到想要的，点 Make your own，描述你要改的地方，得到私人副本\n3. 分享自己的：打开 “Show on Explore”\n\nUltra 套餐可以认领用户名，公开个人主页（公开功能不在欧盟英国）。\n\n例子：Anthropic 的团队签名卡，或 Slack 喊话就种花的花园。\n\nKlaviyo 团队今年做了超过7000个 artifact。\n\n坑：公开页的副本不含已存数据；复制时可能带原文件和数据，分享前检查。Anthropic 没验证所有公开 artifact，连接账号前看它要访问什么。\n\n收藏：下次团队要做内部工具时，先翻 Explore 有没有现成的改。\n\n你团队现在有没有人在自己造小工具？评论区选一个\nA 有，下次让他分享到 Explore\nB 没有，我先从公开页找一个改\n\n来源：https://x.com/claudeai/status/2130738235211129256",
+  "source_url": "https://x.com/claudeai/status/2130738235211129256",
+  "line": "L1"
+}
