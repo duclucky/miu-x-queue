@@ -28,7 +28,10 @@ MIN_SPACING_MINUTES = 50
 SOURCE_REUSE_DAYS = 3
 MIN_TEXT = 50
 MAX_TEXT = 2500
-LINES = {"L1", "L2", "L3", "L4", "L5", "L6"}
+LINES = {"L1", "L2", "L3", "L4", "L5", "L6", "L7"}
+OPINION_LINE = "L7"                       # Miu 观点: first-person opinion post, no source
+OPINION_SOURCE_SENTINELS = {"", "none", "opinion"}   # accepted values of source_url for L7
+LINK_RE = re.compile(r"(?:https?://|www\.)\S+|\b[\w-]+\.(?:com|cn|dev|ai|io|app|net|org|co|xyz|me)\b(?:/\S*)?", re.I)
 BAD_MARKERS = ["PLACEHOLDER", "ORIGINAL_CONTENT", "FULL_CONTENT_FROM_FILE", "TOO_LONG_TO_EMBED"]
 TEMPLATE_PATTERNS = [
     re.compile(r"<[A-Za-z_][\w\-. ]{0,40}>"),   # <id>, <final post>
@@ -199,13 +202,22 @@ def check_file(text_raw, existing_texts, recent_urls):
         return None, "text is identical to an existing job in queue-content.json or queue.json"
     line = data.get("line")
     if line is not None and line not in LINES:
-        return None, '"line" must be one of L1..L6'
+        return None, '"line" must be one of L1..L7'
     src = data.get("source_url")
-    if src is not None:
-        if not isinstance(src, str) or not re.match(r"^https?://", src.strip(), re.I):
-            return None, '"source_url" must be an http(s) URL'
-        if norm_url(src) in recent_urls:
-            return None, "source_url was already used in the last %d days" % SOURCE_REUSE_DAYS
+    if line == OPINION_LINE:
+        if src is not None and (not isinstance(src, str) or src.strip().lower() not in OPINION_SOURCE_SENTINELS):
+            return None, 'L7 opinion post: "source_url" must be "" (or omitted)'
+        m = LINK_RE.search(text)
+        if m:
+            return None, "L7 opinion post must contain no link (%r)" % m.group(0)[:60]
+        if re.search(r"来源\s*[:：]", text):
+            return None, "L7 opinion post must not have a 来源 line"
+        return {"text": text, "source_url": "", "line": line}, None
+    # L1..L6 (and files without a line) are source-based and need a source URL
+    if not isinstance(src, str) or not re.match(r"^https?://", src.strip(), re.I):
+        return None, '"source_url" is required for source-based posts and must be an http(s) URL'
+    if norm_url(src) in recent_urls:
+        return None, "source_url was already used in the last %d days" % SOURCE_REUSE_DAYS
     return {"text": text, "source_url": src, "line": line}, None
 
 
