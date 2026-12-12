@@ -1,0 +1,5 @@
+{
+  "text": "你以为 8GB 显存训不了 Qwen4？Unsloth 用自动卸载跑得动\n\nUnsloth AI 12月11日帖（23万浏览）：现在可以本地训练自己的 GGUF。作者是 Unsloth 的开发方。\n\n他们让 Qwen4 训练在 8GB 显存上可行，靠 SSD、RAM 和 engram 卸载。\n\n上手（帮助页）：\n1. 先升级 Unsloth 和 gguf 包，需要 transformers 5.18 以上版本\n2. 加载模型时设置 offload_layers 为 auto，它会自动把层卸到内存和 SSD，推荐系统内存至少 32GB\n3. 不想写代码的人可以直接下载 Unsloth Desktop，在界面里选 GGUF 开始训练（README）\n\n坑：内存不够会 thrashing SSD，速度明显掉。帮助页说约 5-6GB 显存就能跑注意力层 LoRA。\n\n收藏：下次想本地微调 Qwen4 时，先确认内存够再开自动卸载。\n\n你机器内存够 32GB 吗？评论区选一个\nA 够 32GB，今晚试 8GB 显存训练\nB 不到 32GB，先看小模型笔记本\n\n来源：https://x.com/UnslothAI/status/2131392441144205573",
+  "source_url": "https://x.com/UnslothAI/status/2131392441144205573",
+  "line": "L3"
+}
