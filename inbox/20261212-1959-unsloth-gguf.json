@@ -1,0 +1,5 @@
+{
+  "text": "别再等大显卡了：Unsloth 让 8GB 显存微调 Qwen4\n\nUnsloth AI 12月11日发帖（24万浏览）：现在可以本地训练自己的 GGUF。\n\n他们让 Qwen4 在 8GB 显存上训练成为可能。用 SSD、内存和 engram 卸载，通过 GUI 和 Triton 内核。\n\n作者是 Unsloth 的开发方。\n\n帮助页写：Qwen4-35B-A3B 的 UD-Q4_K_XL 用 8GB 显存加至少 32GB 内存，自动卸载就能跑。注意力 LoRA + 1024 token 大约占 5-6GB。\n\n上手：\n1. 从 GitHub 下载 Unsloth Desktop（Windows 有 exe）\n2. 打开 Train 页，选带 GGUF 标的已下载模型，上传数据集\n3. 点 Start training。第一步编译多 1-4 分钟，结束得到 Q8_0 LoRA 适配器\n\n坑：序列更长会多吃显存，先用短序列测。\n\n收藏：下次想本地微调自己的数据时，直接开 Desktop 选 GGUF 开训。\n\n你现在的显卡是多少 GB？评论区选一个\nA 8GB 或更少，先确认内存再试\nB 超过 8GB，直接开训更大模型\n\n来源：https://x.com/UnslothAI/status/2131392441144205573",
+  "source_url": "https://x.com/UnslothAI/status/2131392441144205573",
+  "line": "L3"
+}
