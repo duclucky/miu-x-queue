@@ -62,6 +62,13 @@
       "line": "L1",
       "appended_at": "2026-12-12T23:00:26+07:00",
       "inbox_file": "20261212-1759-astra-agents-rules.json"
+    },
+    {
+      "id": "miu-20261213-01",
+      "source_url": "",
+      "line": "L7",
+      "appended_at": "2026-12-13T00:00:33+07:00",
+      "inbox_file": "20261212-2059-opinion-full-goal.json"
     }
   ]
 }
