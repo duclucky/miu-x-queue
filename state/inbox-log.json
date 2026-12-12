@@ -34,6 +34,13 @@
       "line": "L1",
       "appended_at": "2026-12-12T19:01:10+07:00",
       "inbox_file": "20261212-1416-claude-explore-artifacts.json"
+    },
+    {
+      "id": "miu-20261212-10",
+      "source_url": "https://x.com/robiartec/status/2131452667775860809",
+      "line": "L3",
+      "appended_at": "2026-12-12T20:00:18+07:00",
+      "inbox_file": "20261212-1500-karpathy-claude-md.json"
     }
   ]
 }

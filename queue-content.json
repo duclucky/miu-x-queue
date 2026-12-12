@@ -114,6 +114,11 @@
       "id": "miu-20261212-09",
       "status": "pending",
       "text": "别再从零造小工具了：Claude Explore 点一下就复制同事的改\n\nClaude 12月9日发帖（590万浏览）：Explore 是 Claude 里找同事分享的 artifact 并做成自己版本的页面。\n\nArtifact 就是你用话描述给 Claude 做出来的东西，比如看板、计算器。\n\n公司 Team 和 Enterprise 套餐有自己的 Explore 页，任何人都能看公开页（不用登录）。\n\n公开页不在欧盟和英国。\n\n上手：\n1. 打开 claude.ai/explore，或在侧边栏选 Explore（企业版可能要管理员先开）\n2. 看到想要的，点 Make your own，描述你要改的地方，得到私人副本\n3. 分享自己的：打开 “Show on Explore”\n\nUltra 套餐可以认领用户名，公开个人主页（公开功能不在欧盟英国）。\n\n例子：Anthropic 的团队签名卡，或 Slack 喊话就种花的花园。\n\nKlaviyo 团队今年做了超过7000个 artifact。\n\n坑：公开页的副本不含已存数据；复制时可能带原文件和数据，分享前检查。Anthropic 没验证所有公开 artifact，连接账号前看它要访问什么。\n\n收藏：下次团队要做内部工具时，先翻 Explore 有没有现成的改。\n\n你团队现在有没有人在自己造小工具？评论区选一个\nA 有，下次让他分享到 Explore\nB 没有，我先从公开页找一个改\n\n来源：https://x.com/claudeai/status/2130738235211129256"
+    },
+    {
+      "id": "miu-20261212-10",
+      "status": "pending",
+      "text": "你以为 AI 会先想清楚再写？它默认直接动手\n\nrob. 12月11日发帖（9万浏览）：Karpathy 启发的 CLAUDE.md 到了 GitHub 热门第一，240k 星。\n\n他自称把 Claude 代理准确率从 65% 提到 94%。\n\n文件只有 65 行左右，4 条规矩（README / CLAUDE.md）：\n\n1. 先思考：明确写出假设，有多种解释就列出来，不清楚就问。\n2. 简洁优先：只写要求的，单次用的代码不加抽象。200 行能改成 50 行就重写。\n3. 精准修改：只动必须的，不重构没坏的，自己制造的无用代码才删。\n4. 目标驱动：把任务变成可验证的，比如先写失败测试再让它过。\n\n上手（README，12月12日读取）：\n1. Claude Code 里输入：\n/plugin marketplace add forrestchang/andrej-karpathy-skills\n/plugin install andrej-karpathy-skills@karpathy-skills\n2. 或手动：在项目根目录运行 curl -o CLAUDE.md https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md\n（我加的：先看脚本内容再运行）\nCursor 用户：仓库里有 .cursor/rules 文件，打开项目自动生效。\n\n坑（文件写的）：偏向谨慎而不是速度，简单任务自己判断。\n\n收藏：下次让 AI 写大功能前，先把这份文件丢进项目。\n\n你会让 AI 默认先问再写吗？评论区选一个\nA 常开，逼它问清楚\nB 只在大改动时开\n\n来源：https://x.com/robiartec/status/2131452667775860809"
     }
   ]
 }
