@@ -41,6 +41,13 @@
       "line": "L3",
       "appended_at": "2026-12-12T20:00:18+07:00",
       "inbox_file": "20261212-1500-karpathy-claude-md.json"
+    },
+    {
+      "id": "miu-20261212-11",
+      "source_url": "https://x.com/UnslothAI/status/2131392441144205573",
+      "line": "L3",
+      "appended_at": "2026-12-12T21:00:06+07:00",
+      "inbox_file": "20261212-1559-unsloth-gguf-8gb.json"
     }
   ]
 }
