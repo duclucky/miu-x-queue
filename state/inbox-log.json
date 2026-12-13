@@ -232,6 +232,22 @@
       "line": "L7",
       "appended_at": "2026-12-13T23:00:33+07:00",
       "inbox_file": "20261213-2059-opinion-lock-deps.json"
+    },
+    {
+      "id": "miu-20261214-01",
+      "source_url": "https://github.com/heygen-com/hyperframes",
+      "line": "L8",
+      "appended_at": "2026-12-14T00:00:58+07:00",
+      "inbox_file": "20261213-2200-roundup-video-skills.json",
+      "repos": [
+        "heygen-com/hyperframes",
+        "kajisho5/ffmpeg-skill",
+        "krillinai/opencreator",
+        "latent-spaces/brag",
+        "lemomo-ai/lemo-opuscar",
+        "nexu-io/openmotion",
+        "vincentwei1021/video-shotcraft"
+      ]
     }
   ]
 }
