@@ -188,6 +188,13 @@
       "line": "L2",
       "appended_at": "2026-12-13T18:00:58+07:00",
       "inbox_file": "20261213-1459-faceless-yt-rpm.json"
+    },
+    {
+      "id": "miu-20261213-15",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "line": "L1",
+      "appended_at": "2026-12-13T19:00:50+07:00",
+      "inbox_file": "20261213-1559-gpt-astra-3x.json"
     }
   ]
 }
