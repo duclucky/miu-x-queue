@@ -202,6 +202,22 @@
       "line": "L7",
       "appended_at": "2026-12-13T20:00:31+07:00",
       "inbox_file": "20261213-1659-opinion-step-confirm.json"
+    },
+    {
+      "id": "miu-20261213-17",
+      "source_url": "https://github.com/mattpocock/skills",
+      "line": "L8",
+      "appended_at": "2026-12-13T21:00:07+07:00",
+      "inbox_file": "20261213-1759-roundup-coding-skills.json",
+      "repos": [
+        "affaan-m/ecc",
+        "anthropics/skills",
+        "garrytan/gstack",
+        "graphify-labs/graphify",
+        "juliusbrussee/caveman",
+        "mattpocock/skills",
+        "thedotmack/claude-mem"
+      ]
     }
   ]
 }
