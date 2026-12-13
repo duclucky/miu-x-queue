@@ -157,6 +157,13 @@
       "line": "L5",
       "appended_at": "2026-12-13T15:00:33+07:00",
       "inbox_file": "20261213-1159-terminal-claude.json"
+    },
+    {
+      "id": "miu-20261213-12",
+      "source_url": "",
+      "line": "L7",
+      "appended_at": "2026-12-13T16:00:33+07:00",
+      "inbox_file": "20261213-1259-opinion-ai-standards.json"
     }
   ]
 }
