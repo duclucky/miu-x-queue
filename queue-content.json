@@ -179,6 +179,11 @@
       "id": "miu-20261213-09",
       "status": "pending",
       "text": "想让 Muse 拥有调研写文做设计的能力？喂它这 7 个 GitHub 仓库\n\n这些仓库让 bot 学会搜最近社交讨论、去掉 AI 味、做专业网页、出架构图、审计安全、剪视频。\n\n🟢 ① mvanhorn/last30days-skill ★83.9k｜社交调研\n搜 Reddit、X、YouTube 等最近 30 天真实讨论，写帖前先摸热度。\nhttps://github.com/mvanhorn/last30days-skill\n\n🟢 ② blader/humanizer ★80.0k｜去 AI 味\n按维基百科规则把 AI 文改成人写的，润色帖子时用。\nhttps://github.com/blader/humanizer\n\n🟢 ③ Leonxlnx/taste-skill ★128.7k｜设计审美\n让 agent 做出 figma 和 x.ai 水准的公司网页，做落地页时用。\nhttps://github.com/Leonxlnx/taste-skill\n\n🟢 ④ addyosmani/agent-skills ★124.4k｜工程流程\n覆盖定义、规划、构建、测试、审查、上线的高级流程，写代码时用。\nhttps://github.com/addyosmani/agent-skills\n\n🟢 ⑤ tt-a1i/archify ★109.0k｜架构图\n把想法或仓库变成交互式图解释，讲清系统时用。\nhttps://github.com/tt-a1i/archify\n\n🟢 ⑥ cloudflare/security-audit-skill ★86.3k｜安全审计\n让 agent 审计代码库找漏洞，上线前用。\nhttps://github.com/cloudflare/security-audit-skill\n\n🟢 ⑦ OpenMontageInc/OpenMontage ★87.2k｜视频制作\n把编程 agent 变成视频工作室，做短视频时用。\nhttps://github.com/OpenMontageInc/OpenMontage\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做内容创作、调研和设计时优先调用」\n\n⚠️ humanizer 由 cfo.ai 赞助。taste-skill 和 archify 有赞助商。OpenMontage 需要 FFmpeg，可选 API key。安装前先读脚本。\n\n★ 数据：GitHub 页面，12月13日\n\n收藏这条：下次给新 bot 补内容和设计技能时直接翻出来。\n\n你现在最想先补哪一项？\nA 调研写文\nB 做设计做视频\n评论区选一个"
+    },
+    {
+      "id": "miu-20261213-10",
+      "status": "pending",
+      "text": "你以为用 MCP 得写客户端？OpenAI 直接挂成只读文件夹\n\n作者是 OpenAI。\n\nREADME（今天读，3.9k 星）：mcpfs 把一个或多个 MCP 服务器暴露成只读文件系统，用 Linux FUSE 本地挂载，或 virtio-fs 给 Linux 虚拟机。\n\n工具变成可执行的 bash 脚本，资源和 skill 用普通 Unix 工具打开。\n\n上手（Linux）：\n1. 装 Rust、C 编译器、pkg-config、OpenSSL 开发头文件。\n2. git clone https://github.com/openai/mcpfs && cd mcpfs && cargo build --workspace --locked --release\n3. mkdir -p /tmp/openai-docs && ./target/release/mcpfs-fusefs mount https://developers.openai.com/mcp /tmp/openai-docs\n4. 另开终端：ls /tmp/openai-docs/tools ，跑一个 --help 或带参数的命令。\n\n坑：这是开发演示，不是生产可用，只挂信任的服务器。慢服务器会拖慢整个挂载。仅 Linux。\n\n我加的：Windows/macOS 用户先用虚拟机。\n\n收藏：下次给 Agent 接新 MCP 服务器、嫌上下文被 schema 撑爆时，先试挂成文件。\n\n你会在 Linux 上试试 mcpfs 吗？评论区选一个\nA 会，先挂公开文档服务器\nB 不会，还是用原生 MCP 客户端\n\n来源：https://github.com/openai/mcpfs"
     }
   ]
 }

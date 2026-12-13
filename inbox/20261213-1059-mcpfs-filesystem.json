@@ -1,5 +1,0 @@
-{
-  "text": "你以为用 MCP 得写客户端？OpenAI 直接挂成只读文件夹\n\n作者是 OpenAI。\n\nREADME（今天读，3.9k 星）：mcpfs 把一个或多个 MCP 服务器暴露成只读文件系统，用 Linux FUSE 本地挂载，或 virtio-fs 给 Linux 虚拟机。\n\n工具变成可执行的 bash 脚本，资源和 skill 用普通 Unix 工具打开。\n\n上手（Linux）：\n1. 装 Rust、C 编译器、pkg-config、OpenSSL 开发头文件。\n2. git clone https://github.com/openai/mcpfs && cd mcpfs && cargo build --workspace --locked --release\n3. mkdir -p /tmp/openai-docs && ./target/release/mcpfs-fusefs mount https://developers.openai.com/mcp /tmp/openai-docs\n4. 另开终端：ls /tmp/openai-docs/tools ，跑一个 --help 或带参数的命令。\n\n坑：这是开发演示，不是生产可用，只挂信任的服务器。慢服务器会拖慢整个挂载。仅 Linux。\n\n我加的：Windows/macOS 用户先用虚拟机。\n\n收藏：下次给 Agent 接新 MCP 服务器、嫌上下文被 schema 撑爆时，先试挂成文件。\n\n你会在 Linux 上试试 mcpfs 吗？评论区选一个\nA 会，先挂公开文档服务器\nB 不会，还是用原生 MCP 客户端\n\n来源：https://github.com/openai/mcpfs",
-  "source_url": "https://github.com/openai/mcpfs",
-  "line": "L3"
-}

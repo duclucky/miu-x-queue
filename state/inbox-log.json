@@ -143,6 +143,13 @@
         "openmontageinc/openmontage",
         "tt-a1i/archify"
       ]
+    },
+    {
+      "id": "miu-20261213-10",
+      "source_url": "https://github.com/openai/mcpfs",
+      "line": "L3",
+      "appended_at": "2026-12-13T14:00:27+07:00",
+      "inbox_file": "20261213-1059-mcpfs-filesystem.json"
     }
   ]
 }
