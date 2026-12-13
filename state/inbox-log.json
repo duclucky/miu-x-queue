@@ -150,6 +150,13 @@
       "line": "L3",
       "appended_at": "2026-12-13T14:00:27+07:00",
       "inbox_file": "20261213-1059-mcpfs-filesystem.json"
+    },
+    {
+      "id": "miu-20261213-11",
+      "source_url": "https://x.com/theo/status/2131925198052180355",
+      "line": "L5",
+      "appended_at": "2026-12-13T15:00:33+07:00",
+      "inbox_file": "20261213-1159-terminal-claude.json"
     }
   ]
 }
