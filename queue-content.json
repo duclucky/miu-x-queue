@@ -149,6 +149,11 @@
       "id": "miu-20261213-03",
       "status": "pending",
       "text": "AI 写的代码一堆多余？它靠的是没先查现成的\n\nDietrichGebert 的 ponytail 仓库（README，12月12日读，210.2k 星）：让 AI 代理像最懒的资深开发一样思考。最好的代码是你没写的。\n\n作者是 ponytail 的开发方。\n\n基准（README）：39 任务含真实 FastAPI+React 仓库，Opus 5.5，各跑 5 次。少 53% 代码、41% 时间、26% 成本、45% token。高风险逻辑带测试 68%→98%。\n\n日期选择器例子：无它写 335 行（装库或手写日历）。有它先看仓库有 Input，浏览器有原生，10 行。\n\n梯子（写前）：这需要存在吗 → 仓库里有没有 → 标准库 → 原生 → 已装依赖 → 一行能行吗 → 才写最小加小测试。\n\n上手（Claude Code）：\n1. /plugin marketplace add DietrichGebert/ponytail\n2. /plugin install ponytail@ponytail\n\n用 /ponytail-review 审查 diff：查 bug、安全、负载、缺测试，并建议砍什么。\n\n新 /ponytail-task-to-pr：给任务就建分支开 PR，多轮审查到干净（不自动合并）。\n\n坑：只从官方 GitHub 或 npm 装。有 .exe 的不是。Band（显示成本等）需 Claude Code 2.1.290+ 终端或桌面，VS Code 聊天不显示。\n\n我加的：简单任务可关，大改动再开。\n\n收藏：下次让 AI 写大功能前，先装上再让它查现成的。\n\n你现在的 AI 会先查仓库再写吗？评论区选一个\nA 会，先查现成再动手\nB 不会，直接写新代码\n\n来源：https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "id": "miu-20261213-04",
+      "status": "pending",
+      "text": "想让 Muse 拥有自动化工作流能力？喂它这 7 个 GitHub 仓库\n\n这些仓库让 bot 学会搭流程、跑浏览器任务、做多智能体协作。\n\n🟢 ① obra/superpowers ★336.8k｜技能框架\n给 coding agents 完整开发方法论，原生支持 Muse 插件。\nhttps://github.com/obra/superpowers\n\n🟢 ② n8n-io/n8n ★213.9k｜工作流自动化\n可视化搭 AI 工作流，1500+ 集成，可自托管或云端。\nhttps://github.com/n8n-io/n8n\n\n🟢 ③ Significant-Gravitas/AutoGPT ★188.5k｜多智能体\n给内容、销售、研究等配专家团队，可自托管。\nhttps://github.com/Significant-Gravitas/AutoGPT\n\n🟢 ④ langgenius/dify ★162.9k｜Agentic 工作流\n一站式建 Agentic 流程和 RAG，支持多种模型。\nhttps://github.com/langgenius/dify\n\n🟢 ⑤ browser-use/browser-use ★123.3k｜浏览器代理\n让 agent 在真实浏览器里执行任务，支持 MCP。\nhttps://github.com/browser-use/browser-use\n\n🟢 ⑥ D4Vinci/Scrapling ★109.2k｜网页爬取\n处理从单请求到全规模爬取，自带 MCP 服务。\nhttps://github.com/D4Vinci/Scrapling\n\n🟢 ⑦ google-gemini/gemini-cli ★109.9k｜终端代理\n把 Gemini 直接带进终端的开源 AI agent。\nhttps://github.com/google-gemini/gemini-cli\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做自动化和技能扩展时优先调用」\n\n⚠️ n8n 安装脚本用 curl|bash，先读脚本再跑。AutoGPT 平台有付费选项。\n\n★ 数据：GitHub 页面，12月12日\n\n收藏这条：下次给新 bot 补自动化技能时直接翻出来。\n\n你现在最想先补哪一项？\nA 工作流自动化\nB 浏览器任务\n评论区选一个"
     }
   ]
 }

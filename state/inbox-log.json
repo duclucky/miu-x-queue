@@ -83,6 +83,22 @@
       "line": "L3",
       "appended_at": "2026-12-13T07:00:28+07:00",
       "inbox_file": "20261212-2259-ponytail-lazy-agent.json"
+    },
+    {
+      "id": "miu-20261213-04",
+      "source_url": "https://github.com/obra/superpowers",
+      "line": "L8",
+      "appended_at": "2026-12-13T08:00:08+07:00",
+      "inbox_file": "20261212-2359-roundup-automation-skills.json",
+      "repos": [
+        "browser-use/browser-use",
+        "d4vinci/scrapling",
+        "google-gemini/gemini-cli",
+        "langgenius/dify",
+        "n8n-io/n8n",
+        "obra/superpowers",
+        "significant-gravitas/autogpt"
+      ]
     }
   ]
 }
