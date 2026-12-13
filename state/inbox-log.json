@@ -127,6 +127,22 @@
       "line": "L7",
       "appended_at": "2026-12-13T12:00:56+07:00",
       "inbox_file": "20261213-0859-opinion-draft-first.json"
+    },
+    {
+      "id": "miu-20261213-09",
+      "source_url": "https://github.com/mvanhorn/last30days-skill",
+      "line": "L8",
+      "appended_at": "2026-12-13T13:00:14+07:00",
+      "inbox_file": "20261213-0959-roundup-content-skills.json",
+      "repos": [
+        "addyosmani/agent-skills",
+        "blader/humanizer",
+        "cloudflare/security-audit-skill",
+        "leonxlnx/taste-skill",
+        "mvanhorn/last30days-skill",
+        "openmontageinc/openmontage",
+        "tt-a1i/archify"
+      ]
     }
   ]
 }
