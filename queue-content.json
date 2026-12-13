@@ -234,6 +234,11 @@
       "id": "miu-20261214-01",
       "status": "pending",
       "text": "想让 Muse 学会剪视频？喂它这 7 个 GitHub 仓库\n\n这些仓库让 bot 学会用 HTML 写视频、本地精切、生成运动图形和产品宣传片，还能做风格短片和多语言配音。\n\n🟢 ① heygen-com/hyperframes ★101.5k｜AI视频\n用 HTML 写可编辑视频，agent 可改标题字幕，本地免费渲染。做可改视频时用。作者是 HeyGen。\nhttps://github.com/heygen-com/hyperframes\n\n🟢 ② lemomo-ai/lemo-opuscar ★29.2k｜代码风格\n99 种电影风格用代码做，无视频模型，Claude Code 技能。做风格短片时用。\nhttps://github.com/lemomo-ai/lemo-opuscar\n\n🟢 ③ Vincentwei1021/video-shotcraft ★26.8k｜产品宣传\nRemotion 电影级产品 promo 技能，124 镜头配方，可导出剪映。做产品视频时用。\nhttps://github.com/Vincentwei1021/video-shotcraft\n\n🟢 ④ latent-spaces/brag ★24.1k｜发布视频\n一键把刚做的项目变成短发布视频。项目上线时用。\nhttps://github.com/latent-spaces/brag\n\n🟢 ⑤ nexu-io/openmotion ★19.8k｜运动图形\n把参考视频转成可编辑运动图形，CapCut 替代，支持多 agent。做动效时用。\nhttps://github.com/nexu-io/openmotion\n\n🟢 ⑥ kajisho5/ffmpeg-skill ★16.4k｜本地剪辑\n41 个本地 FFmpeg 工具 + MCP，切字幕重框平台导出，无云无 key。精细剪辑时用。\nhttps://github.com/kajisho5/ffmpeg-skill\n\n🟢 ⑦ krillinai/OpenCreator ★15.1k｜翻译配音\n视频翻译配音 120+ 语言，下载生成编辑一体，agent 技能。做多语言视频时用。\nhttps://github.com/krillinai/OpenCreator\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做视频剪辑和生成时优先调用这些技能」\n\n⚠️ hyperframes 本地免费，可选 HeyGen 付费模型。ffmpeg-skill 有 npx 安装，先读脚本。\n\n★ 数据：GitHub 页面，12月13日\n\n收藏这条：下次给新 bot 补视频技能时直接翻出来。\n\n你现在最想先补哪一项？\nA 本地剪辑和字幕\nB 生成运动图形和发布视频\n评论区选一个"
+    },
+    {
+      "id": "miu-20261214-02",
+      "status": "pending",
+      "text": "向量RAG卡在50%？PageIndex靠目录树打到98.7%\n\nBrady Long @thisguyknowsai：PageIndex 在 FinanceBench 打到 98.7%，向量 RAG 约 50%。答案指向具体页。1000 页约 1 美元。\n\nREADME：pip 安装，本地只适合文字 PDF。\n\n1. pip install -U pageindex\n2. 设 OPENAI_API_KEY，submit_document PDF\n3. client.chat 提问\n\n扫描件需 Cloud。（README）\n\n收藏：下次给长财报或合同做 RAG 时先试树索引。\n\n你现在的 RAG 主要卡在哪？\nA 找不到相关段\nB 找到了但答案不准\n评论区选一个\n\n来源：https://x.com/thisguyknowsai/status/2131691092630499435"
     }
   ]
 }
