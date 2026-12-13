@@ -1,0 +1,5 @@
+{
+  "text": "别再用 6.2 Astra 了：GPT-6.3 给 Plus 用户直接 3 倍额度\n\nOpenAI 12月11日在官网发布 GPT-6.3 Astra。\n\n作者是 OpenAI。\n\nPlus、Pro 和 Business 用户用它的额度是 GPT-6.2 Astra 的 3 倍。\n\n第一次能直接感知视频里的动作和声音，不再只靠转录或静止帧。\n\n在 Codex 里可以开启 persistent mode，让它独立工作数小时甚至超过一天，反复检查并改进。\n\n上手：\n1. 打开 ChatGPT 或 Codex，点模型选择器，选 GPT-6.3 Astra。\n2. 如果列表里没有，刷新页面或等几天，因为分阶段上线。\n3. 上传视频，让它分析动作和声音的同步细节。\n\n坑：移动端可能需要手动点选；Enterprise 工作区管理员可能还没开放。\n\n我加的：先用一段短视频测试它能不能听出背景声变化。\n\n收藏这条：下次做视频内容分析或跑长任务时，先切到 6.3 Astra。\n\n你现在做视频分析用哪个？\nA 已经切到 GPT-6.3 Astra\nB 还在用 6.2 或其他模型\n评论区选一个\n\n来源：https://openai.com/index/introducing-gpt-6-3-astra/",
+  "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "line": "L1"
+}
