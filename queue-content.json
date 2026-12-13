@@ -144,6 +144,11 @@
       "id": "miu-20261213-02",
       "status": "pending",
       "text": "Claude Duet 不等你开口就开工，还把散步待办变成 PR\n\n作者是 Claude Code 的负责人。\n\nBoris Cherny 12月10日发帖（25.3万浏览）：散步时跟 Duet 讲待办清单，回到家 Claude 要么有能跑的 PR，要么代码已经合并好了。\n\n同一个线程里可以开 Project 或 Claude Code 会话，或查电脑上正在跑的那个。\n\n官方：Duet 出研究预览，主动检查连接的工具如邮件和日历，不等你问就捡任务。Pro、Max、Ultra、Team 套餐无等待名单，150多国可用。\n\n上手：打开 Claude，连接邮箱和日历，试试让 Duet 处理一个待办。\n\n坑：它可能自己动手，审查 PR 前确认。\n\n收藏：下次出门散步或通勤时，把待办丢给 Duet 试试。\n\n你会让 Duet 主动查邮件吗？评论区选一个\nA 会，先连上试一周\nB 不会，还是手动发指令\n\n来源：https://x.com/bcherny/status/2131105499487887415"
+    },
+    {
+      "id": "miu-20261213-03",
+      "status": "pending",
+      "text": "AI 写的代码一堆多余？它靠的是没先查现成的\n\nDietrichGebert 的 ponytail 仓库（README，12月12日读，210.2k 星）：让 AI 代理像最懒的资深开发一样思考。最好的代码是你没写的。\n\n作者是 ponytail 的开发方。\n\n基准（README）：39 任务含真实 FastAPI+React 仓库，Opus 5.5，各跑 5 次。少 53% 代码、41% 时间、26% 成本、45% token。高风险逻辑带测试 68%→98%。\n\n日期选择器例子：无它写 335 行（装库或手写日历）。有它先看仓库有 Input，浏览器有原生，10 行。\n\n梯子（写前）：这需要存在吗 → 仓库里有没有 → 标准库 → 原生 → 已装依赖 → 一行能行吗 → 才写最小加小测试。\n\n上手（Claude Code）：\n1. /plugin marketplace add DietrichGebert/ponytail\n2. /plugin install ponytail@ponytail\n\n用 /ponytail-review 审查 diff：查 bug、安全、负载、缺测试，并建议砍什么。\n\n新 /ponytail-task-to-pr：给任务就建分支开 PR，多轮审查到干净（不自动合并）。\n\n坑：只从官方 GitHub 或 npm 装。有 .exe 的不是。Band（显示成本等）需 Claude Code 2.1.290+ 终端或桌面，VS Code 聊天不显示。\n\n我加的：简单任务可关，大改动再开。\n\n收藏：下次让 AI 写大功能前，先装上再让它查现成的。\n\n你现在的 AI 会先查仓库再写吗？评论区选一个\nA 会，先查现成再动手\nB 不会，直接写新代码\n\n来源：https://github.com/DietrichGebert/ponytail"
     }
   ]
 }

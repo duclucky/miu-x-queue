@@ -76,6 +76,13 @@
       "line": "L1",
       "appended_at": "2026-12-13T06:01:30+07:00",
       "inbox_file": "20261212-2159-claude-duet-walk.json"
+    },
+    {
+      "id": "miu-20261213-03",
+      "source_url": "https://github.com/DietrichGebert/ponytail",
+      "line": "L3",
+      "appended_at": "2026-12-13T07:00:28+07:00",
+      "inbox_file": "20261212-2259-ponytail-lazy-agent.json"
     }
   ]
 }
