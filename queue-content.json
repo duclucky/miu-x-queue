@@ -219,6 +219,11 @@
       "id": "miu-20261213-17",
       "status": "pending",
       "text": "想让 Muse 写代码更稳？喂它这 7 个 GitHub 仓库\n\n这些仓库给 bot 装上工程技能、审查拦截、跨会话记忆、省 token 和代码图谱，让写代码少出错多记住。\n\n🟢 ① mattpocock/skills ★346.0k｜工程技能\n小而可组合技能，对齐需求做 TDD 和架构改进，写稳代码时用。\nhttps://github.com/mattpocock/skills\n\n🟢 ② affaan-m/ECC ★322.1k｜工程系统\n计划测试审查记忆一体化系统，写复杂项目时用。\nhttps://github.com/affaan-m/ECC\n\n🟢 ③ anthropics/skills ★207.6k｜官方技能\n官方技能示例含文档创建和测试，参考标准格式时用。\nhttps://github.com/anthropics/skills\n\n🟢 ④ Graphify-Labs/graphify ★160.4k｜代码图谱\n把代码库变成可查询知识图谱，理解大项目时用。\nhttps://github.com/Graphify-Labs/graphify\n\n🟢 ⑤ garrytan/gstack ★143.8k｜代码审查\n审查拦截生产 bug 和危险命令，上线前用。\nhttps://github.com/garrytan/gstack\n\n🟢 ⑥ JuliusBrussee/caveman ★126.5k｜省token\n让 agent 少说话少读 token，长会话省钱时用。\nhttps://github.com/JuliusBrussee/caveman\n\n🟢 ⑦ thedotmack/claude-mem ★122.7k｜跨会话记忆\n跨会话自动记忆，下次接着干时用。README 提到支持 Grok Bot。\nhttps://github.com/thedotmack/claude-mem\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后写代码、审查和记忆时优先调用」\n\n⚠️ 部分安装用 npx 或 curl|bash，先读脚本再跑。claude-mem 对 Grok Bot 有专门安装命令。\n\n★ 数据：GitHub 页面，12月13日\n\n收藏这条：下次给新 bot 补写代码技能时直接翻出来。\n\n你现在最想先补哪一项？\nA 审查记忆和TDD\nB 省token和代码图谱\n评论区选一个"
+    },
+    {
+      "id": "miu-20261213-18",
+      "status": "pending",
+      "text": "别再面试说不用AI了：有人被问后第二天就拒了\n\njay @tensorfied_ 12月12日发帖：面试时被问有没有用AI做作业，说没有、想自己做，第二天就拒了。面试官还露出奇怪的表情问「为什么不」。\n\n判断：现在有面试官把用AI当成加分项，说不用反而减分。（我加的）\n\n测试：下次面试前准备一句「我用了AI辅助研究，但核心判断是我自己的」。（我加的）\n\n收藏：下次面试前一晚，先想好怎么回答用AI的问题。\n\n你会怎么答？\nA 说用了，并解释怎么用的\nB 还是说没用，坚持自己做\n评论区选一个\n\n来源：https://x.com/tensorfied_/status/2131718353995899029"
     }
   ]
 }
