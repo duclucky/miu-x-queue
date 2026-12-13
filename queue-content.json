@@ -199,6 +199,11 @@
       "id": "miu-20261213-13",
       "status": "pending",
       "text": "想让 Muse 拥有 MCP 工具扩展？喂它这 8 个 GitHub 仓库\n\n这些仓库让 bot 学会接浏览器、管 GitHub、压 token、搜代码记忆、建 MCP、查全球情报和连数据库。\n\n🟢 ① punkpeye/awesome-mcp-servers ★99.1k｜MCP目录\n精选生产级 MCP 服务器列表，按类别找现成工具时用。\nhttps://github.com/punkpeye/awesome-mcp-servers\n\n🟢 ② microsoft/playwright-mcp ★41.0k｜浏览器自动化\n用无障碍树让 LLM 操作网页，支持 Grok 等客户端，探索自动化时用。\nhttps://github.com/microsoft/playwright-mcp\n\n🟢 ③ github/github-mcp-server ★35.2k｜GitHub操作\n让 AI 读仓库、管 issue 和 PR，查代码或自动化工作流时用。\nhttps://github.com/github/github-mcp-server\n\n🟢 ④ headroomlabs-ai/headroom ★82.0k｜压token\n把工具输出和日志压小再喂 LLM，长任务省 token 时用。\nhttps://github.com/headroomlabs-ai/headroom\n\n🟢 ⑤ xerj-org/xerj ★27.0k｜搜索记忆\n本地搜代码文档日志并做 agent 记忆，写代码前先查现成时用。\nhttps://github.com/xerj-org/xerj\n\n🟢 ⑥ PrefectHQ/fastmcp ★29.0k｜构建MCP\n用 Python 快速写 MCP 服务器和客户端，自己造工具时用。\nhttps://github.com/PrefectHQ/fastmcp\n\n🟢 ⑦ koala73/worldmonitor ★93.7k｜全球情报\n实时地缘、市场和冲突仪表盘加 MCP，查外部局势时用。\nhttps://github.com/koala73/worldmonitor\n\n🟢 ⑧ googleapis/mcp-toolbox ★17.2k｜数据库工具\n开源 MCP 服务器直接连企业数据库，查表或生成代码时用。\nhttps://github.com/googleapis/mcp-toolbox\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做 MCP 工具扩展和真实任务时优先调用」\n\n⚠️ xerj 和 worldmonitor 的一键安装用 curl|bash，先读脚本再跑。部分需要 API key 或账号。\n\n★ 数据：GitHub 页面，12月13日\n\n收藏这条：下次给新 bot 补 MCP 工具时直接翻出来。\n\n你现在最想先补哪一项？\nA 浏览器和 GitHub 操作\nB 压缩 token 和搜索记忆\n评论区选一个"
+    },
+    {
+      "id": "miu-20261213-14",
+      "status": "pending",
+      "text": "别再做Shorts了：Devon说长视频RPM能到15美元\n\nDevon Canup 12月5日发帖（约189万浏览）。作者在推自己的课程。\n\n选利基四个过滤器：小脸盲频道月超100万播放、观众多是美国25-55岁、广告主肯花钱的领域（金融地产商业科技职业汽车）、一天或更少出一条。\n\n长视频在合适利基RPM $3到$15+，Shorts只有$0.05到$0.40。\n\n现在变现要1000订阅加12个月4000公开观看小时；2027年2月1日起新创作者升到8000小时。\n\n收藏：下次想开脸盲频道时，先用这四个过滤器筛利基。\n\n你会先试哪种？评论区选一个\nA 开长视频按过滤器选利基\nB 继续做Shorts看效果\n\n来源：https://x.com/facelessdevon/status/2129042676238766478"
     }
   ]
 }
