@@ -113,6 +113,13 @@
       "line": "L3",
       "appended_at": "2026-12-13T10:00:39+07:00",
       "inbox_file": "20261213-0659-agent-reach-free-search.json"
+    },
+    {
+      "id": "miu-20261213-07",
+      "source_url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+      "line": "L1",
+      "appended_at": "2026-12-13T11:00:27+07:00",
+      "inbox_file": "20261213-0800-claude-desktop-steer.json"
     }
   ]
 }

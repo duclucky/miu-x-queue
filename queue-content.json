@@ -164,6 +164,11 @@
       "id": "miu-20261213-06",
       "status": "pending",
       "text": "别再给 Agent 买 X API 了：Agent-Reach 零费用直接搜\n\nImadierich 12月7日发帖（16.9万浏览）：你的 AI agent 现在可以免费读和搜 X，不需要 X API 或 GrokBot 订阅。\n\nREADME：一个 CLI 让 Agent 搜读 X、Reddit、YouTube、小红书、B 站、V2EX、GitHub，零 API 费。\n\n默认渠道不用登录：B 站搜索、V2EX 热帖、GitHub 仓库和 issue、YouTube 字幕、网页阅读。\n\n上手：把这句话发给 Agent「帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md」\n\n坑：PyPI 上的同名包不是这个项目，别装。登录渠道建议用小号。我加的：uv 安装脚本先读再跑。\n\n收藏：下次让 Agent 查中文社区真实讨论时，先确认这个渠道开了。\n\n你会让 Agent 先搜哪个？评论区选一个\nA 小红书看用户真实反馈\nB B 站看视频字幕和热门\n\n来源：https://x.com/0xdierich/status/2129886104325173659"
+    },
+    {
+      "id": "miu-20261213-07",
+      "status": "pending",
+      "text": "你以为子代理跑起来就改不了？Claude Code 现在能中途喊话\n\nClaudeDevs 12月4日发帖：付费计划本地会话里，能给正在跑的子代理发消息指挥它，/goal 还有卡片说明为什么没达成。按 Ctrl+Shift+J 跳到下一个需要你的会话。\n\nClaude 还能在应用内起草并编辑 CLAUDE.md、memory 和 settings.json。\n\n图片变化能看前后对比，快捷键可重映射，无文件夹也能预览内容。Windows 工作树创建快约 35%。\n\n上手：更新桌面应用，打开本地项目试给子代理发消息。\n\n坑：主要限付费计划和本地会话。\n\n收藏：下次子代理跑偏时，直接发消息喊停而不是重启。\n\n你会先试哪个？评论区选一个\nA 让它起草 CLAUDE.md\nB 给运行中的子代理发消息指挥\n\n来源：https://x.com/ClaudeDevs/status/2128934718662172914"
     }
   ]
 }

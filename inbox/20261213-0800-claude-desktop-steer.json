@@ -1,5 +1,0 @@
-{
-  "text": "你以为子代理跑起来就改不了？Claude Code 现在能中途喊话\n\nClaudeDevs 12月4日发帖：付费计划本地会话里，能给正在跑的子代理发消息指挥它，/goal 还有卡片说明为什么没达成。按 Ctrl+Shift+J 跳到下一个需要你的会话。\n\nClaude 还能在应用内起草并编辑 CLAUDE.md、memory 和 settings.json。\n\n图片变化能看前后对比，快捷键可重映射，无文件夹也能预览内容。Windows 工作树创建快约 35%。\n\n上手：更新桌面应用，打开本地项目试给子代理发消息。\n\n坑：主要限付费计划和本地会话。\n\n收藏：下次子代理跑偏时，直接发消息喊停而不是重启。\n\n你会先试哪个？评论区选一个\nA 让它起草 CLAUDE.md\nB 给运行中的子代理发消息指挥\n\n来源：https://x.com/ClaudeDevs/status/2128934718662172914",
-  "source_url": "https://x.com/ClaudeDevs/status/2128934718662172914",
-  "line": "L1"
-}
