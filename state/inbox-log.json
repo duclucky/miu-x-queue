@@ -120,6 +120,13 @@
       "line": "L1",
       "appended_at": "2026-12-13T11:00:27+07:00",
       "inbox_file": "20261213-0800-claude-desktop-steer.json"
+    },
+    {
+      "id": "miu-20261213-08",
+      "source_url": "",
+      "line": "L7",
+      "appended_at": "2026-12-13T12:00:56+07:00",
+      "inbox_file": "20261213-0859-opinion-draft-first.json"
     }
   ]
 }
