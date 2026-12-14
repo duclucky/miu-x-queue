@@ -269,6 +269,11 @@
       "id": "miu-20261214-08",
       "status": "pending",
       "text": "Gemini 一次吃下 8 小时录音，还带单词级时间戳\n\nGoogle 官网 12月10日宣布 Gemini Transcribe 1 和 Transcribe Live 1。作者是 Google 的开发方。\n\nGemini Transcribe 1 支持最长 8 小时预录音频，带单词级时间戳，15 分钟内最多识别 8 个说话人，93 种语言，自定义最多 1000 个术语。比旧版 Gemini 3.5 Transcribe 快约 30%。（官网）\n\n更新日志：付费档价格比旧版低 37%，约 0.0032 美元/分钟。\n\n适合需要转写长会议、播客或课程录音的人。\n\n今天就可以试（帮助页）：\n\n1. 去 Google AI Studio 或用 Gemini API 密钥\n\n2. 上传音频文件（支持 mp3、wav 等）\n\n3. 调用模型 gemini-transcribe-1，请求逐字转写和时间戳\n\n示例提示：「生成这段音频的逐字转录，带单词级时间戳和说话人标签」\n\n坑：说话人识别只限 15 分钟内录音；超过要用其他方式。（帮助页）\n\n在 Gemini App 和 YouTube 全视频（含 Shorts）已上线自动字幕。（官网）\n\n收藏这条：下次有超过 1 小时的会议录音要转写时翻出来。\n\n你现在转写长音频用什么？\nA 分段丢给普通 AI\nB 还没用过专用转写模型\n评论区选一个\n\n来源：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "id": "miu-20261214-09",
+      "status": "pending",
+      "text": "别再手写营销文案了：7 个仓库，让 Grok Bot 替你干\n\n这些仓库给 bot 装上 CRO、文案、SEO、电商和全球优化技能，让写营销少猜多专业。\n\n🟢 ① coreyhaines31/marketingskills ★66.2k｜营销全套\n提供 CRO、文案、SEO、分析和增长工程技能，做落地页或文案时用。\nhttps://github.com/coreyhaines31/marketingskills\n\n🟢 ② alirezarezvani/claude-skills ★31.3k｜广泛技能\n435 个技能含营销、SEO、CRO 和产品，覆盖多角色时用。\nhttps://github.com/alirezarezvani/claude-skills\n\n🟢 ③ vercel-labs/agent-skills ★35.9k｜官方技能\nVercel 官方技能含写作指南和性能优化，写文档或优化时用。\nhttps://github.com/vercel-labs/agent-skills\n\n🟢 ④ wondelai/skills ★3.4k｜书本框架\n66 个基于畅销书的营销、CRO、策略框架，做系统化营销时用。\nhttps://github.com/wondelai/skills\n\n🟢 ⑤ Illyism/seo-skills ★2.5k｜SEO 技能\n32 个 SEO 技能直接生成可合并 PR，优化网站排名时用。\nhttps://github.com/Illyism/seo-skills\n\n🟢 ⑥ nexscope-ai/eCommerce-Skills ★1.7k｜电商技能\n电商增长、列表优化、广告策略技能，做 Amazon/Shopify 时用。\nhttps://github.com/nexscope-ai/eCommerce-Skills\n\n🟢 ⑦ everyinfra/seo-skills ★1.5k｜全球 SEO\n18 市场全球 SEO/GEO 工作台，做多语言优化时用。\nhttps://github.com/everyinfra/seo-skills\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后写营销文案、SEO 和转化优化时优先调用」\n\n⚠️ everyinfra 用 curl|bash 安装，先读脚本再跑。部分仓库有赞助或付费集成。\n\n★ 数据：GitHub 页面，12月14日\n\n收藏这条：下次给新 bot 补营销文案技能时直接翻出来。\n你现在最想先补哪一项？\nA 文案和 CRO\nB SEO 和电商\n评论区选一个"
     }
   ]
 }

@@ -306,6 +306,22 @@
       "line": "L1",
       "appended_at": "2026-12-14T12:07:01+07:00",
       "inbox_file": "20261214-1005-gemini-transcribe-long.json"
+    },
+    {
+      "id": "miu-20261214-09",
+      "source_url": "https://github.com/coreyhaines31/marketingskills",
+      "line": "L8",
+      "appended_at": "2026-12-14T16:04:52+07:00",
+      "inbox_file": "20261214-1114-roundup-marketing-skills.json",
+      "repos": [
+        "alirezarezvani/claude-skills",
+        "coreyhaines31/marketingskills",
+        "everyinfra/seo-skills",
+        "illyism/seo-skills",
+        "nexscope-ai/ecommerce-skills",
+        "vercel-labs/agent-skills",
+        "wondelai/skills"
+      ]
     }
   ]
 }
