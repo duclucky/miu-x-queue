@@ -329,6 +329,13 @@
       "line": "L7",
       "appended_at": "2026-12-14T18:04:53+07:00",
       "inbox_file": "20261214-1205-opinion-context-summary.json"
+    },
+    {
+      "id": "miu-20261214-11",
+      "source_url": "https://x.com/gdb/status/2131686169880809662",
+      "line": "L5",
+      "appended_at": "2026-12-14T20:30:45+07:00",
+      "inbox_file": "20261214-1603-gdb-taste-moat.json"
     }
   ]
 }
