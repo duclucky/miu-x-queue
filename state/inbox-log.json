@@ -285,6 +285,13 @@
       "line": "L3",
       "appended_at": "2026-12-14T09:00:06+07:00",
       "inbox_file": "20261214-0659-career-ops-score.json"
+    },
+    {
+      "id": "miu-20261214-06",
+      "source_url": "https://claude.com/changelog/dispatch-is-now-retired",
+      "line": "L1",
+      "appended_at": "2026-12-14T10:08:24+07:00",
+      "inbox_file": "20261214-0800-claude-dispatch-retired.json"
     }
   ]
 }

@@ -254,6 +254,11 @@
       "id": "miu-20261214-05",
       "status": "pending",
       "text": "career-ops 最狠的功能：低于 4.0 分，它劝你别投\n\n作者是 career-ops 的开发方 @santifer。README：他评估 740 个职位，申请 68 个，拿到 12 个面试和 1 个 offer。本地跑，不上传，不自动提交。\n\n1. 装好 Node.js，跑 npx @santifer/career-ops init\n2. cd career-ops，打开 Claude、Codex 或 Grok 这类 CLI\n3. 第一次聊天里给它你的简历和目标，然后贴职位链接\n\n低于 4.0 它会说别投，你可以覆盖。它起草 ATS 简历、求职信和答案，你自己点提交。（README）\n\n坑：第一次跑不准，得跟它多聊你的经历；生成的文件必须自己读一遍再发。\n\n收藏这条：下次准备海投前，先用它打分筛一遍。\n\n你现在投简历是先筛还是直接海投？\nA 先打分再投\nB 直接海投看回复\n评论区选一个\n\n来源：https://github.com/career-ops-hq/career-ops"
+    },
+    {
+      "id": "miu-20261214-06",
+      "status": "pending",
+      "text": "你以为 Dispatch 还在？Claude 已退役，最长留 30 天数据\n\nClaude 更新日志 12月11日宣布：Dispatch 在 Claude Cowork 全员退役。你不能再从手机发消息让它在电脑上干活，本地定时任务也停了。\n\n它是限量测试功能。现在改用云端 Cowork，或 Projects（beta）。\n\n保存数据（帮助页）：\n\n1. 打开你用过的电脑上的 Claude Desktop，登录同一账号\n\n2. 去 设置 > Desktop app，找「Dispatch is going away」卡片\n\n3. Pro、Max、Ultra 可点「Copy to project」，会建私有「Claude Dispatch」项目，拷记忆、聊天和任务列表（聊天最长 20MiB）\n\n4. 所有套餐可点「Download files」下 zip（最长 64MiB）\n\n选项从你看到通知起至少留 30 天。Team、Enterprise 或合规限制可能只能下载；HIPAA 都不能。\n\n数据不会自动迁。过期后桌面里就拷不了了，但文件还在电脑本地。云端已迁的任务继续跑，本地的停。Projects 和云端 Cowork 不能完全替代。（帮助页）\n\n收藏这条：下次手机上找不到 Dispatch，或要迁旧任务时翻出来。\n\n你现在还有 Dispatch 数据要存吗？\nA 有，今天就去桌面设置存\nB 没有或已迁，看云端替代\n评论区选一个\n\n来源：https://claude.com/changelog/dispatch-is-now-retired"
     }
   ]
 }

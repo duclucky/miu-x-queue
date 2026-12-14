@@ -1,5 +1,0 @@
-{
-  "text": "你以为 Dispatch 还在？Claude 已退役，最长留 30 天数据\n\nClaude 更新日志 12月11日宣布：Dispatch 在 Claude Cowork 全员退役。你不能再从手机发消息让它在电脑上干活，本地定时任务也停了。\n\n它是限量测试功能。现在改用云端 Cowork，或 Projects（beta）。\n\n保存数据（帮助页）：\n\n1. 打开你用过的电脑上的 Claude Desktop，登录同一账号\n\n2. 去 设置 > Desktop app，找「Dispatch is going away」卡片\n\n3. Pro、Max、Ultra 可点「Copy to project」，会建私有「Claude Dispatch」项目，拷记忆、聊天和任务列表（聊天最长 20MiB）\n\n4. 所有套餐可点「Download files」下 zip（最长 64MiB）\n\n选项从你看到通知起至少留 30 天。Team、Enterprise 或合规限制可能只能下载；HIPAA 都不能。\n\n数据不会自动迁。过期后桌面里就拷不了了，但文件还在电脑本地。云端已迁的任务继续跑，本地的停。Projects 和云端 Cowork 不能完全替代。（帮助页）\n\n收藏这条：下次手机上找不到 Dispatch，或要迁旧任务时翻出来。\n\n你现在还有 Dispatch 数据要存吗？\nA 有，今天就去桌面设置存\nB 没有或已迁，看云端替代\n评论区选一个\n\n来源：https://claude.com/changelog/dispatch-is-now-retired",
-  "source_url": "https://claude.com/changelog/dispatch-is-now-retired",
-  "line": "L1"
-}
