@@ -299,6 +299,13 @@
       "line": "L7",
       "appended_at": "2026-12-14T11:16:47+07:00",
       "inbox_file": "20261214-0859-opinion-define-good.json"
+    },
+    {
+      "id": "miu-20261214-08",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "line": "L1",
+      "appended_at": "2026-12-14T12:07:01+07:00",
+      "inbox_file": "20261214-1005-gemini-transcribe-long.json"
     }
   ]
 }
