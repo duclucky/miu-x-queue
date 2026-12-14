@@ -292,6 +292,13 @@
       "line": "L1",
       "appended_at": "2026-12-14T10:08:24+07:00",
       "inbox_file": "20261214-0800-claude-dispatch-retired.json"
+    },
+    {
+      "id": "miu-20261214-07",
+      "source_url": "",
+      "line": "L7",
+      "appended_at": "2026-12-14T11:16:47+07:00",
+      "inbox_file": "20261214-0859-opinion-define-good.json"
     }
   ]
 }
