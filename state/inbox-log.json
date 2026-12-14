@@ -322,6 +322,13 @@
         "vercel-labs/agent-skills",
         "wondelai/skills"
       ]
+    },
+    {
+      "id": "miu-20261214-10",
+      "source_url": "",
+      "line": "L7",
+      "appended_at": "2026-12-14T18:04:53+07:00",
+      "inbox_file": "20261214-1205-opinion-context-summary.json"
     }
   ]
 }
