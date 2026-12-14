@@ -1,0 +1,5 @@
+{
+  "text": "别再裸装skill了：Snyk一条命令扫提示注入\n\n作者是 Snyk 的开发方。README：snyk/agent-scan 自动发现 Claude、Cursor 等 agent 的 MCP 和 skill，扫提示注入、恶意代码和密钥。\n\n1. 先装 uv，再跑 uvx snyk-agent-scan@latest\n2. 去 app.snyk.io 拿免费 SNYK_TOKEN，export 后再跑\n3. 默认扫整机，也可指定 ~/.claude/skills 或 mcp.json\n\n坑：扫 MCP 可能执行命令，需同意；数据会上 Snyk（密钥已 redact）。免费档有日限。（README）\n\n@mafuzgm 12月14日提醒先扫再装。\n\n收藏这条：下次从 GitHub 装 skill 前，先跑一遍再决定。\n\n你现在装 AI skill 会先扫吗？\nA 会，先扫再装\nB 不会，直接装\n评论区选一个\n\n来源：https://github.com/snyk/agent-scan",
+  "source_url": "https://github.com/snyk/agent-scan",
+  "line": "L3"
+}
