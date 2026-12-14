@@ -249,6 +249,11 @@
       "id": "miu-20261214-04",
       "status": "pending",
       "text": "你以为无脸频道最赚？Spotify AI音每百万流付更多\n\nAlex Girbu @alexzgirbu 12月13日发帖：无脸YouTube要请编剧、剪辑、缩略图的人，等6个月还怕因「不真实内容」掉钱。\n\nSpotify不需要这些。有人用AI做睡眠和lo-fi音，每月收版税，而且每百万流付的比大多数无脸频道每百万观看还多。\n\n作者在卖一份97美元的自动化指南。\n\n我加的：先用免费AI音乐工具生成几首睡眠音，上传到分发平台试水，别急着买指南。\n\n收藏这条：下次想做被动音频收入时翻出来对比。\n\n你现在更想试哪种？\nA 继续做无脸YouTube视频\nB 转去试Spotify AI音频\n评论区选一个\n\n来源：https://x.com/alexzgirbu/status/2132092736623002086"
+    },
+    {
+      "id": "miu-20261214-05",
+      "status": "pending",
+      "text": "career-ops 最狠的功能：低于 4.0 分，它劝你别投\n\n作者是 career-ops 的开发方 @santifer。README：他评估 740 个职位，申请 68 个，拿到 12 个面试和 1 个 offer。本地跑，不上传，不自动提交。\n\n1. 装好 Node.js，跑 npx @santifer/career-ops init\n2. cd career-ops，打开 Claude、Codex 或 Grok 这类 CLI\n3. 第一次聊天里给它你的简历和目标，然后贴职位链接\n\n低于 4.0 它会说别投，你可以覆盖。它起草 ATS 简历、求职信和答案，你自己点提交。（README）\n\n坑：第一次跑不准，得跟它多聊你的经历；生成的文件必须自己读一遍再发。\n\n收藏这条：下次准备海投前，先用它打分筛一遍。\n\n你现在投简历是先筛还是直接海投？\nA 先打分再投\nB 直接海投看回复\n评论区选一个\n\n来源：https://github.com/career-ops-hq/career-ops"
     }
   ]
 }
