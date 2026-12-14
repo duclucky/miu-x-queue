@@ -294,6 +294,11 @@
       "id": "miu-20261214-13",
       "status": "pending",
       "text": "别再裸装skill了：Snyk一条命令扫提示注入\n\n作者是 Snyk 的开发方。README：snyk/agent-scan 自动发现 Claude、Cursor 等 agent 的 MCP 和 skill，扫提示注入、恶意代码和密钥。\n\n1. 先装 uv，再跑 uvx snyk-agent-scan@latest\n2. 去 app.snyk.io 拿免费 SNYK_TOKEN，export 后再跑\n3. 默认扫整机，也可指定 ~/.claude/skills 或 mcp.json\n\n坑：扫 MCP 可能执行命令，需同意；数据会上 Snyk（密钥已 redact）。免费档有日限。（README）\n\n@mafuzgm 12月14日提醒先扫再装。\n\n收藏这条：下次从 GitHub 装 skill 前，先跑一遍再决定。\n\n你现在装 AI skill 会先扫吗？\nA 会，先扫再装\nB 不会，直接装\n评论区选一个\n\n来源：https://github.com/snyk/agent-scan"
+    },
+    {
+      "id": "miu-20261215-01",
+      "status": "pending",
+      "text": "AI修ubug总修不对？问题不在模型弱，在你先给了方向\n\n我发现很多人用AI修ubug时，会先说「我觉得是这个函数的问题，因为...」。\n\nAI很听话，会顺着你的方向去改，而不是重新看现象。\n\n这招适合已经能用AI改代码、但总是发现它改完还是报同样错的人。\n\n今天就可以试：\n\n1. 只描述你看到的现象：报错信息、输入、实际输出、期望输出\n\n2. 明确说「不要接受我的任何猜测，先独立分析可能原因」\n\n3. 让它列出三个可能原因，每个附验证方法\n\n4. 你验证后，再告诉它哪个是对的，再让它改\n\n例子：别说「登录失败了，我觉得是token过期，帮我改一下」。\n\n改成「用户输入正确密码后返回401，日志显示token有效。期望返回200。先独立列出三个可能原因并说明如何验证，不要假设任何方向」。\n\n收藏这条：下次AI修ubug改完还是错时，先只给现象再问。\n\n你现在修ubug时会先告诉AI你的猜测吗？\nA 会，先说我觉得是哪\nB 不会，只描述现象\n评论区选一个"
     }
   ]
 }
