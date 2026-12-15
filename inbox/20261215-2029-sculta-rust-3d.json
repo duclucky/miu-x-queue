@@ -1,0 +1,5 @@
+{
+  "text": "你以为AI建模必须装Blender？Sculta默认只要 1.7MB\n\n何笠同学（@HeLi8866）指出这个纯Rust引擎。作者是wrong-nebula。\n\nREADME：原生约1.7MB，WASM约0.8MB，比Blender 953MB小纤530倍。\n\n冷启动+GLB导出15.3毫秒，比1306.8毫秒快纤77-89倍。\n\n12模型平均完成token 84551，比Blender 294661少纤3.49倍。通过率95.5% vs 79.1%。内存6-14MB，零GPU预览。\n\n今天就可以试：\n\n1. 有Node就零安装：npx -y sculta-3d eval --strict --out flange.glb --render flange.png script.sculta\n\n管道语言：box | cut 直接建模，不用写bpy。\n\n2. MCP接入：命令 npx -y -p sculta-3d sculta-mcp ，4个工具eval inspect tx export。\n\n坑：严格模式布尔近似会回滚并退出码3，用--no-strict看结果。（README）\n\n适合让AI做CAD零件或3D打印的人。\n\n收藏这条：下次想让AI出3D模型不用开Blender时翻出来。\n\n你现在做3D主要靠？\nA Blender脚本\nB 其他工具或手绘\n评论区选一个\n\n来源：https://github.com/wrong-nebula/sculta",
+  "source_url": "https://github.com/wrong-nebula/sculta",
+  "line": "L3"
+}
