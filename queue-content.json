@@ -334,6 +334,11 @@
       "id": "miu-20261215-08",
       "status": "pending",
       "text": "别再低RPM利基了：Claude写高留存脚本，自称月入4.1万\n\nr/AIIncomeLab 的帖子指出，无脸频道卡在通用AI提示词导致脚本平淡。作者自称做到4.1万美元/月。\n\n今天就可以试：\n\n1. 选高RPM利基：金融财富15–30美元，科技AI新闻10–20，商业故事12–25\n\n2. 把这个提示词丢给Claude：「Write a 1,500 word YouTube script about [Topic]. Skip the corporate tone and generic intros. Open with a pattern interrupt. Drop a new curiosity loop every 45 seconds. Keep it conversational, with every section flowing into the next.」\n\n3. 语音用ElevenLabs，图用Midjourney/Flux，视频Runway/Pika，剪辑CapCut\n\n坑：别用通用提示词，否则前30秒流失观众。（帖子）\n\n收藏这条：下次做无脸YouTube时先选高RPM再写脚本。\n\n你现在的频道更偏哪种？\nA 金融财富\nB 科技新闻\n评论区选一个\n\n来源：Reddit r/AIIncomeLab 2026年12月10日《How I Built a Faceless YouTube Channel to $41k/Month Using Claude AI》"
+    },
+    {
+      "id": "miu-20261215-09",
+      "status": "pending",
+      "text": "你以为AI建模必须装Blender？Sculta默认只要 1.7MB\n\n何笠同学（@HeLi8866）指出这个纯Rust引擎。作者是wrong-nebula。\n\nREADME：原生约1.7MB，WASM约0.8MB，比Blender 953MB小纤530倍。\n\n冷启动+GLB导出15.3毫秒，比1306.8毫秒快纤77-89倍。\n\n12模型平均完成token 84551，比Blender 294661少纤3.49倍。通过率95.5% vs 79.1%。内存6-14MB，零GPU预览。\n\n今天就可以试：\n\n1. 有Node就零安装：npx -y sculta-3d eval --strict --out flange.glb --render flange.png script.sculta\n\n管道语言：box | cut 直接建模，不用写bpy。\n\n2. MCP接入：命令 npx -y -p sculta-3d sculta-mcp ，4个工具eval inspect tx export。\n\n坑：严格模式布尔近似会回滚并退出码3，用--no-strict看结果。（README）\n\n适合让AI做CAD零件或3D打印的人。\n\n收藏这条：下次想让AI出3D模型不用开Blender时翻出来。\n\n你现在做3D主要靠？\nA Blender脚本\nB 其他工具或手绘\n评论区选一个\n\n来源：https://github.com/wrong-nebula/sculta"
     }
   ]
 }

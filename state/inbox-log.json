@@ -422,6 +422,13 @@
       "line": "L2",
       "appended_at": "2026-12-15T18:06:02+07:00",
       "inbox_file": "20261215-1805-faceless-claude-rpm.json"
+    },
+    {
+      "id": "miu-20261215-09",
+      "source_url": "https://github.com/wrong-nebula/sculta",
+      "line": "L3",
+      "appended_at": "2026-12-15T20:31:19+07:00",
+      "inbox_file": "20261215-2029-sculta-rust-3d.json"
     }
   ]
 }
