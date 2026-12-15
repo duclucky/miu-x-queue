@@ -1,5 +1,0 @@
-{
-  "text": "审批总要点按钮？Grok Bot 聊天说 yes 就过单张卡片\n\n作者是 Grok 的开发方。更新日志 12月14日 Grok Bot 1.11.2：在聊天里说 yes 就能批准一张打开的审批卡片，跟点 Yes 或 Pay 一样。\n\n适合经常用 Grok Bot 处理任务的人。\n\n今天就可以试：\n\n1. 打开有审批卡片的聊天（审批卡片就是那个要你确认的窗口）\n\n2. 直接打 yes 发送\n\n3. 那张卡片就批准了\n\n它还能从 Outlook 邮件和 Greenhouse 下载附件。\n\n当任务需要代码仓库时，它会让你连接，连上后自动把任务捡起来继续。\n\n坑：只对单张打开的卡片有效，多张还是要点按钮。（更新日志）\n\n收藏这条：下次 Grok Bot 弹出审批卡片时，直接在聊天说 yes。\n\n你现在批 Grok Bot 的卡片，是点按钮还是想试试说 yes？\nA 还是点按钮\nB 准备试试说 yes\n评论区选一个\n\n来源：https://grok.com/product/bot/changelog#v1.11.2",
-  "source_url": "https://grok.com/product/bot/changelog#v1.11.2",
-  "line": "L1"
-}

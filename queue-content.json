@@ -309,6 +309,11 @@
       "id": "miu-20261215-03",
       "status": "pending",
       "text": "别再硬生像素角色了：nb3-pixel-character-craft 用白模锁死步态\n\nCayden 凯登（@Cayden970207）指出，AI 直接生像素角色容易糊边、换头、左右脚顺扭。作者是这个 skill 的开发方。\n\nREADME：提供 12 套风格母版 + 100% CC0 2-Bone IK 白模，套上后一像素不差锁步态，只生 5 向自动镜像省 37.5% 算力。\n\n今天就可以试：\n1. 项目内装：git clone 到 ./.agents/skills/nb3-pixel-character-craft （兼容 Claude Code / Cursor / Codex）\n2. 挑 starters/ 里的母版，丢给 Nano Banana 3 一句话改人设\n3. 把改好的角色和对应白模喂给 NB3 生图，再用 uv run 脚本提取并合图\n\n坑：超大帽子可能 1px 抖动，脚本加 --lock-head 可压到 0。（README）\n\n@Cayden970207 12月13日开源。\n\n收藏这条：下次做像素独立游戏角色时翻出来。\n\n你现在做像素角色主要靠手绘还是 AI 生图？\nA 手绘\nB AI 生图\n评论区选一个\n\n来源：https://github.com/cayden970207/nb3-pixel-character-craft"
+    },
+    {
+      "id": "miu-20261215-04",
+      "status": "pending",
+      "text": "审批总要点按钮？Grok Bot 聊天说 yes 就过单张卡片\n\n作者是 Grok 的开发方。更新日志 12月14日 Grok Bot 1.11.2：在聊天里说 yes 就能批准一张打开的审批卡片，跟点 Yes 或 Pay 一样。\n\n适合经常用 Grok Bot 处理任务的人。\n\n今天就可以试：\n\n1. 打开有审批卡片的聊天（审批卡片就是那个要你确认的窗口）\n\n2. 直接打 yes 发送\n\n3. 那张卡片就批准了\n\n它还能从 Outlook 邮件和 Greenhouse 下载附件。\n\n当任务需要代码仓库时，它会让你连接，连上后自动把任务捡起来继续。\n\n坑：只对单张打开的卡片有效，多张还是要点按钮。（更新日志）\n\n收藏这条：下次 Grok Bot 弹出审批卡片时，直接在聊天说 yes。\n\n你现在批 Grok Bot 的卡片，是点按钮还是想试试说 yes？\nA 还是点按钮\nB 准备试试说 yes\n评论区选一个\n\n来源：https://grok.com/product/bot/changelog#v1.11.2"
     }
   ]
 }
