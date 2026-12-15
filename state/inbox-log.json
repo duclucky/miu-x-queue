@@ -429,6 +429,13 @@
       "line": "L3",
       "appended_at": "2026-12-15T20:31:19+07:00",
       "inbox_file": "20261215-2029-sculta-rust-3d.json"
+    },
+    {
+      "id": "miu-20261215-10",
+      "source_url": "",
+      "line": "L7",
+      "appended_at": "2026-12-15T22:32:34+07:00",
+      "inbox_file": "20261215-2229-opinion-lock-change.json"
     }
   ]
 }

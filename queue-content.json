@@ -339,6 +339,11 @@
       "id": "miu-20261215-09",
       "status": "pending",
       "text": "你以为AI建模必须装Blender？Sculta默认只要 1.7MB\n\n何笠同学（@HeLi8866）指出这个纯Rust引擎。作者是wrong-nebula。\n\nREADME：原生约1.7MB，WASM约0.8MB，比Blender 953MB小纤530倍。\n\n冷启动+GLB导出15.3毫秒，比1306.8毫秒快纤77-89倍。\n\n12模型平均完成token 84551，比Blender 294661少纤3.49倍。通过率95.5% vs 79.1%。内存6-14MB，零GPU预览。\n\n今天就可以试：\n\n1. 有Node就零安装：npx -y sculta-3d eval --strict --out flange.glb --render flange.png script.sculta\n\n管道语言：box | cut 直接建模，不用写bpy。\n\n2. MCP接入：命令 npx -y -p sculta-3d sculta-mcp ，4个工具eval inspect tx export。\n\n坑：严格模式布尔近似会回滚并退出码3，用--no-strict看结果。（README）\n\n适合让AI做CAD零件或3D打印的人。\n\n收藏这条：下次想让AI出3D模型不用开Blender时翻出来。\n\n你现在做3D主要靠？\nA Blender脚本\nB 其他工具或手绘\n评论区选一个\n\n来源：https://github.com/wrong-nebula/sculta"
+    },
+    {
+      "id": "miu-20261215-10",
+      "status": "pending",
+      "text": "别再让AI改功能了：它一动手就想重写整文件\n\n我发现很多人让 AI 改一个小功能时，它会顺手重写周围代码、改命名、甚至加注释。\n\nAI 默认想「做得更好」，而不是「只做你要求的最小改动」。\n\n这招适合已经能让 AI 出可运行代码、但总是发现 diff 太大不敢直接合的人。\n\n今天就可以试：\n\n1. 动笔前先标出允许改的函数或行范围\n\n2. 写明禁止改的部分：现有接口、其他函数、注释风格\n\n3. 要求它只输出 diff 或只改指定部分，输出后停下来\n\n4. 你自己检查 diff，确认没有多余改动再接受\n\n例子：别说「帮我给登录加验证码」。\n\n改成「只修改 login 函数里的验证逻辑，禁止改其他函数或文件，输出 unified diff 后停止」。\n\n收藏这条：下次给旧项目加小功能时，先锁死改动范围再扔给 AI。\n\n你现在让 AI 改代码时，会先指定允许改的范围吗？\nA 会，每次都先锁范围\nB 不会，直接说要改什么\n评论区选一个"
     }
   ]
 }
