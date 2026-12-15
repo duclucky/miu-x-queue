@@ -329,6 +329,11 @@
       "id": "miu-20261215-07",
       "status": "pending",
       "text": "AI 写的代码不敢用？把这 6 个 GitHub 仓库丢给 Grok Bot\n\n这些仓库给 bot 装上代码审查、浏览器调试、技能安全扫描、规划持久化和设计审查能力，让写代码少出错多放心。\n\n🟢 ① ChromeDevTools/chrome-devtools-mcp ★63.7k｜浏览器调试\n让 agent 控制检查真实 Chrome，做性能调试和自动化时用。\nhttps://github.com/ChromeDevTools/chrome-devtools-mcp\n\n🟢 ② alibaba/open-code-review ★59.4k｜代码审查\n阿里规模验证的混合审查工具，精确行级评论，审查 PR 时用。\nhttps://github.com/alibaba/open-code-review\n\n🟢 ③ NVIDIA/SkillSpector ★29.7k｜技能安全\n扫描 agent skill 的提示注入和恶意模式，装前先扫时用。\nhttps://github.com/NVIDIA/SkillSpector\n\n🟢 ④ OthmanAdi/planning-with-files ★28.6k｜规划持久\n用 Markdown 文件恢复上下文和记录测试，长任务时用。\nhttps://github.com/OthmanAdi/planning-with-files\n\n🟢 ⑤ google/elephant-goldfish-model ★27.2k｜设计审查\n让 agent 设计规格并独立审查暴露假设，写设计时用。\nhttps://github.com/google/elephant-goldfish-model\n\n🟢 ⑥ backnotprop/plannotator ★17.4k｜计划标注\n本地浏览器标注计划和代码，反馈给 agent，审查时用。支持 Grok Bot。\nhttps://github.com/backnotprop/plannotator\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做代码审查、调试和安全检查时优先调用」\n\n⚠️ SkillSpector 需 Python 3.12+ 和可选 LLM key；chrome-devtools-mcp 需 Node 和 Chrome；open-code-review 可能需配置 LLM。安装脚本先读再跑（我加的）。\n\n★ 数据：GitHub 页面，12月15日\n\n收藏这条：下次给新 bot 补代码审查和调试技能时直接翻出来。\n你现在最想先补哪一项？\nA 代码审查和安全扫描\nB 浏览器调试和规划\n评论区选一个"
+    },
+    {
+      "id": "miu-20261215-08",
+      "status": "pending",
+      "text": "别再低RPM利基了：Claude写高留存脚本，自称月入4.1万\n\nr/AIIncomeLab 的帖子指出，无脸频道卡在通用AI提示词导致脚本平淡。作者自称做到4.1万美元/月。\n\n今天就可以试：\n\n1. 选高RPM利基：金融财富15–30美元，科技AI新闻10–20，商业故事12–25\n\n2. 把这个提示词丢给Claude：「Write a 1,500 word YouTube script about [Topic]. Skip the corporate tone and generic intros. Open with a pattern interrupt. Drop a new curiosity loop every 45 seconds. Keep it conversational, with every section flowing into the next.」\n\n3. 语音用ElevenLabs，图用Midjourney/Flux，视频Runway/Pika，剪辑CapCut\n\n坑：别用通用提示词，否则前30秒流失观众。（帖子）\n\n收藏这条：下次做无脸YouTube时先选高RPM再写脚本。\n\n你现在的频道更偏哪种？\nA 金融财富\nB 科技新闻\n评论区选一个\n\n来源：Reddit r/AIIncomeLab 2026年12月10日《How I Built a Faceless YouTube Channel to $41k/Month Using Claude AI》"
     }
   ]
 }

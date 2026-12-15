@@ -1,0 +1,2 @@
+Rejected at 2026-12-15T18:06:02+07:00
+not valid JSON: Invalid \uXXXX escape: line 2 column 99 (char 100)
