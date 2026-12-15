@@ -378,6 +378,21 @@
       "line": "L1",
       "appended_at": "2026-12-15T11:16:05+07:00",
       "inbox_file": "20261215-1005-grok-bot-yes-approve.json"
+    },
+    {
+      "id": "miu-20261215-05",
+      "source_url": "https://github.com/topoteretes/cognee",
+      "line": "L8",
+      "appended_at": "2026-12-15T12:07:33+07:00",
+      "inbox_file": "20261215-1114-roundup-memory-knowledge.json",
+      "repos": [
+        "deusdata/codebase-memory-mcp",
+        "firecrawl/firecrawl",
+        "mksglu/context-mode",
+        "oraios/serena",
+        "topoteretes/cognee",
+        "upstash/context7"
+      ]
     }
   ]
 }
