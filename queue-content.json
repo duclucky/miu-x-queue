@@ -304,6 +304,11 @@
       "id": "miu-20261215-02",
       "status": "pending",
       "text": "超 45 岁嫌低薪？Tommi 压到每晚 1 小时肯付自称 8400\n\nTommi Pedruzzi（@TommiPedruzzi）指出：超 45 岁用 AI 出 Amazon KDP 实用非小说书，每晚 1 小时。作者是 PublishingOS 的开发方。\n\n自称普通成人做到 8400 美元/月。\n\n今天就可以试：\n1. 用 Google Trends+Amazon Books 确认问题搜索 10 年以上，BSR 低于 10 万\n2. 读旧书 3 星差评找作者漏掉的点\n3. 把缺口丢给 ChatGPT 出 10 章大纲，Claude 逐章成稿，再人工改\n4. 笔名上传，Amazon 下单后印书，最多 60% royalties，17 国发货\n\n坑：直接扔 ChatGPT 原文+自制封面无需求数据，会排到第 40 页 0 元。先做需求验证。\n\n收藏这条：下次想晚上 1 小时做副业时翻出来。\n\n你现在的副业更靠视频还是文字？\nA 视频短内容\nB 文字书籍\n评论区选一个\n\n来源：https://x.com/TommiPedruzzi/status/2132483281862132144"
+    },
+    {
+      "id": "miu-20261215-03",
+      "status": "pending",
+      "text": "别再硬生像素角色了：nb3-pixel-character-craft 用白模锁死步态\n\nCayden 凯登（@Cayden970207）指出，AI 直接生像素角色容易糊边、换头、左右脚顺扭。作者是这个 skill 的开发方。\n\nREADME：提供 12 套风格母版 + 100% CC0 2-Bone IK 白模，套上后一像素不差锁步态，只生 5 向自动镜像省 37.5% 算力。\n\n今天就可以试：\n1. 项目内装：git clone 到 ./.agents/skills/nb3-pixel-character-craft （兼容 Claude Code / Cursor / Codex）\n2. 挑 starters/ 里的母版，丢给 Nano Banana 3 一句话改人设\n3. 把改好的角色和对应白模喂给 NB3 生图，再用 uv run 脚本提取并合图\n\n坑：超大帽子可能 1px 抖动，脚本加 --lock-head 可压到 0。（README）\n\n@Cayden970207 12月13日开源。\n\n收藏这条：下次做像素独立游戏角色时翻出来。\n\n你现在做像素角色主要靠手绘还是 AI 生图？\nA 手绘\nB AI 生图\n评论区选一个\n\n来源：https://github.com/cayden970207/nb3-pixel-character-craft"
     }
   ]
 }
