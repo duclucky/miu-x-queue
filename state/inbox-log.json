@@ -400,6 +400,21 @@
       "line": "L7",
       "appended_at": "2026-12-15T14:03:26+07:00",
       "inbox_file": "20261215-1205-opinion-fail-test.json"
+    },
+    {
+      "id": "miu-20261215-07",
+      "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "line": "L8",
+      "appended_at": "2026-12-15T16:06:42+07:00",
+      "inbox_file": "20261215-1405-roundup-code-review-debug.json",
+      "repos": [
+        "alibaba/open-code-review",
+        "backnotprop/plannotator",
+        "chromedevtools/chrome-devtools-mcp",
+        "google/elephant-goldfish-model",
+        "nvidia/skillspector",
+        "othmanadi/planning-with-files"
+      ]
     }
   ]
 }
