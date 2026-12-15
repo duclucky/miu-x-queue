@@ -393,6 +393,13 @@
         "topoteretes/cognee",
         "upstash/context7"
       ]
+    },
+    {
+      "id": "miu-20261215-06",
+      "source_url": "",
+      "line": "L7",
+      "appended_at": "2026-12-15T14:03:26+07:00",
+      "inbox_file": "20261215-1205-opinion-fail-test.json"
     }
   ]
 }

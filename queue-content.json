@@ -319,6 +319,11 @@
       "id": "miu-20261215-05",
       "status": "pending",
       "text": "Muse 只会聊天？这 6 个仓库给它装上长期记忆\n\n让它记住项目决定、查最新文档、建本地知识图谱，对话不再从零开始。\n\n🟢 ① topoteretes/cognee ★34.0k｜长期记忆\n把文档对话变成可搜索知识图谱，跨会话记住决定和规则。\nhttps://github.com/topoteretes/cognee\n\n🟢 ② upstash/context7 ★66.4k｜最新文档\n拉取库的最新版本文档和示例，写代码时避免过时 API。\nhttps://github.com/upstash/context7\n\n🟢 ③ DeusData/codebase-memory-mcp ★50.0k｜代码图谱\n本地连接代码文档基础设施成图谱，找功能或追踪调用时用。\nhttps://github.com/DeusData/codebase-memory-mcp\n\n🟢 ④ mksglu/context-mode ★40.5k｜上下文瘦身\n本地沙箱跑工具只放需要结果进窗口，减少占用。\nhttps://github.com/mksglu/context-mode\n\n🟢 ⑤ oraios/serena ★32.2k｜语义检索\n符号级检索编辑代码像 IDE，大项目找引用重构时用。\nhttps://github.com/oraios/serena\n\n🟢 ⑥ firecrawl/firecrawl ★220.5k｜网页知识\n连接网页和数据源抓取干净 Markdown，建知识时用。\nhttps://github.com/firecrawl/firecrawl\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完这些仓库，检查安全性和兼容性，按需安装，以后做知识库和记忆相关任务时优先调用」\n\n⚠️ 部分需 API key 或账号（cognee 完整功能、context7 更高限额、firecrawl 云端）；codebase-memory-mcp 安装用 curl|bash，我加的先读脚本。\n\n★ 数据：GitHub 页面，12月15日\n\n收藏这条：下次给新 bot 补记忆和知识库时直接翻出来。\n你现在的 bot 最缺哪块？\nA 长期记忆\nB 最新文档\n评论区选一个"
+    },
+    {
+      "id": "miu-20261215-06",
+      "status": "pending",
+      "text": "别再直接让AI写功能了：先写会失败的测试\n\n我觉得大多数人让 AI 写新功能时，真正卡住的是没先给它可验证的失败标准。\n\nAI 擅长按现有风格补代码，不擅长替你发明边界。\n\n适合已经能让 AI 出功能代码、但总是事后才发现漏掉异常情况的人。\n\n今天就可以试：\n\n1. 动笔前先写一个会失败的测试：明确输入、期望输出和至少一个边界条件\n\n2. 把这个测试和任务描述一起丢给 AI，要求它先让测试通过，输出后停下来\n\n3. 你自己跑测试，确认它先红后绿，再决定是否扩展\n\n4. 只在核心测试通过后，再让它补其他逻辑或优化\n\n例子：加密码重置时，别说「帮我写重置功能」。\n\n改成「写测试：无效 token 必须拒绝，有效 token 重置成功。先让测试失败，再实现」。\n\n收藏这条：下次给需要异常处理的功能时，先写失败测试再开始。\n\n你现在加功能时，会先写测试吗？\nA 会，先测试再实现\nB 不会，直接让它写代码\n评论区选一个"
     }
   ]
 }
