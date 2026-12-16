@@ -510,6 +510,13 @@
       "line": "L3",
       "appended_at": "2026-12-16T20:24:57+07:00",
       "inbox_file": "20261216-2024-orca-fleet-agents.json"
+    },
+    {
+      "id": "miu-20261216-09",
+      "source_url": "",
+      "line": "L7",
+      "appended_at": "2026-12-16T22:24:54+07:00",
+      "inbox_file": "20261216-2222-opinion-plan-failures.json"
     }
   ]
 }
