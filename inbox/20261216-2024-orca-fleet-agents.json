@@ -1,0 +1,5 @@
+{
+  "text": "多 Agent 切换累死人？它靠的是统一入口自动拆解任务\n\n@HeLi8866 本周点出 Orca 涨了近 2 万星。\n\nREADME：Orca 让你用自己的订阅跑一队 bot（Claude Code、Grok、Codex 等），桌面、手机、远程都能用。\n\n它一个入口统一调度，自动拆解任务、并行开发，手机也能远程指挥。\n\n安装最短路径：\n\n1. Windows 用户：下载 orca-windows-setup.exe（安装程序）\n\n2. Mac 用户：brew install --cask stablyai/orca/orca\n\n坑：README 提醒别用裸 orca 命令，那是 Plotly 的 cask，必须用全名 stablyai/orca/orca。\n\n收藏这条：下次同时开 Claude Code 和 Grok 时直接翻出来用。\n\n你现在怎么管多个 Agent？\n\nA 一个个开窗口切\n\nB 已经用统一调度工具\n\n评论区选一个\n\n来源：https://github.com/stablyai/orca",
+  "source_url": "https://github.com/stablyai/orca",
+  "line": "L3"
+}
