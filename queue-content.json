@@ -354,6 +354,11 @@
       "id": "miu-20261216-02",
       "status": "pending",
       "text": "你以为 Claude Code 只能打字？现在可以语音了\n\n12月15日更新日志显示，Claude Code 在 web 和桌面端可以语音对话了。\n\n它在 beta，仅限 Pro、Max、Ultra 和 Team 计划。\n\n在会话里选 Talk to Claude 就能开始。Claude Code 会持续对话，按你说的做，并汇报结果。\n\n云端和本地会话都支持。\n\n适合付费用户在手忙时用，不用切换窗口打字。\n\n步骤：\n1. 打开 Claude Code 的 web 或桌面版会话（web 无需安装）\n2. 在会话里选择 Talk to Claude 开始语音\n\n坑：免费计划没有，只能打字。（更新日志）\n\n收藏这条：下次编码手忙想说话时，直接翻出来用。\n\n你现在用 Claude Code，更常打字还是想试语音？\nA 更常打字\nB 想试语音\n评论区选一个\n\n来源：https://claude.com/changelog/voice-conversations-in-claude-code"
+    },
+    {
+      "id": "miu-20261216-03",
+      "status": "pending",
+      "text": "调研总是浅？把这 7 个 GitHub 仓库丢给 Muse\n\n这些仓库让 Muse 能做带引用的深度调研、监控热点、查数据库、画图和操作 Windows。\n\n🟢 ① assafelovic/gpt-researcher ★31.2k｜深度调研\n生成带引用的详细报告，支持网页和本地文档，写调研时用。\nhttps://github.com/assafelovic/gpt-researcher\n\n🟢 ② sansan0/TrendRadar ★64.4k｜热点监控\n聚合多平台热点并 AI 筛选，MCP 支持自然语言分析，盯舆情时用。\nhttps://github.com/sansan0/TrendRadar\n\n🟢 ③ t8y2/dbx ★33.4k｜数据库查询\n支持 100+ 数据库，内置 AI 和 MCP，查数据时用。\nhttps://github.com/t8y2/dbx\n\n🟢 ④ DayuanJiang/next-ai-draw-io ★37.6k｜AI 绘图\n聊天生成编辑 draw.io 图，MCP 让 agent 直接画，需要架构图时用。\nhttps://github.com/DayuanJiang/next-ai-draw-io\n\n🟢 ⑤ ruvnet/ruflo ★84.4k｜多 Agent 协作\nagent harness，支持多 agent 编排和 MCP，复杂任务时用。\nhttps://github.com/ruvnet/ruflo\n\n🟢 ⑥ CursorTouch/Windows-MCP ★13.0k｜Windows 操作\n让 agent 操作 Windows 文件和 UI，电脑自动化时用。\nhttps://github.com/CursorTouch/Windows-MCP\n\n🟢 ⑦ GLips/Figma-Context-MCP ★16.4k｜Figma 上下文\n给 coding agent 提供 Figma 布局信息，转设计稿时用。\nhttps://github.com/GLips/Figma-Context-MCP\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做深度调研和信息处理时优先调用」\n\n⚠️ 部分仓库需要 API key（如 OpenAI、Tavily、Figma），ruflo 有 curl|bash 安装，先读脚本。\n\n★ 数据：GitHub 页面，12月16日\n\n收藏这条：下次做深度调研前直接翻出来。\n你调研时最卡哪一步？\nA 找资料慢\nB 整理报告难\n评论区选一个"
     }
   ]
 }

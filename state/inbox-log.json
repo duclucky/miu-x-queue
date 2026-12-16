@@ -450,6 +450,22 @@
       "line": "L1",
       "appended_at": "2026-12-16T10:07:18+07:00",
       "inbox_file": "20261216-1005-claude-code-voice.json"
+    },
+    {
+      "id": "miu-20261216-03",
+      "source_url": "https://github.com/assafelovic/gpt-researcher",
+      "line": "L8",
+      "appended_at": "2026-12-16T11:16:13+07:00",
+      "inbox_file": "20261216-1114-roundup-research-tools.json",
+      "repos": [
+        "assafelovic/gpt-researcher",
+        "cursortouch/windows-mcp",
+        "dayuanjiang/next-ai-draw-io",
+        "glips/figma-context-mcp",
+        "ruvnet/ruflo",
+        "sansan0/trendradar",
+        "t8y2/dbx"
+      ]
     }
   ]
 }
