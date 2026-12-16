@@ -443,6 +443,13 @@
       "line": "L2",
       "appended_at": "2026-12-16T06:11:05+07:00",
       "inbox_file": "20261216-0608-ryan-faceless-x.json"
+    },
+    {
+      "id": "miu-20261216-02",
+      "source_url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+      "line": "L1",
+      "appended_at": "2026-12-16T10:07:18+07:00",
+      "inbox_file": "20261216-1005-claude-code-voice.json"
     }
   ]
 }
