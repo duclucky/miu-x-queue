@@ -369,6 +369,11 @@
       "id": "miu-20261216-05",
       "status": "pending",
       "text": "想让 Muse 拥有网页数据提取能力？喂它这 7 个 GitHub 仓库\n\n这些仓库给 bot 装上网页爬取、结构化提取、工作流操作和本地搜索，让它能自己收集处理网络信息。\n\n🟢 ① unclecode/crawl4ai ★89.1k｜网页爬取\n把网页转成干净 Markdown，支持结构化提取和搜索，做 RAG 或调研时用。\nhttps://github.com/unclecode/crawl4ai\n\n🟢 ② apify/apify-mcp-server ★21.1k｜数据提取\n连接 Apify Store 数千个爬虫，提取社交电商等数据，需要特定站点时用。\nhttps://github.com/apify/apify-mcp-server\n\n🟢 ③ czlonkowski/n8n-mcp ★23.4k｜n8n操作\n让 agent 调试编辑验证并构建 n8n 工作流，自动化流程时用。\nhttps://github.com/czlonkowski/n8n-mcp\n\n🟢 ④ activepieces/activepieces ★26.1k｜工作流自动化\n开源 Zapier 替代，pieces 可作 MCP 供 agent 调用，构建自动化时用。\nhttps://github.com/activepieces/activepieces\n\n🟢 ⑤ firecrawl/firecrawl-mcp-server ★8.1k｜网页抓取\n搜索抓取爬取网页并交互监控变化，需要网页内容时用。\nhttps://github.com/firecrawl/firecrawl-mcp-server\n\n🟢 ⑥ KnockOutEZ/wigolo ★5.7k｜本地搜索爬取\n本地优先搜索抓取爬取，无需 API key，隐私搜索时用。\nhttps://github.com/KnockOutEZ/wigolo\n\n🟢 ⑦ exa-labs/exa-mcp-server ★5.3k｜网络搜索\nExa MCP 用于网页搜索和爬取，高质量搜索时用。\nhttps://github.com/exa-labs/exa-mcp-server\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做网页数据提取和自动化时优先调用」\n\n⚠️ 多数需 API key 或账号（Apify、Crawl4AI Cloud、Firecrawl、Exa）；部分有付费或赞助。安装脚本先读再跑（我加的）。\n\n★ 数据：GitHub 页面，12月16日\n\n收藏这条：下次做网页数据提取或自动化前直接翻出来。\n你现在最想先补哪一项？\nA 网页爬取和搜索\nB 工作流自动化\n评论区选一个"
+    },
+    {
+      "id": "miu-20261216-06",
+      "status": "pending",
+      "text": "你以为挡屏幕就安全？Astra 4/5 视频 10 次内猜中\n\nIntelligence (DesignArena) 测了 5 段手机背面视频，屏幕完全挡住。\nGPT-6.3 Astra 在其中 4 段里，前 10 次猜测就命中密码。\n今天自己拍一段手部输入视频，丢给支持视频的 AI 看看它能猜多少。\n\n收藏这条：下次有人在你旁边拍视频时，先想这 4/5。\n\n你现在输密码会先看周围吗？\nA 会，总是遮挡\nB 不会，直接输\n评论区选一个\n\n来源：https://x.com/Intelligence_ai/status/2132995321836052915"
     }
   ]
 }
