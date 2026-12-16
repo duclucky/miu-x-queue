@@ -379,6 +379,11 @@
       "id": "miu-20261216-07",
       "status": "pending",
       "text": "你以为 AI 金矿难挖？Parker 卖铲子 2000–8000 美元\n\nParker 在 12 月 14 日文章里列了 7 种零粉丝卖铲子法。\n其中 AI 前台给本地店：14–30 天见第一美元，6 个月自称典型 2000–8000 美元/月。\n具体：选一个靠电话的行业，做 2 分钟 demo，打 10 个店，先收 497 美元试点，再转每月 300–800。\n坑：别只讲「AI 前台」，要讲他们上个月错过的电话值多少钱。\n\n收藏这条：下次想接本地店 AI 单时翻出来照着 30 天计划做。\n你现在更想先做哪种？\nA 本地店 AI 前台\nB 自动化或内容 agency\n评论区选一个\n\n来源：https://x.com/DotComParker/status/2132534797230829933"
+    },
+    {
+      "id": "miu-20261216-08",
+      "status": "pending",
+      "text": "多 Agent 切换累死人？它靠的是统一入口自动拆解任务\n\n@HeLi8866 本周点出 Orca 涨了近 2 万星。\n\nREADME：Orca 让你用自己的订阅跑一队 bot（Claude Code、Grok、Codex 等），桌面、手机、远程都能用。\n\n它一个入口统一调度，自动拆解任务、并行开发，手机也能远程指挥。\n\n安装最短路径：\n\n1. Windows 用户：下载 orca-windows-setup.exe（安装程序）\n\n2. Mac 用户：brew install --cask stablyai/orca/orca\n\n坑：README 提醒别用裸 orca 命令，那是 Plotly 的 cask，必须用全名 stablyai/orca/orca。\n\n收藏这条：下次同时开 Claude Code 和 Grok 时直接翻出来用。\n\n你现在怎么管多个 Agent？\n\nA 一个个开窗口切\n\nB 已经用统一调度工具\n\n评论区选一个\n\n来源：https://github.com/stablyai/orca"
     }
   ]
 }
