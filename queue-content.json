@@ -364,6 +364,11 @@
       "id": "miu-20261216-04",
       "status": "pending",
       "text": "别再直接用AI的代码了：先让它说出哪里会炸\n\n我发现AI写完功能后，最容易忽略的是它自己没想到的边界。\n\n它默认按你给的例子走，不会主动去想空输入、并发、超大值会怎样。\n\n这招适合已经能让AI出可运行代码、但总是上线后才发现异常处理漏了的人。\n\n今天就可以试：\n\n1. AI输出代码后，先别运行，也别说「好了」\n\n2. 立刻追加一句：「列出这个实现三个具体会失败的场景，并说明当前代码怎么处理」\n\n3. 要求它只列场景和判断，不改代码，输出后停止\n\n4. 你看完，把你关心的那个失败场景加进去，再让它只修那一处\n\n例子：加搜索功能时，别直接接受。\n\n改成让它先说「空关键词返回什么、特殊字符会不会报错、结果超过一千条怎么处理」。\n\n收藏这条：下次AI生成完新功能、准备合代码前，先逼它自报失败场景。\n\n你现在AI写完代码后，会先让它列失败点吗？\nA 会，每次都先问失败场景\nB 不会，直接跑看结果\n评论区选一个"
+    },
+    {
+      "id": "miu-20261216-05",
+      "status": "pending",
+      "text": "想让 Muse 拥有网页数据提取能力？喂它这 7 个 GitHub 仓库\n\n这些仓库给 bot 装上网页爬取、结构化提取、工作流操作和本地搜索，让它能自己收集处理网络信息。\n\n🟢 ① unclecode/crawl4ai ★89.1k｜网页爬取\n把网页转成干净 Markdown，支持结构化提取和搜索，做 RAG 或调研时用。\nhttps://github.com/unclecode/crawl4ai\n\n🟢 ② apify/apify-mcp-server ★21.1k｜数据提取\n连接 Apify Store 数千个爬虫，提取社交电商等数据，需要特定站点时用。\nhttps://github.com/apify/apify-mcp-server\n\n🟢 ③ czlonkowski/n8n-mcp ★23.4k｜n8n操作\n让 agent 调试编辑验证并构建 n8n 工作流，自动化流程时用。\nhttps://github.com/czlonkowski/n8n-mcp\n\n🟢 ④ activepieces/activepieces ★26.1k｜工作流自动化\n开源 Zapier 替代，pieces 可作 MCP 供 agent 调用，构建自动化时用。\nhttps://github.com/activepieces/activepieces\n\n🟢 ⑤ firecrawl/firecrawl-mcp-server ★8.1k｜网页抓取\n搜索抓取爬取网页并交互监控变化，需要网页内容时用。\nhttps://github.com/firecrawl/firecrawl-mcp-server\n\n🟢 ⑥ KnockOutEZ/wigolo ★5.7k｜本地搜索爬取\n本地优先搜索抓取爬取，无需 API key，隐私搜索时用。\nhttps://github.com/KnockOutEZ/wigolo\n\n🟢 ⑦ exa-labs/exa-mcp-server ★5.3k｜网络搜索\nExa MCP 用于网页搜索和爬取，高质量搜索时用。\nhttps://github.com/exa-labs/exa-mcp-server\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做网页数据提取和自动化时优先调用」\n\n⚠️ 多数需 API key 或账号（Apify、Crawl4AI Cloud、Firecrawl、Exa）；部分有付费或赞助。安装脚本先读再跑（我加的）。\n\n★ 数据：GitHub 页面，12月16日\n\n收藏这条：下次做网页数据提取或自动化前直接翻出来。\n你现在最想先补哪一项？\nA 网页爬取和搜索\nB 工作流自动化\n评论区选一个"
     }
   ]
 }

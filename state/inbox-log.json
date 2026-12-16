@@ -473,6 +473,22 @@
       "line": "L7",
       "appended_at": "2026-12-16T12:06:16+07:00",
       "inbox_file": "20261216-1204-opinion-list-failures.json"
+    },
+    {
+      "id": "miu-20261216-05",
+      "source_url": "https://github.com/unclecode/crawl4ai",
+      "line": "L8",
+      "appended_at": "2026-12-16T14:05:04+07:00",
+      "inbox_file": "20261216-1401-roundup-web-extract.json",
+      "repos": [
+        "activepieces/activepieces",
+        "apify/apify-mcp-server",
+        "czlonkowski/n8n-mcp",
+        "exa-labs/exa-mcp-server",
+        "firecrawl/firecrawl-mcp-server",
+        "knockoutez/wigolo",
+        "unclecode/crawl4ai"
+      ]
     }
   ]
 }
