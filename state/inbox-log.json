@@ -538,6 +538,21 @@
       "line": "L1",
       "appended_at": "2026-12-17T10:08:45+07:00",
       "inbox_file": "20261217-1006-chatgpt-dot-email.json"
+    },
+    {
+      "id": "miu-20261217-04",
+      "source_url": "https://github.com/morluto/rea",
+      "line": "L8",
+      "appended_at": "2026-12-17T11:18:08+07:00",
+      "inbox_file": "20261217-1114-roundup-security-tools.json",
+      "repos": [
+        "baarai/artex",
+        "bittersecurity/decepticon",
+        "microsoft/pyrit",
+        "morluto/rea",
+        "snailsploit/claude-red",
+        "tencent/ai-infra-guard"
+      ]
     }
   ]
 }

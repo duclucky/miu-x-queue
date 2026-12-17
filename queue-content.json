@@ -404,6 +404,11 @@
       "id": "miu-20261217-03",
       "status": "pending",
       "text": "你以为dot只聊天？ChatGPT Plus 15日已给它邮箱收任务\n\nOpenAI 更新日志说：12月15日开始为 ChatGPT Plus 的 dot 推出邮箱。\n\n你不需要连接自己的邮箱，就能给它发任务、转发线程或附件、在对话中抄送它。\n\ndot 可以回邮件、发更新。\n\n在 Plus、Pro 和 Business 上，你还可以让它替你给别人发邮件，从它的地址发出，读回复。\n\n例如，让它给几个场地发邮件问能否办团餐，比较价格和空档。\n\n只有你能给它指令。如果你已经批准发什么、发给谁，它不用再问就发。\n\n默认抄送你，除非你让它不抄。\n\nEnterprise 上，它只收你的邮件，预览期间默认关，管理员可在工作区设置打开。\n\n怎么设置（帮助页）：\n\n1. 在聊天里说「给自己设置一个邮箱地址」\n\n2. 或在网页或桌面打开 dot 资料，进 Customize > Contact info，点 Email 旁的 Set up\n\n3. 个人或 Business 选 handle，1到30个小写字母、数字、连字符或点，不能以点开头结尾\n\n坑：只能用拥有这个 dot 的 ChatGPT 账号的邮箱发任务。handle 设完不能改。\n\n适合已经有 Plus 及以上、想让 AI 处理转发或约人邮件的人。\n\n收藏这条：下次有发票要对比报价、或需要约场地时，直接转给 dot。\n\n你现在有 ChatGPT Plus 或更高吗？\nA 有，想试试邮箱\nB 没有或只用免费版\n评论区选一个\n\n来源：https://openai.com/products/release-notes/"
+    },
+    {
+      "id": "miu-20261217-04",
+      "status": "pending",
+      "text": "别再手动做安全检查了：6 个仓库，让 Grok Bot 替你干\n\n这些仓库给 bot 装上逆向分析、自主渗透、红队代理、技能方法论和 AI 红队扫描，让安全检查更系统专业。\n\n🟢 ① morluto/rea ★502.0k｜逆向工程\n让 agent 通过 MCP 分析无源码应用和二进制，检查行为时用。\nhttps://github.com/morluto/rea\n\n🟢 ② BaaRai/ARTEX ★44.2k｜自主渗透\n自托管 AI 渗透测试，发现绑定证据，授权测试时用。\nhttps://github.com/BaaRai/ARTEX\n\n🟢 ③ BitterSecurity/Decepticon ★18.2k｜红队代理\n自主执行攻击链的 CLI，支持 MCP serve，红队演练时用。\nhttps://github.com/BitterSecurity/Decepticon\n\n🟢 ④ SnailSploit/Claude-Red ★12.2k｜红队技能\n78 个 SKILL.md 提供攻击面方法论，给 Claude 装红队知识时用。\nhttps://github.com/SnailSploit/Claude-Red\n\n🟢 ⑤ Tencent/AI-Infra-Guard ★8.0k｜AI 红队\n扫描 MCP、技能、agent 和基础设施漏洞，检查 AI 安全时用。\nhttps://github.com/Tencent/AI-Infra-Guard\n\n🟢 ⑥ microsoft/PyRIT ★5.4k｜AI 红队工具\n自动化扫描和多轮攻击测试生成式 AI，评估模型时用。\nhttps://github.com/microsoft/PyRIT\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做安全检查、渗透测试和红队任务时优先调用」\n\n⚠️ 多个用 curl|bash 或 install.sh 安装，先读脚本。部分需 LLM API key。AI-Infra-Guard 无认证，勿部署公网。\n\n★ 数据：GitHub 页面，12月17日\n\n收藏这条：下次给 bot 补安全检查能力时直接翻出来。\n你现在最想先补哪一项？\nA 逆向和扫描\nB 自主渗透和红队\n评论区选一个"
     }
   ]
 }
