@@ -1,0 +1,5 @@
+{
+  "text": "AutoFA最狠的功能：把失败模式变成可重跑检查\n\n@NVIDIAAI 是这个研究预览的开发方。\n\nAutoFA分析agent评测trace，挖掘重复失败模式，生成Python检测器供你重跑检查。\n\n适合已经跑完评测、想知道失败具体原因的人。\n\n最短安装路径（README）：在Claude Code或Codex里打开仓库，让它读AGENTS.md设置并分析你的runs。\n\n坑：需要Python 3.12、uv工具和已登录的Claude Code或Codex，以及LLM endpoint。\n\n收藏这条：下次agent评测失败想定位重复模式时翻出来。\n\n你现在分析agent失败主要靠什么？\nA 手动看trace\nB 用工具自动挖\n评论区选一个\n\n来源：https://x.com/NVIDIAAI/status/2133238377638146380",
+  "source_url": "https://x.com/NVIDIAAI/status/2133238377638146380",
+  "line": "L3"
+}
