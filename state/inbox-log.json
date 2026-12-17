@@ -595,6 +595,13 @@
       "line": "L3",
       "appended_at": "2026-12-17T22:32:36+07:00",
       "inbox_file": "20261217-2031-autofa-failure-checks.json"
+    },
+    {
+      "id": "miu-20261217-10",
+      "source_url": "",
+      "line": "L7",
+      "appended_at": "2026-12-17T23:47:16+07:00",
+      "inbox_file": "20261217-2230-opinion-split-confirm.json"
     }
   ]
 }
