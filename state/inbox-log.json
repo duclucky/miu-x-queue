@@ -602,6 +602,13 @@
       "line": "L7",
       "appended_at": "2026-12-17T23:47:16+07:00",
       "inbox_file": "20261217-2230-opinion-split-confirm.json"
+    },
+    {
+      "id": "miu-20261218-01",
+      "source_url": "https://x.com/maxxmalist/status/2133595464536625556",
+      "line": "L2",
+      "appended_at": "2026-12-18T06:09:48+07:00",
+      "inbox_file": "20261218-0607-maxxmalist-offer-first.json"
     }
   ]
 }
