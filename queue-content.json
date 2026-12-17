@@ -419,6 +419,11 @@
       "id": "miu-20261217-06",
       "status": "pending",
       "text": "Muse 只会聊天？这 5 个仓库给它装上本地操作\n\n这些仓库给 bot 装上安全文件访问、MCP 调试、统一沙箱和虚拟终端，让本地任务可控安全。\n\n🟢 ① modelcontextprotocol/servers ★92.9k｜参考MCP\n提供文件系统、Git 和内存等参考服务器，安全访问本地资源时用。\nhttps://github.com/modelcontextprotocol/servers\n\n🟢 ② modelcontextprotocol/inspector ★11.5k｜MCP检查\nCLI 和网页工具检查测试 MCP 服务器，调试连接和工具时用。\nhttps://github.com/modelcontextprotocol/inspector\n\n🟢 ③ wasmerio/wasmer ★21.3k｜轻量沙箱\n快速安全轻量沙箱跑 Python JS Bash，给 agent 隔离执行时用。\nhttps://github.com/wasmerio/wasmer\n\n🟢 ④ agent-infra/sandbox ★6.5k｜全功能沙箱\n一个 Docker 集成浏览器终端文件和 MCP，统一安全执行环境时用。\nhttps://github.com/agent-infra/sandbox\n\n🟢 ⑤ strukto-ai/mirage ★4.1k｜虚拟终端\n虚拟终端和文件系统，把云存储服务挂载成文件跑 bash，跨服务时用。\nhttps://github.com/strukto-ai/mirage\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做本地文件操作、终端和沙箱任务时优先调用」\n\n⚠️ 多个用 curl|bash 或 Docker 安装，先读脚本。部分沙箱需 API key。（我加的）\n\n★ 数据：GitHub 页面，12月17日\n\n收藏这条：下次给 bot 补本地文件和终端能力时直接翻出来。\n你现在最想先补哪一项？\nA 文件和终端\nB 沙箱和调试\n评论区选一个"
+    },
+    {
+      "id": "miu-20261217-07",
+      "status": "pending",
+      "text": "别再海投了：500份自动申请输给问你周末的人\n\n@KathalynDo 说 a16z 发现雇主因 AI 申请泛滥而转向内推。\n\n500 份自动申请输给在聚会问「周末怎么样」的人。\n\n线上申请贡献的入职从约72%降到59%。\n\n怎么做：\n\n1. 停掉批量自动投，专注目标公司\n\n2. 去行业聚会或线上活动，主动聊天\n\n3. 建立真实关系后，再要内推\n\n坑：只问工作不问人，对方不会帮。（我加的）\n\n收藏这条：下次想海投时，先去找一个能介绍你的人。\n\n你现在找工作主要靠什么？\nA 海投和自动申请\nB 内推和社交\n评论区选一个\n\n来源：https://x.com/KathalynDo/status/2133290817720861137"
     }
   ]
 }
