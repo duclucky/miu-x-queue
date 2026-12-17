@@ -414,6 +414,11 @@
       "id": "miu-20261217-05",
       "status": "pending",
       "text": "别再直接让AI总结长文了：先让它找矛盾点\n\n我发现很多人把长文档或一堆资料丢给AI，直接要总结，结果拿到的是最顺耳的版本。\n\nAI默认会帮你整理成连贯的故事，而不是主动指出资料里互相打架的地方。\n\n这招适合已经能让AI处理长文本、但总是发现总结漏掉关键反对意见的人。\n\n今天就可以试：\n\n1. 先把资料贴进去，但别说「总结一下」\n\n2. 立刻追加：「列出这批资料里三个互相矛盾的点，每个说明来源和冲突原因，不要总结」\n\n3. 要求它只列矛盾，输出后停止\n\n4. 你看完矛盾，再决定要不要让它基于这些做总结或判断\n\n例子：调研一个框架时，别直接要优缺点。\n\n改成让它先说「官方文档说支持A，但社区帖说实际不稳、性能基准和用户反馈对不上」。\n\n收藏这条：下次需要做技术选型或读长报告、准备下结论前，先逼AI找出矛盾。\n\n你现在让AI处理多份资料时，会先让它找冲突吗？\nA 会，每次都先找矛盾\nB 不会，直接要总结\n评论区选一个"
+    },
+    {
+      "id": "miu-20261217-06",
+      "status": "pending",
+      "text": "Muse 只会聊天？这 5 个仓库给它装上本地操作\n\n这些仓库给 bot 装上安全文件访问、MCP 调试、统一沙箱和虚拟终端，让本地任务可控安全。\n\n🟢 ① modelcontextprotocol/servers ★92.9k｜参考MCP\n提供文件系统、Git 和内存等参考服务器，安全访问本地资源时用。\nhttps://github.com/modelcontextprotocol/servers\n\n🟢 ② modelcontextprotocol/inspector ★11.5k｜MCP检查\nCLI 和网页工具检查测试 MCP 服务器，调试连接和工具时用。\nhttps://github.com/modelcontextprotocol/inspector\n\n🟢 ③ wasmerio/wasmer ★21.3k｜轻量沙箱\n快速安全轻量沙箱跑 Python JS Bash，给 agent 隔离执行时用。\nhttps://github.com/wasmerio/wasmer\n\n🟢 ④ agent-infra/sandbox ★6.5k｜全功能沙箱\n一个 Docker 集成浏览器终端文件和 MCP，统一安全执行环境时用。\nhttps://github.com/agent-infra/sandbox\n\n🟢 ⑤ strukto-ai/mirage ★4.1k｜虚拟终端\n虚拟终端和文件系统，把云存储服务挂载成文件跑 bash，跨服务时用。\nhttps://github.com/strukto-ai/mirage\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做本地文件操作、终端和沙箱任务时优先调用」\n\n⚠️ 多个用 curl|bash 或 Docker 安装，先读脚本。部分沙箱需 API key。（我加的）\n\n★ 数据：GitHub 页面，12月17日\n\n收藏这条：下次给 bot 补本地文件和终端能力时直接翻出来。\n你现在最想先补哪一项？\nA 文件和终端\nB 沙箱和调试\n评论区选一个"
     }
   ]
 }
