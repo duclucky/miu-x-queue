@@ -429,6 +429,11 @@
       "id": "miu-20261217-08",
       "status": "pending",
       "text": "别再自己想创意了：iancho 复刻病毒格式，自称零广告赚3万美元\n\n@iancccho 自称用AI复刻病毒视频，零广告拿200M浏览、71k用户、3万美元。作者是这个方法的创作者。\n\n步骤：\n1. TikTok按点赞收集50-100个病毒格式\n2. 用GPT-6.3 Astra或Claude精确复刻，加2秒CTA\n3. 每天4条，间隔2小时20分，发4平台\n4. 追链接点击，不追纯播放（28k浏览22点击 > 1.2M的8点击）\n5. 200粉后每天3条Trial Reels\n\n坑：研究差全废。曾发252条才出第一个病毒。\n\n收藏这条：下次做无脸短视频推广app时翻出来。\n\n你现在发短视频主要靠什么？\nA 自己想创意\nB 复刻已有病毒格式\n评论区选一个\n\n来源：https://x.com/iancccho/status/2133185356656730145"
+    },
+    {
+      "id": "miu-20261217-09",
+      "status": "pending",
+      "text": "AutoFA最狠的功能：把失败模式变成可重跑检查\n\n@NVIDIAAI 是这个研究预览的开发方。\n\nAutoFA分析agent评测trace，挖掘重复失败模式，生成Python检测器供你重跑检查。\n\n适合已经跑完评测、想知道失败具体原因的人。\n\n最短安装路径（README）：在Claude Code或Codex里打开仓库，让它读AGENTS.md设置并分析你的runs。\n\n坑：需要Python 3.12、uv工具和已登录的Claude Code或Codex，以及LLM endpoint。\n\n收藏这条：下次agent评测失败想定位重复模式时翻出来。\n\n你现在分析agent失败主要靠什么？\nA 手动看trace\nB 用工具自动挖\n评论区选一个\n\n来源：https://x.com/NVIDIAAI/status/2133238377638146380"
     }
   ]
 }
