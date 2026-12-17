@@ -553,6 +553,13 @@
         "snailsploit/claude-red",
         "tencent/ai-infra-guard"
       ]
+    },
+    {
+      "id": "miu-20261217-05",
+      "source_url": "",
+      "line": "L7",
+      "appended_at": "2026-12-17T14:04:15+07:00",
+      "inbox_file": "20261217-1205-opinion-find-contradictions.json"
     }
   ]
 }

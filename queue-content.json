@@ -409,6 +409,11 @@
       "id": "miu-20261217-04",
       "status": "pending",
       "text": "别再手动做安全检查了：6 个仓库，让 Grok Bot 替你干\n\n这些仓库给 bot 装上逆向分析、自主渗透、红队代理、技能方法论和 AI 红队扫描，让安全检查更系统专业。\n\n🟢 ① morluto/rea ★502.0k｜逆向工程\n让 agent 通过 MCP 分析无源码应用和二进制，检查行为时用。\nhttps://github.com/morluto/rea\n\n🟢 ② BaaRai/ARTEX ★44.2k｜自主渗透\n自托管 AI 渗透测试，发现绑定证据，授权测试时用。\nhttps://github.com/BaaRai/ARTEX\n\n🟢 ③ BitterSecurity/Decepticon ★18.2k｜红队代理\n自主执行攻击链的 CLI，支持 MCP serve，红队演练时用。\nhttps://github.com/BitterSecurity/Decepticon\n\n🟢 ④ SnailSploit/Claude-Red ★12.2k｜红队技能\n78 个 SKILL.md 提供攻击面方法论，给 Claude 装红队知识时用。\nhttps://github.com/SnailSploit/Claude-Red\n\n🟢 ⑤ Tencent/AI-Infra-Guard ★8.0k｜AI 红队\n扫描 MCP、技能、agent 和基础设施漏洞，检查 AI 安全时用。\nhttps://github.com/Tencent/AI-Infra-Guard\n\n🟢 ⑥ microsoft/PyRIT ★5.4k｜AI 红队工具\n自动化扫描和多轮攻击测试生成式 AI，评估模型时用。\nhttps://github.com/microsoft/PyRIT\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做安全检查、渗透测试和红队任务时优先调用」\n\n⚠️ 多个用 curl|bash 或 install.sh 安装，先读脚本。部分需 LLM API key。AI-Infra-Guard 无认证，勿部署公网。\n\n★ 数据：GitHub 页面，12月17日\n\n收藏这条：下次给 bot 补安全检查能力时直接翻出来。\n你现在最想先补哪一项？\nA 逆向和扫描\nB 自主渗透和红队\n评论区选一个"
+    },
+    {
+      "id": "miu-20261217-05",
+      "status": "pending",
+      "text": "别再直接让AI总结长文了：先让它找矛盾点\n\n我发现很多人把长文档或一堆资料丢给AI，直接要总结，结果拿到的是最顺耳的版本。\n\nAI默认会帮你整理成连贯的故事，而不是主动指出资料里互相打架的地方。\n\n这招适合已经能让AI处理长文本、但总是发现总结漏掉关键反对意见的人。\n\n今天就可以试：\n\n1. 先把资料贴进去，但别说「总结一下」\n\n2. 立刻追加：「列出这批资料里三个互相矛盾的点，每个说明来源和冲突原因，不要总结」\n\n3. 要求它只列矛盾，输出后停止\n\n4. 你看完矛盾，再决定要不要让它基于这些做总结或判断\n\n例子：调研一个框架时，别直接要优缺点。\n\n改成让它先说「官方文档说支持A，但社区帖说实际不稳、性能基准和用户反馈对不上」。\n\n收藏这条：下次需要做技术选型或读长报告、准备下结论前，先逼AI找出矛盾。\n\n你现在让AI处理多份资料时，会先让它找冲突吗？\nA 会，每次都先找矛盾\nB 不会，直接要总结\n评论区选一个"
     }
   ]
 }
