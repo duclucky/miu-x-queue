@@ -531,6 +531,13 @@
       "line": "L3",
       "appended_at": "2026-12-17T08:22:04+07:00",
       "inbox_file": "20261217-0821-freefall-skydive-alt.json"
+    },
+    {
+      "id": "miu-20261217-03",
+      "source_url": "https://openai.com/products/release-notes/",
+      "line": "L1",
+      "appended_at": "2026-12-17T10:08:45+07:00",
+      "inbox_file": "20261217-1006-chatgpt-dot-email.json"
     }
   ]
 }
