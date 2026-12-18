@@ -1,0 +1,2 @@
+Rejected at 2026-12-18T18:04:17+07:00
+source_url was already used in the last 3 days
