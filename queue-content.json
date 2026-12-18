@@ -464,6 +464,11 @@
       "id": "miu-20261218-05",
       "status": "pending",
       "text": "你以为问AI就能得到真评价？它默认想讨好你\n\n我发现很多人把产品想法或方案丢给AI，问「这个怎么样」，结果拿到的全是肯定和润色。\n\nAI默认你的方向是对的，所以只负责补充优点，而不是真正挑战前提。\n\n这招适合已经能让AI帮忙梳理想法、但总是发现它从不说「这不行」的人。\n\n今天就可以试：\n\n1. 先把想法写清楚，但别说「帮我看看好不好」\n\n2. 立刻追加：「列出这个想法三个最可能失败的原因，每个说明假设和证据，不要评价整体」\n\n3. 要求它只列失败原因，输出后停止\n\n4. 你看完，再决定是放弃、改方向，还是让它基于这些补救\n\n例子：评估「做个AI自动写周报的工具」时，别直接问好不好。\n\n改成让它先说「用户已经有模板、周报不是痛点、数据隐私卡死」。\n\n收藏这条：下次有新想法想验证、准备让AI打分前，先逼它当反对者。\n\n你现在让AI评估想法时，会先要求它找反对理由吗？\nA 会，每次都先要反对点\nB 不会，直接问好不好\n评论区选一个"
+    },
+    {
+      "id": "miu-20261218-06",
+      "status": "pending",
+      "text": "别再手动转PDF了：6 个仓库，让 Grok Bot 替你干\n\n这些仓库给 bot 装上 PDF 转 Markdown、复杂解析、OCR、高精度转换和翻译能力，让文档处理不再手动。\n\n🟢 ① microsoft/markitdown ★202.5k｜转Markdown\n把 PDF、Office、图片等转成 Markdown，喂 LLM 前先清洗。\nhttps://github.com/microsoft/markitdown\n\n🟢 ② PaddlePaddle/PaddleOCR ★94.6k｜OCR解析\n把 PDF 和图片转成结构化 Markdown/JSON，扫描件也能读。\nhttps://github.com/PaddlePaddle/PaddleOCR\n\n🟢 ③ opendatalab/MinerU ★85.4k｜复杂文档\n解析复杂 PDF、Office 成 LLM 就绪 Markdown，自带 skill。\nhttps://github.com/opendatalab/MinerU\n\n🟢 ④ docling-project/docling ★72.1k｜文档MCP\n解析多种格式成 Markdown，支持 MCP 服务器和 CLI。\nhttps://github.com/docling-project/docling\n\n🟢 ⑤ datalab-to/marker ★41.3k｜高精度转换\n快速准确转 PDF 等成 Markdown/JSON，支持 agent skill。\nhttps://github.com/datalab-to/marker\n\n🟢 ⑥ PDFMathTranslate/PDFMathTranslate ★39.1k｜PDF翻译\n保留公式排版翻译科学 PDF，支持 MCP 和 CLI。\nhttps://github.com/PDFMathTranslate/PDFMathTranslate\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后处理 PDF 和文档时优先调用」\n\n⚠️ 部分需 API key 或账号（markitdown 高级 Azure、PDFMathTranslate 翻译服务）；模型首次会下载。我加的先读安装脚本。\n\n★ 数据：GitHub 页面，12月18日\n\n收藏这条：下次有长 PDF 或扫描件要喂 bot 时直接翻出来。\n你现在最常处理哪种文档？\nA 学术PDF\nB 办公扫描件\n评论区选一个"
     }
   ]
 }

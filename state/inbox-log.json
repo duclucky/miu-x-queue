@@ -645,6 +645,21 @@
       "line": "L7",
       "appended_at": "2026-12-18T12:11:33+07:00",
       "inbox_file": "20261218-1209-opinion-force-opposition.json"
+    },
+    {
+      "id": "miu-20261218-06",
+      "source_url": "https://github.com/microsoft/markitdown",
+      "line": "L8",
+      "appended_at": "2026-12-18T14:04:36+07:00",
+      "inbox_file": "20261218-1404-roundup-pdf-docs.json",
+      "repos": [
+        "datalab-to/marker",
+        "docling-project/docling",
+        "microsoft/markitdown",
+        "opendatalab/mineru",
+        "paddlepaddle/paddleocr",
+        "pdfmathtranslate/pdfmathtranslate"
+      ]
     }
   ]
 }
