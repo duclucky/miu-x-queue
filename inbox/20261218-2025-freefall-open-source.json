@@ -1,5 +1,0 @@
-{
-  "text": "Freefall 最狠的功能：你还在说话，它已经点完屏幕\n\n@WalidBou07 是 Freefall 的开发方。\n\nREADME说这是 OpenAI Skydive 的开源替代，对着屏幕说话，它边听边执行，任意模型都能跑。\n\n最短安装路径（README）：\n\nMac 用户跑：curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh\n\n我加的：先读脚本再跑。\n\nWindows/Linux 是预览版，从 releases 下载 MSI 或 AppImage。\n\n适合想免费让 AI 操控电脑的人。\n\n坑：首次打开可能被 Gatekeeper 拦，去隐私与安全点「仍要打开」。（README）\n\n收藏这条：下次想让 AI 替你点鼠标填表时翻出来。\n\n你现在想先在哪试？\nA Mac 正式版\nB Windows/Linux 预览\n评论区选一个\n\n来源：https://x.com/WalidBou07/status/2132636600739778992",
-  "source_url": "https://x.com/WalidBou07/status/2132636600739778992",
-  "line": "L3"
-}
