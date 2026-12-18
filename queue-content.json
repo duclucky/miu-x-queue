@@ -449,6 +449,11 @@
       "id": "miu-20261218-02",
       "status": "pending",
       "text": "复刻视频总出成品改不了？Popost 靠的是 Post to Code\n\n@doudouniuto 是 Popost 的开发方。\n\nREADME说这是全球首个同时支持视频和图文复刻的开源项目。\n\n粘贴一条链接，就能出可二次修改的工程文件，不是固定成品。\n\n覆盖10+平台，包括抖音、小红书、TikTok、YouTube。\n\n200+模板，支持20+Agent如Codex和Claude Code。\n\n适合想复刻爆款又不想从零剪辑的人。\n\n最短安装路径（README）：\n\n先装Node.js ^20.19或>=22.12。\n\n视频生产还要FFmpeg和Chrome。\n\n跑：npm install -g popost && popost install\n\n它自动检测Agent并安装Skill。\n\n坑：像素烤死的元素如人脸生成后不可编辑，需换素材。（README）\n\n提示词：「Reference video: [链接] Use Popost to remake this viral video, following its style, structure, and hook. My content: [你的内容]」\n\n收藏这条：下次想复刻一条爆款视频或图文时翻出来。\n\n你现在更想先试哪种？\nA 视频复刻\nB 图文轮播\n评论区选一个\n\n来源：https://github.com/PopostAI/popost"
+    },
+    {
+      "id": "miu-20261218-03",
+      "status": "pending",
+      "text": "别再被侧边栏打断了：Codex CLI 按Ctrl+X o隐藏它\n\nOpenAI官方12月17日把Codex CLI更新到0.179.0。\n\n更新日志说按Ctrl+X再按o，能隐藏两边侧边栏，专注对话，草稿不丢。\n\n适合经常用终端版Codex、侧边栏挡视线的人。\n\n今天就可以试：\n1. 装或更新到0.179.0：npm install -g @openai/codex@0.179.0\nnpm是Node的包管理器。\n2. 打开Codex CLI\n3. 按Ctrl+X再按o，侧边栏消失\n4. 再按一次或别的键可恢复\n\n还能在macOS和Linux从TUI侧边栏直接打开文件管理器看文件。\n点.能自动补全MCP服务器名字。\n\n坑：这是CLI终端版的功能，桌面App可能不同。（我加的）\n\n收藏这条：下次侧边栏挡着对话、想专注时翻出来。\n\n你现在用Codex主要靠什么？\nA 终端CLI\nB 桌面App\n评论区选一个\n\n来源：https://learn.chatgpt.com/docs/changelog"
     }
   ]
 }
