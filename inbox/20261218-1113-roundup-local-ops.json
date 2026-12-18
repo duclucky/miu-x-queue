@@ -1,5 +1,0 @@
-{
-  "text": "本地操作还靠手？把这 6 个 GitHub 仓库丢给 Muse\n\n这些仓库给 bot 装上终端文件控制、浏览器操作、地图数据提取、图标搜索和监控能力，让本地任务自己干。\n\n🟢 ① wonderwhy-er/DesktopCommanderMCP ★10.6k｜终端文件\n搜索更新管理文件并跑终端命令，分析 CSV 或编辑文档时用。\nhttps://github.com/wonderwhy-er/DesktopCommanderMCP\n\n🟢 ② BrowserMCP/mcp ★7.5k｜浏览器控制\n让 agent 控制你自己的已登录 Chrome，操作网页时用。\nhttps://github.com/BrowserMCP/mcp\n\n🟢 ③ gosom/google-maps-scraper ★8.8k｜地图数据\n本地 MCP 提取商业列表电话网站评级，找本地商家时用。\nhttps://github.com/gosom/google-maps-scraper\n\n🟢 ④ homarr-labs/dashboard-icons ★9.3k｜图标资源\nMCP 搜索 3400+ 图标并返回 CDN 链接，做仪表盘时用。\nhttps://github.com/homarr-labs/dashboard-icons\n\n🟢 ⑤ openstatusHQ/openstatus ★9.3k｜状态监控\n开源 uptime 监控和状态页，带 MCP，检查服务可用性时用。\nhttps://github.com/openstatusHQ/openstatus\n\n🟢 ⑥ awslabs/mcp ★10.0k｜AWS工具\n一套 AWS MCP 服务器，访问文档和操作云资源时用。\nhttps://github.com/awslabs/mcp\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做本地文件、浏览器和数据操作时优先调用」\n\n⚠️ 部分用 curl|bash 或 Docker 安装，先读脚本。BrowserMCP 需 Chrome 扩展。（我加的）\n\n★ 数据：GitHub 页面，12月18日\n\n收藏这条：下次给 bot 补本地电脑操作能力时直接翻出来。\n你现在最想先补哪一项？\nA 终端和文件\nB 浏览器和数据\n评论区选一个",
-  "source_url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
-  "line": "L8"
-}
