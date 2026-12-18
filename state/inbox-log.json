@@ -660,6 +660,13 @@
         "paddlepaddle/paddleocr",
         "pdfmathtranslate/pdfmathtranslate"
       ]
+    },
+    {
+      "id": "miu-20261218-07",
+      "source_url": "https://x.com/esrtweet/status/2133715280073244967",
+      "line": "L5",
+      "appended_at": "2026-12-18T16:04:26+07:00",
+      "inbox_file": "20261218-1602-esr-ai-ban.json"
     }
   ]
 }

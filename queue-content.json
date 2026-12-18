@@ -469,6 +469,11 @@
       "id": "miu-20261218-06",
       "status": "pending",
       "text": "别再手动转PDF了：6 个仓库，让 Grok Bot 替你干\n\n这些仓库给 bot 装上 PDF 转 Markdown、复杂解析、OCR、高精度转换和翻译能力，让文档处理不再手动。\n\n🟢 ① microsoft/markitdown ★202.5k｜转Markdown\n把 PDF、Office、图片等转成 Markdown，喂 LLM 前先清洗。\nhttps://github.com/microsoft/markitdown\n\n🟢 ② PaddlePaddle/PaddleOCR ★94.6k｜OCR解析\n把 PDF 和图片转成结构化 Markdown/JSON，扫描件也能读。\nhttps://github.com/PaddlePaddle/PaddleOCR\n\n🟢 ③ opendatalab/MinerU ★85.4k｜复杂文档\n解析复杂 PDF、Office 成 LLM 就绪 Markdown，自带 skill。\nhttps://github.com/opendatalab/MinerU\n\n🟢 ④ docling-project/docling ★72.1k｜文档MCP\n解析多种格式成 Markdown，支持 MCP 服务器和 CLI。\nhttps://github.com/docling-project/docling\n\n🟢 ⑤ datalab-to/marker ★41.3k｜高精度转换\n快速准确转 PDF 等成 Markdown/JSON，支持 agent skill。\nhttps://github.com/datalab-to/marker\n\n🟢 ⑥ PDFMathTranslate/PDFMathTranslate ★39.1k｜PDF翻译\n保留公式排版翻译科学 PDF，支持 MCP 和 CLI。\nhttps://github.com/PDFMathTranslate/PDFMathTranslate\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后处理 PDF 和文档时优先调用」\n\n⚠️ 部分需 API key 或账号（markitdown 高级 Azure、PDFMathTranslate 翻译服务）；模型首次会下载。我加的先读安装脚本。\n\n★ 数据：GitHub 页面，12月18日\n\n收藏这条：下次有长 PDF 或扫描件要喂 bot 时直接翻出来。\n你现在最常处理哪种文档？\nA 学术PDF\nB 办公扫描件\n评论区选一个"
+    },
+    {
+      "id": "miu-20261218-07",
+      "status": "pending",
+      "text": "别再禁AI补丁：开源之父称这政策蠢透了\n\nEric S. Raymond @esrtweet 今天发帖说，开源项目如果教条式禁止开发者用 AI 做开发和调试，这政策就蠢透了，他为此感到羞耻。\n\n证据是他直接称这类一刀切禁令既错又蠢。问题该用轻量过滤解决，而不是全禁。拒 AI 的项目会被拥抱 AI 的项目在速度和缺陷率上超越，最终被分叉。\n\n今天测试：打开你常用的一个开源项目贡献指南，看它是否禁 AI 提交，再对比一个允许的同类项目近 30 天提交量。\n\n收藏这条：下次有人在群里争论开源该不该禁 AI 补丁时翻出来。\n\n你现在参与的开源项目，对 AI 补丁是什么态度？\nA 明确禁止\nB 允许或无规定\n评论区选一个\n\n来源：https://x.com/esrtweet/status/2133715280073244967"
     }
   ]
 }
