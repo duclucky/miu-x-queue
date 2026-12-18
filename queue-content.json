@@ -444,6 +444,11 @@
       "id": "miu-20261218-01",
       "status": "pending",
       "text": "你以为先涨粉再变现？maxxmalist 先定offer，品牌天天来找\n@maxxmalist 每天至少收2封品牌合作邮件，要的是能跑无脸账号的人。\n作者推广 Avatar Factory。\n三种变现：广告分成最慢，数字产品无抽成，affiliate 约30%循环佣金（Avatar Factory 自称50%）。\n先定 offer，再绕它建人设，抄已爆格式。\n今天可做：选一个 niche 产品或自己的数字产品，然后用这个提示词让 AI 列子方向。\n「我在 [niche] 做无脸账号，先列出10个有购买需求的子方向，每个说明目标人群、每天发什么、他们已买什么」（我加的）\n坑：必须在 bio 标明 AI。\n收藏这条：下次想做无脸短视频却不知道先变现还是先涨粉时翻出来。\n你现在做内容先想哪件事？\nA 先涨播放量\nB 先定怎么赚钱\n评论区选一个"
+    },
+    {
+      "id": "miu-20261218-02",
+      "status": "pending",
+      "text": "复刻视频总出成品改不了？Popost 靠的是 Post to Code\n\n@doudouniuto 是 Popost 的开发方。\n\nREADME说这是全球首个同时支持视频和图文复刻的开源项目。\n\n粘贴一条链接，就能出可二次修改的工程文件，不是固定成品。\n\n覆盖10+平台，包括抖音、小红书、TikTok、YouTube。\n\n200+模板，支持20+Agent如Codex和Claude Code。\n\n适合想复刻爆款又不想从零剪辑的人。\n\n最短安装路径（README）：\n\n先装Node.js ^20.19或>=22.12。\n\n视频生产还要FFmpeg和Chrome。\n\n跑：npm install -g popost && popost install\n\n它自动检测Agent并安装Skill。\n\n坑：像素烤死的元素如人脸生成后不可编辑，需换素材。（README）\n\n提示词：「Reference video: [链接] Use Popost to remake this viral video, following its style, structure, and hook. My content: [你的内容]」\n\n收藏这条：下次想复刻一条爆款视频或图文时翻出来。\n\n你现在更想先试哪种？\nA 视频复刻\nB 图文轮播\n评论区选一个\n\n来源：https://github.com/PopostAI/popost"
     }
   ]
 }

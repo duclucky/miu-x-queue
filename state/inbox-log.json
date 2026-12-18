@@ -609,6 +609,13 @@
       "line": "L2",
       "appended_at": "2026-12-18T06:09:48+07:00",
       "inbox_file": "20261218-0607-maxxmalist-offer-first.json"
+    },
+    {
+      "id": "miu-20261218-02",
+      "source_url": "https://github.com/PopostAI/popost",
+      "line": "L3",
+      "appended_at": "2026-12-18T08:23:52+07:00",
+      "inbox_file": "20261218-0821-popost-remake.json"
     }
   ]
 }

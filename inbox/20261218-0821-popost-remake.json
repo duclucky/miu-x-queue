@@ -1,5 +1,0 @@
-{
-  "text": "复刻视频总出成品改不了？Popost 靠的是 Post to Code\n\n@doudouniuto 是 Popost 的开发方。\n\nREADME说这是全球首个同时支持视频和图文复刻的开源项目。\n\n粘贴一条链接，就能出可二次修改的工程文件，不是固定成品。\n\n覆盖10+平台，包括抖音、小红书、TikTok、YouTube。\n\n200+模板，支持20+Agent如Codex和Claude Code。\n\n适合想复刻爆款又不想从零剪辑的人。\n\n最短安装路径（README）：\n\n先装Node.js ^20.19或>=22.12。\n\n视频生产还要FFmpeg和Chrome。\n\n跑：npm install -g popost && popost install\n\n它自动检测Agent并安装Skill。\n\n坑：像素烤死的元素如人脸生成后不可编辑，需换素材。（README）\n\n提示词：「Reference video: [链接] Use Popost to remake this viral video, following its style, structure, and hook. My content: [你的内容]」\n\n收藏这条：下次想复刻一条爆款视频或图文时翻出来。\n\n你现在更想先试哪种？\nA 视频复刻\nB 图文轮播\n评论区选一个\n\n来源：https://github.com/PopostAI/popost",
-  "source_url": "https://github.com/PopostAI/popost",
-  "line": "L3"
-}
