@@ -489,6 +489,11 @@
       "id": "miu-20261219-01",
       "status": "pending",
       "text": "别再为 Skydive 付月费了：Opensky 用你现有订阅就能跑\n\n@saadkamal 是 Opensky 的开发方。\n\nREADME说这是 OpenAI Skydive 的开源替代，Mac、Windows、Linux 都能用，可以用现有 ChatGPT 订阅、API 密钥或本地模型。\n\n最短安装路径（README）：\n\n从 https://github.com/saadkamal/opensky/releases 下载对应系统的安装包。\n\nMac 打开 DMG 拖到 Applications，Windows 跑 Setup.exe。\n\n适合想免费让 AI 看屏幕点鼠标的人。\n\n坑：实时对话模式即使你不说话也会共享麦克风和主屏幕。（README）\n\n我加的：敏感操作前先切回本地语音模式。\n\n收藏这条：下次想让 AI 帮你跨软件填表或点按钮时翻出来。\n\n你现在的系统是？\nA Mac 或 Windows\nB Linux\n评论区选一个\n\n来源：https://github.com/saadkamal/opensky"
+    },
+    {
+      "id": "miu-20261219-02",
+      "status": "pending",
+      "text": "你以为语音只能听？ChatGPT Plus 18日起能边聊边看屏幕\n\n帮助页显示，ChatGPT 12月18日开始推送 Live 1.2 到语音。\n\nFree 和 Go 用户只能用音频，在网页、桌面和 iOS/Android App 上。\n\nPlus 和所有 Pro 计划，Live 1.2 也支持 Work 里的音频。\n\nPlus 和 Pro 还能在聊天或 Work 时共享摄像头或屏幕，但仅限 iOS 和 Android App。\n\n比如翻菜单时让它找素食选项。先更新到最新 App。\n\n还新增了 15 种声音，包括 Free 和 Go。\n\n开视频不会让 Plus、Pro 和 Business 用户更快耗完额度。\n\n另外，2027年1月15日，Intel Mac 的桌面 App、Codex CLI 和 IDE 扩展将结束官方支持。已安装的不会被禁用。如果你的 Mac 是 Apple silicon 却跑着 Intel 版，可以装原生版。\n\n适合想边说话边让 AI 看屏幕的 Plus/Pro 用户。\n\n收藏这条：下次需要边聊边看菜单或屏幕时翻出来。\n\n你现在的 ChatGPT 语音能看屏幕吗？\nA 能，我是 Plus/Pro\nB 不能，我是 Free 或还没更新\n评论区选一个\n\n来源：https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     }
   ]
 }

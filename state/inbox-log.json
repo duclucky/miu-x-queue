@@ -688,6 +688,13 @@
       "line": "L3",
       "appended_at": "2026-12-19T08:20:47+07:00",
       "inbox_file": "20261219-0818-opensky-desktop-agent.json"
+    },
+    {
+      "id": "miu-20261219-02",
+      "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "line": "L1",
+      "appended_at": "2026-12-19T10:18:04+07:00",
+      "inbox_file": "20261219-1010-chatgpt-live-screen.json"
     }
   ]
 }
