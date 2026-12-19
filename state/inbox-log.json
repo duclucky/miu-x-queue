@@ -681,6 +681,13 @@
       "line": "L7",
       "appended_at": "2026-12-18T22:24:31+07:00",
       "inbox_file": "20261218-2223-opinion-short-rules.json"
+    },
+    {
+      "id": "miu-20261219-01",
+      "source_url": "https://github.com/saadkamal/opensky",
+      "line": "L3",
+      "appended_at": "2026-12-19T08:20:47+07:00",
+      "inbox_file": "20261219-0818-opensky-desktop-agent.json"
     }
   ]
 }

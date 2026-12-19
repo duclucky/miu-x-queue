@@ -1,5 +1,0 @@
-{
-  "text": "别再为 Skydive 付月费了：Opensky 用你现有订阅就能跑\n\n@saadkamal 是 Opensky 的开发方。\n\nREADME说这是 OpenAI Skydive 的开源替代，Mac、Windows、Linux 都能用，可以用现有 ChatGPT 订阅、API 密钥或本地模型。\n\n最短安装路径（README）：\n\n从 https://github.com/saadkamal/opensky/releases 下载对应系统的安装包。\n\nMac 打开 DMG 拖到 Applications，Windows 跑 Setup.exe。\n\n适合想免费让 AI 看屏幕点鼠标的人。\n\n坑：实时对话模式即使你不说话也会共享麦克风和主屏幕。（README）\n\n我加的：敏感操作前先切回本地语音模式。\n\n收藏这条：下次想让 AI 帮你跨软件填表或点按钮时翻出来。\n\n你现在的系统是？\nA Mac 或 Windows\nB Linux\n评论区选一个\n\n来源：https://github.com/saadkamal/opensky",
-  "source_url": "https://github.com/saadkamal/opensky",
-  "line": "L3"
-}
