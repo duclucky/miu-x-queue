@@ -509,6 +509,11 @@
       "id": "miu-20261219-05",
       "status": "pending",
       "text": "Muse 只会聊天？这 6 个仓库给它装上浏览器自动化\n\n这些仓库给 bot 装上网站 CLI、已登录浏览器、隐身自动化和测试能力，让网页任务自己干。\n\n🟢 ① jackwener/OpenCLI ★33.6k｜网站CLI\n把任何网站变成 CLI，用已登录 Chrome 自动化，支持技能安装，操作登录后网页时用。\nhttps://github.com/jackwener/OpenCLI\n\n🟢 ② tonhowtf/omniget ★15.0k｜本地MCP\n本地 MCP 让 agent 用你的登录会话操作浏览器、下载和社交账号。\nhttps://github.com/tonhowtf/omniget\n\n🟢 ③ browseros-ai/BrowserOS ★14.7k｜Agent浏览器\n为 agent 构建的浏览器，MCP 连接现有 agent，使用你的登录会话。\nhttps://github.com/browseros-ai/BrowserOS\n\n🟢 ④ seleniumbase/SeleniumBase ★13.3k｜测试框架\n浏览器自动化和测试框架，带 stealth CDP 和 MCP，做测试或爬虫时用。\nhttps://github.com/seleniumbase/SeleniumBase\n\n🟢 ⑤ vibheksoni/stealth-browser-mcp ★3.4k｜隐身浏览器\n隐身浏览器自动化 MCP，抗反爬和网络调试，绕过检测时用。\nhttps://github.com/vibheksoni/stealth-browser-mcp\n\n🟢 ⑥ A9T9/RPA ★2.1k｜宏自动化\n浏览器和桌面自动化，MCP 让 agent 创建运行宏，重复任务时用。\nhttps://github.com/A9T9/RPA\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做浏览器自动化和网页操作时优先调用」\n\n⚠️ OpenCLI 和 stealth-browser-mcp 有赞助商；多个需 Chrome 扩展或 npm 安装，先读脚本。我加的。\n\n★ 数据：GitHub 页面，12月19日\n\n收藏这条：下次需要 bot 操作已登录网页时直接翻出来。\n你现在最想先补哪一项？\nA 已登录会话操作\nB 隐身和测试\n评论区选一个"
+    },
+    {
+      "id": "miu-20261219-06",
+      "status": "pending",
+      "text": "你以为 AI 岗位在减少？AgentMaestro 本周 1408 个在招\n\nAgentMaestroJobs 的智能体 AI 招聘指数（官网，数据截至 2026-12-19）显示 1408 个活岗位，来自 782 家雇主。\n\nAI agent / agentic 角色 461 个，占 33%；机器学习/AI 工程师 365 个。\n\n美国 323 个占 23%，有薪广告的中位中点 16.9 万美元（56 个广告）。\n\n本周在 Adzuna 上列出 1062 个。\n\n适合想进入智能体相关岗位的求职者。\n\n步骤：\n\n1. 去 AgentMaestroJobs 招聘指数页，看按国家、标题家族的分类。\n\n2. 记下热门雇主如 Cognizant（59）、Noblis（43），搜索他们的开放职位。\n\n3. 对比你的经验与列出的薪资中点，调整简历关键词。\n\n坑：这只计 Adzuna 上的广告，不是全部市场，薪资是样本中点不是市场价。（官网）\n\n我加的：用指数里的标题关键词去 LinkedIn 或公司官网验证。\n\n收藏这条：下次准备转智能体岗位或更新目标公司时翻出来。\n\n你现在更想先看哪类？\n\nA 智能体角色 461 个\n\nB 传统 ML 工程师 365 个\n\n评论区选一个\n\n来源：https://www.agentmaestrojobs.com/hiring-index/"
     }
   ]
 }
