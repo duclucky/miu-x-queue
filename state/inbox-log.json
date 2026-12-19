@@ -695,6 +695,21 @@
       "line": "L1",
       "appended_at": "2026-12-19T10:18:04+07:00",
       "inbox_file": "20261219-1010-chatgpt-live-screen.json"
+    },
+    {
+      "id": "miu-20261219-03",
+      "source_url": "https://github.com/streamlit/streamlit",
+      "line": "L8",
+      "appended_at": "2026-12-19T11:25:36+07:00",
+      "inbox_file": "20261219-1124-roundup-data-analysis.json",
+      "repos": [
+        "antvis/mcp-server-chart",
+        "canner/wrenai",
+        "haris-musa/excel-mcp-server",
+        "microsoft/flint-chart",
+        "streamlit/streamlit",
+        "xing5/mcp-google-sheets"
+      ]
     }
   ]
 }

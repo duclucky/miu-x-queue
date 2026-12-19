@@ -494,6 +494,11 @@
       "id": "miu-20261219-02",
       "status": "pending",
       "text": "你以为语音只能听？ChatGPT Plus 18日起能边聊边看屏幕\n\n帮助页显示，ChatGPT 12月18日开始推送 Live 1.2 到语音。\n\nFree 和 Go 用户只能用音频，在网页、桌面和 iOS/Android App 上。\n\nPlus 和所有 Pro 计划，Live 1.2 也支持 Work 里的音频。\n\nPlus 和 Pro 还能在聊天或 Work 时共享摄像头或屏幕，但仅限 iOS 和 Android App。\n\n比如翻菜单时让它找素食选项。先更新到最新 App。\n\n还新增了 15 种声音，包括 Free 和 Go。\n\n开视频不会让 Plus、Pro 和 Business 用户更快耗完额度。\n\n另外，2027年1月15日，Intel Mac 的桌面 App、Codex CLI 和 IDE 扩展将结束官方支持。已安装的不会被禁用。如果你的 Mac 是 Apple silicon 却跑着 Intel 版，可以装原生版。\n\n适合想边说话边让 AI 看屏幕的 Plus/Pro 用户。\n\n收藏这条：下次需要边聊边看菜单或屏幕时翻出来。\n\n你现在的 ChatGPT 语音能看屏幕吗？\nA 能，我是 Plus/Pro\nB 不能，我是 Free 或还没更新\n评论区选一个\n\n来源：https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "id": "miu-20261219-03",
+      "status": "pending",
+      "text": "表格分析总是手动？把这6个GitHub仓库丢给Muse\n\n这些仓库给 bot 装上表格编辑、图表生成、BI 仪表盘和数据应用能力，让数据分析更系统。\n\n🟢 ① streamlit/streamlit ★46.8k｜数据应用\nAgent-native 框架做仪表盘和数据应用，带 skills 给 agent，需要交互式报表时用。\nhttps://github.com/streamlit/streamlit\n\n🟢 ② Canner/WrenAI ★18.6k｜GenBI引擎\n给 agent 提供 governed text-to-SQL 和可部署仪表盘，MCP 与 skills，做业务分析时用。\nhttps://github.com/Canner/WrenAI\n\n🟢 ③ microsoft/flint-chart ★4.6k｜图表语言\nMCP 让 agent 从简单 specs 可靠生成好看交互图表，需要高质量可视化时用。\nhttps://github.com/microsoft/flint-chart\n\n🟢 ④ antvis/mcp-server-chart ★4.4k｜图表生成\n25+ 图表 MCP 和 skills，用于图表生成和数据分析，快速画图时用。\nhttps://github.com/antvis/mcp-server-chart\n\n🟢 ⑤ haris-musa/excel-mcp-server ★4.4k｜Excel编辑\n无需 Microsoft Excel 就能创建编辑含图表透视表的 Excel，处理本地表格时用。\nhttps://github.com/haris-musa/excel-mcp-server\n\n🟢 ⑥ xing5/mcp-google-sheets ★1.0k｜Sheets操作\nMCP 连接 Google Sheets 创建修改表格，云端表格自动化时用。\nhttps://github.com/xing5/mcp-google-sheets\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做数据分析和表格处理时优先调用」\n\n⚠️ WrenAI 有商业云版（作者是 Canner 的开发方）；Google Sheets 需服务账号或 API key；多个用 uvx 或 npx 安装，先读脚本。我加的。\n\n★ 数据：GitHub 页面，12月19日\n\n收藏这条：下次有CSV或报表要分析时直接翻出来。\n你现在最常分析哪种数据？\nA 本地Excel\nB 数据库或云表格\n评论区选一个"
     }
   ]
 }
