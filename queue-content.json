@@ -504,6 +504,11 @@
       "id": "miu-20261219-04",
       "status": "pending",
       "text": "别再同一个聊天里改到死了：上下文一长AI就失忆\n\n我现在用Claude Code或Cursor改bug时，第一件事是看这个聊天已经多长。\n\n一旦AI开始重复之前的错误，或者突然忘了你刚设的规则，继续辩下去只会让它把错答案也吃进去。\n\n适合已经能让AI处理多步任务、但发现同一对话越聊越偏的人。\n\n今天就可以试：\n\n1. 发现AI连续两次给出同样错误后，立刻停止当前聊天\n\n2. 用一句话总结当前正确状态：已确认的约束、已通过的测试、下一步目标\n\n3. 开新对话，只贴这个总结和相关代码片段，不贴旧错误\n\n4. 在新对话里明确说「从这里继续，不要参考之前的错误尝试」\n\n例子：修登录报错时，别在旧聊天里反复说「还是不对」。\n\n改成总结「密码校验已加，前端还没传字段」，新开对话只说这一句。\n\n收藏这条：下次AI在同一个聊天里开始重复错误或忘规则时，先总结再重启。\n\n你现在发现AI开始偏了，会怎么做？\nA 继续在原聊天纠正\nB 总结后开新对话\n评论区选一个"
+    },
+    {
+      "id": "miu-20261219-05",
+      "status": "pending",
+      "text": "Muse 只会聊天？这 6 个仓库给它装上浏览器自动化\n\n这些仓库给 bot 装上网站 CLI、已登录浏览器、隐身自动化和测试能力，让网页任务自己干。\n\n🟢 ① jackwener/OpenCLI ★33.6k｜网站CLI\n把任何网站变成 CLI，用已登录 Chrome 自动化，支持技能安装，操作登录后网页时用。\nhttps://github.com/jackwener/OpenCLI\n\n🟢 ② tonhowtf/omniget ★15.0k｜本地MCP\n本地 MCP 让 agent 用你的登录会话操作浏览器、下载和社交账号。\nhttps://github.com/tonhowtf/omniget\n\n🟢 ③ browseros-ai/BrowserOS ★14.7k｜Agent浏览器\n为 agent 构建的浏览器，MCP 连接现有 agent，使用你的登录会话。\nhttps://github.com/browseros-ai/BrowserOS\n\n🟢 ④ seleniumbase/SeleniumBase ★13.3k｜测试框架\n浏览器自动化和测试框架，带 stealth CDP 和 MCP，做测试或爬虫时用。\nhttps://github.com/seleniumbase/SeleniumBase\n\n🟢 ⑤ vibheksoni/stealth-browser-mcp ★3.4k｜隐身浏览器\n隐身浏览器自动化 MCP，抗反爬和网络调试，绕过检测时用。\nhttps://github.com/vibheksoni/stealth-browser-mcp\n\n🟢 ⑥ A9T9/RPA ★2.1k｜宏自动化\n浏览器和桌面自动化，MCP 让 agent 创建运行宏，重复任务时用。\nhttps://github.com/A9T9/RPA\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做浏览器自动化和网页操作时优先调用」\n\n⚠️ OpenCLI 和 stealth-browser-mcp 有赞助商；多个需 Chrome 扩展或 npm 安装，先读脚本。我加的。\n\n★ 数据：GitHub 页面，12月19日\n\n收藏这条：下次需要 bot 操作已登录网页时直接翻出来。\n你现在最想先补哪一项？\nA 已登录会话操作\nB 隐身和测试\n评论区选一个"
     }
   ]
 }

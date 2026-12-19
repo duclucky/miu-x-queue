@@ -717,6 +717,21 @@
       "line": "L7",
       "appended_at": "2026-12-19T14:04:22+07:00",
       "inbox_file": "20261219-1205-opinion-context-restart.json"
+    },
+    {
+      "id": "miu-20261219-05",
+      "source_url": "https://github.com/jackwener/OpenCLI",
+      "line": "L8",
+      "appended_at": "2026-12-19T16:06:20+07:00",
+      "inbox_file": "20261219-1401-roundup-browser-automation.json",
+      "repos": [
+        "a9t9/rpa",
+        "browseros-ai/browseros",
+        "jackwener/opencli",
+        "seleniumbase/seleniumbase",
+        "tonhowtf/omniget",
+        "vibheksoni/stealth-browser-mcp"
+      ]
     }
   ]
 }
