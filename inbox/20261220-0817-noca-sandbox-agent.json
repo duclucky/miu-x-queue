@@ -1,0 +1,5 @@
+{
+  "text": "NOCA最狠的功能：工具调用要审批，它会停下来等你\n\n@ThinkersLens 介绍了NVIDIA的NOCA，开源电脑使用代理工具包。\n\nREADME说：它让AI在隔离目标机上操作桌面、浏览器和终端，沙箱里跑，工具调用可审批。\n\n适合研究或安全测试AI电脑代理的人。\n\n最短安装（文档）：curl安装CLI，然后配模型路由和VM。\n\n坑：部分端到端工作流依赖NVIDIA内部服务，外部环境暂不支持。\n\n收藏这条：下次想安全测试AI操作电脑时翻出来。\n\n你现在怎么让AI操作电脑？\nA 直接给权限\nB 用沙箱或虚拟机\n评论区选一个\n\n来源：https://x.com/ThinkersLens/status/2134205421871354015",
+  "source_url": "https://x.com/ThinkersLens/status/2134205421871354015",
+  "line": "L3"
+}
