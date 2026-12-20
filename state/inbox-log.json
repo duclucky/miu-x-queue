@@ -760,6 +760,21 @@
       "line": "L1",
       "appended_at": "2026-12-20T10:09:23+07:00",
       "inbox_file": "20261220-1006-claude-sheets-ga.json"
+    },
+    {
+      "id": "miu-20261220-04",
+      "source_url": "https://github.com/TabularisDB/tabularis",
+      "line": "L8",
+      "appended_at": "2026-12-20T11:16:18+07:00",
+      "inbox_file": "20261220-1114-roundup-database-query.json",
+      "repos": [
+        "3441293738/creatorhub",
+        "dagucloud/dagu",
+        "open-metadata/openmetadata",
+        "pipeshub-ai/pipeshub-ai",
+        "tabularisdb/tabularis",
+        "vitali87/code-graph-rag"
+      ]
     }
   ]
 }
