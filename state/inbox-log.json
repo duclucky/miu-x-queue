@@ -818,6 +818,13 @@
       "line": "L3",
       "appended_at": "2026-12-20T20:30:16+07:00",
       "inbox_file": "20261220-2027-rattle-verify-fast.json"
+    },
+    {
+      "id": "miu-20261220-10",
+      "source_url": "",
+      "line": "L7",
+      "appended_at": "2026-12-20T22:22:03+07:00",
+      "inbox_file": "20261220-2219-opinion-fail-tests.json"
     }
   ]
 }
