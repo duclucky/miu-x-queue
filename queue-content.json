@@ -554,6 +554,11 @@
       "id": "miu-20261220-08",
       "status": "pending",
       "text": "你以为新频道没机会？Theo 研究29604条Shorts，新号病毒率几乎双倍\n\n@theoardley 说10个新faceless频道30天拿了338M观看，都从10月或11月开始。\n作者是这些免费格式套件的提供者，通过他的Telegram机器人领取。\n\n今天就能做：打开Claude桌面App的Code标签，建空文件夹，贴提示1，换3个你喜欢的频道，它会用yt-dlp读最近25条Shorts的观看，去掉最近3天，告诉你哪个最差视频观看最高，就复制那个格式。\n\n坑：4个套件要Blender和显卡，没显卡就先用mindset race那个Claude技能，不用Blender。\n\n收藏这条：下次选faceless Shorts格式时直接翻出来。\n\n你现在有独立显卡吗？\nA 有，能跑Blender\nB 没有，先用纯代码\n评论区选一个\n\n来源：https://x.com/theoardley/status/2134341591003238848"
+    },
+    {
+      "id": "miu-20261220-09",
+      "status": "pending",
+      "text": "别再写Rust了：Rattle调试构建比它快10倍\n\n@Daaamn 介绍了Anthropic的Rattle，Rust风格的依赖类型语言，形式验证到x86字节。\n\nREADME说：目标调试构建比Rust快10倍，增量编译<100ms，带验证O3后端。\n\n适合研究形式验证或高性能系统编程的人。\n\n今天试：克隆仓库，按rattle/README.md从源码构建编译器，读GUIDE.md写带requires/ensures的函数。\n\n坑：研究预览，不维护，已知有洞，别用于生产。（README）\n\n收藏这条：下次想给系统代码加端到端证明时翻出来。\n\n你现在写系统级代码时，最怕什么？\nA 内存安全漏洞\nB 调试编译太慢\n评论区选一个\n\n来源：https://x.com/Daaamn/status/2133957646747156569"
     }
   ]
 }
