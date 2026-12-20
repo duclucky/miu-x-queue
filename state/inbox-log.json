@@ -782,6 +782,21 @@
       "line": "L7",
       "appended_at": "2026-12-20T12:06:37+07:00",
       "inbox_file": "20261220-1205-opinion-lock-interface.json"
+    },
+    {
+      "id": "miu-20261220-06",
+      "source_url": "https://github.com/sooperset/mcp-atlassian",
+      "line": "L8",
+      "appended_at": "2026-12-20T14:06:59+07:00",
+      "inbox_file": "20261220-1405-roundup-collab-tools.json",
+      "repos": [
+        "idosal/git-mcp",
+        "korotovsky/slack-mcp-server",
+        "makenotion/notion-mcp-server",
+        "marker-inc-korea/autorag",
+        "sooperset/mcp-atlassian",
+        "yusufkaraaslan/skill_seekers"
+      ]
     }
   ]
 }

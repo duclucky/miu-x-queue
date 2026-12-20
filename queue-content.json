@@ -539,6 +539,11 @@
       "id": "miu-20261220-05",
       "status": "pending",
       "text": "别再直接让AI写功能了：先逼它列出要调用的函数\n\n加新功能前我只做一件事：禁止AI碰任何实现代码。\n\n它更爱编一个顺手的函数名，而不是去现有代码里找真实调用。\n\n适合已经能让AI改代码、但总是发现它调用了不存在方法的人。\n\n具体做法：\n\n1. 贴上相关现有代码片段或文件路径\n\n2. 明确指令「不要写实现。只列出你准备调用的所有函数、类和方法，每条注明出处文件或库」\n\n3. 要求输出后停止，等你逐条确认它们真实可用\n\n4. 清单确认后，才允许它基于清单写代码\n\n例子：想加用户数据导出时，别直接说「帮我做CSV导出」。\n\n改成先锁「只能调用现有的exportService.generate()，不准新造方法」。\n\n收藏这条：下次准备让AI实现一个会调用现有模块的功能时，先逼出接口清单再动手。\n\n你现在让AI写新功能时，会先要它列调用清单吗？\n\nA 会，先锁接口再写\n\nB 不会，直接丢需求\n\n评论区选一个"
+    },
+    {
+      "id": "miu-20261220-06",
+      "status": "pending",
+      "text": "别再手动查Jira和Slack了：6个仓库，让Grok Bot替你干\n\n这些仓库给 bot 装上 Jira、Notion、Slack 查询和文档技能，让协作和知识检索自己干。\n\n🟢 ① sooperset/mcp-atlassian ★6.2k｜Jira协作\nMCP 搜创建更新 Jira issue 和 Confluence，查项目时用。\nhttps://github.com/sooperset/mcp-atlassian\n\n🟢 ② makenotion/notion-mcp-server ★4.8k｜Notion知识\n官方 Notion MCP，读写页面和数据库，管理知识库时用。\nhttps://github.com/makenotion/notion-mcp-server\n\n🟢 ③ korotovsky/slack-mcp-server ★1.9k｜Slack消息\nMCP 搜历史、未读和发消息，查团队讨论时用。\nhttps://github.com/korotovsky/slack-mcp-server\n\n🟢 ④ idosal/git-mcp ★8.6k｜GitHub文档\n远程 MCP 把任何 GitHub 项目变成文档源，减少幻觉时用。\nhttps://github.com/idosal/git-mcp\n\n🟢 ⑤ yusufkaraaslan/Skill_Seekers ★15.5k｜文档转技能\n把网站、仓库和 PDF 转成 Claude 技能，补知识时用。\nhttps://github.com/yusufkaraaslan/Skill_Seekers\n\n🟢 ⑥ Marker-Inc-Korea/AutoRAG ★6.4k｜本地搜索\n本地搜文件、邮件、聊天，给 agent 眼睛，查个人资料时用。\nhttps://github.com/Marker-Inc-Korea/AutoRAG\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做项目协作和知识检索时优先调用」\n\n⚠️ 多个需 API token 或账号；Notion 本地版不再活跃维护。安装用 npx/uvx，先读脚本。我加的。\n\n★ 数据：GitHub 页面，12月20日\n\n收藏这条：下次要查 Jira issue 或 Slack 历史时直接翻出来。\n你现在最常协作的工具？\nA Jira和Confluence\nB Notion和Slack\n评论区选一个"
     }
   ]
 }
