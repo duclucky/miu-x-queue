@@ -753,6 +753,13 @@
       "line": "L3",
       "appended_at": "2026-12-20T08:19:14+07:00",
       "inbox_file": "20261220-0817-noca-sandbox-agent.json"
+    },
+    {
+      "id": "miu-20261220-03",
+      "source_url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+      "line": "L1",
+      "appended_at": "2026-12-20T10:09:23+07:00",
+      "inbox_file": "20261220-1006-claude-sheets-ga.json"
     }
   ]
 }
