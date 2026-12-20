@@ -1,0 +1,5 @@
+{
+  "text": "别再写Rust了：Rattle调试构建比它快10倍\n\n@Daaamn 介绍了Anthropic的Rattle，Rust风格的依赖类型语言，形式验证到x86字节。\n\nREADME说：目标调试构建比Rust快10倍，增量编译<100ms，带验证O3后端。\n\n适合研究形式验证或高性能系统编程的人。\n\n今天试：克隆仓库，按rattle/README.md从源码构建编译器，读GUIDE.md写带requires/ensures的函数。\n\n坑：研究预览，不维护，已知有洞，别用于生产。（README）\n\n收藏这条：下次想给系统代码加端到端证明时翻出来。\n\n你现在写系统级代码时，最怕什么？\nA 内存安全漏洞\nB 调试编译太慢\n评论区选一个\n\n来源：https://x.com/Daaamn/status/2133957646747156569",
+  "source_url": "https://x.com/Daaamn/status/2133957646747156569",
+  "line": "L3"
+}
