@@ -775,6 +775,13 @@
         "tabularisdb/tabularis",
         "vitali87/code-graph-rag"
       ]
+    },
+    {
+      "id": "miu-20261220-05",
+      "source_url": "",
+      "line": "L7",
+      "appended_at": "2026-12-20T12:06:37+07:00",
+      "inbox_file": "20261220-1205-opinion-lock-interface.json"
     }
   ]
 }
