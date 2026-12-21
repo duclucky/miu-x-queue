@@ -589,6 +589,11 @@
       "id": "miu-20261221-05",
       "status": "pending",
       "text": "bot总是忘项目上下文？把这5个GitHub仓库丢给Muse\n\n这些仓库给 bot 装上跨会话记忆、知识图谱和团队上下文，让它记住项目不再从零开始。\n\n🟢 ① mem0ai/mem0 ★70.8k｜记忆层\n给AI agent提供持久个性化记忆，跨会话记住偏好，长期对话时用。\nhttps://github.com/mem0ai/mem0\n\n🟢 ② getzep/graphiti ★33.7k｜知识图谱\n构建时序知识图谱追踪事实变化，需要准确上下文时用。\nhttps://github.com/getzep/graphiti\n\n🟢 ③ trailhq/Trail-Code ★11.9k｜团队记忆\n给coding agent代码地图和团队决策记忆，写代码时用。\nhttps://github.com/trailhq/Trail-Code\n\n🟢 ④ basicmachines-co/basic-memory ★5.0k｜Markdown记忆\nMarkdown文件做持久知识库，agent和人共享，跨会话记住项目时用。\nhttps://github.com/basicmachines-co/basic-memory\n\n🟢 ⑤ doobidoo/mcp-memory-service ★2.2k｜共享内存\nREST+MCP持久共享内存和图谱，跨agent检索决策时用。\nhttps://github.com/doobidoo/mcp-memory-service\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做知识库和记忆相关任务时优先调用」\n\n⚠️ 多个需LLM API key；Graphiti参考服务器不建议生产用。安装前先读脚本。我加的。\n\n★ 数据：GitHub 页面，12月21日\n\n收藏这条：下次给新bot补长期记忆时直接翻出来。\n你现在bot最常忘什么？\nA 项目决策和上下文\nB 代码结构和历史\n评论区选一个"
+    },
+    {
+      "id": "miu-20261221-06",
+      "status": "pending",
+      "text": "你以为简历写得漂亮就够？AI把传统信号都抹平了\n\n@johnarnold 说，高中文凭、高GPA、推荐信、polished 简历、个性化求职信、招聘测试，这些曾经可靠的信号都因为AI失去了价值。\n\n适合正在找工作、发现投了几十份没回音的人。\n\n今天试：\n1. 别只改简历，先找一个认识你的人做内推\n2. 准备一个真实项目链接，而不是AI写的描述\n3. 面试时主动展示你怎么用AI，并解释决策\n\n坑：只靠AI写的材料容易被当成假的。（来源帖）\n\n收藏这条：下次觉得简历已经完美却没面试时翻出来。\n\n你现在找工作主要靠什么？\nA 海投AI简历\nB 内推和真实项目\n评论区选一个\n\n来源：https://x.com/johnarnold/status/2134704106090717495"
     }
   ]
 }
