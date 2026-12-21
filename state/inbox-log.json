@@ -888,6 +888,13 @@
       "line": "L3",
       "appended_at": "2026-12-21T20:35:45+07:00",
       "inbox_file": "20261221-2034-spannercg-token.json"
+    },
+    {
+      "id": "miu-20261222-01",
+      "source_url": "https://x.com/MethodByVid/status/2134766153201549677",
+      "line": "L2",
+      "appended_at": "2026-12-22T06:09:51+07:00",
+      "inbox_file": "20261222-0607-methodbyvid-shorts-deadline.json"
     }
   ]
 }

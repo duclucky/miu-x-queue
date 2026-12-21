@@ -599,6 +599,11 @@
       "id": "miu-20261221-07",
       "status": "pending",
       "text": "别再让AI瞎翻文件了：SpannerCG 最多砍掉 50% Token\n\n@nikhilx22 转发了 Google Cloud 开源的 SpannerCG（MIT）。\n\n作者是 Google Cloud 的开发方。它把仓库索引成符号、调用路径和依赖的图，代理通过 MCP 查询，而不是反复读文件。\n\nGoogle 内部测试：最多省 50% Token，减少 65% 工具调用。\n\n适合用 Claude Code、Codex 或 Cursor 改大仓库、发现额度烧得快的人。\n\n今天试本地版：\n1. 确认 Node.js 版本 ≥22.16（node --version）\n2. npm i -g @google-cloud/spannercg\n3. 启动 Spanner Omni 容器（docker run -d --name spannercg-omni --network host --cpus=4 -v spannercg-omni:/spanner us-docker.pkg.dev/spanner-omni/images/spanner-omni:2026.r4-lts.1 start-single-server）\n4. spannercg setup --backend omni\n5. 在项目里 spannercg census 然后 spannercg index --store-source\n\n坑：没有 SCIP 文件时，符号引用靠名字匹配，不是编译器精确。（README）\n\n收藏这条：下次大仓库代理反复翻文件烧额度时翻出来。\n\n你现在代理主要卡在哪？\nA 翻文件找代码太慢\nB 写代码本身太慢\n评论区选一个\n\n来源：https://github.com/cloudspannerecosystem/spannercg"
+    },
+    {
+      "id": "miu-20261222-01",
+      "status": "pending",
+      "text": "19M播放只值0？MethodByVid说2月1日起新号被挡\n\n@MethodByVid 12月20日发帖（约22.6万浏览）。作者在推自己的免费Telegram指南。\n\n2月1日起新频道Shorts入驻从10M升到20M合格观看（90天），已入驻的不受影响。他给35天冲10M计划：今晚建Brand Account频道，开双重验证。\n\n选成人美国利基（金融车商科技职业），RPM自称0.30-0.45美元/千次。4个标签：Claude写65-90字脚本、ElevenLabs配音、CapCut剪、Pexels素材。\n\n每天4条，共140条。别下原片重传，重写脚本+自己配音，否则会被判不真实。1月24日前在Studio提交申请。\n\n坑：冷号狂发140条垃圾视频会卡在1500观看牢里。先跟爆款节奏再量产。（来源帖）\n\n收藏这条：下次有人说“现在开Shorts还来得及”时翻出来对照日期。\n\n你现在Shorts频道状态？\nA 还没开或刚开不到10条\nB 已有频道在发但没到10M\n评论区选一个\n\n来源：https://x.com/MethodByVid/status/2134766153201549677"
     }
   ]
 }
