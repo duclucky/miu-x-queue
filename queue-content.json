@@ -574,6 +574,11 @@
       "id": "miu-20261221-02",
       "status": "pending",
       "text": "别再单独跑本地模型了：NeuralSplice 跨引擎最多快 83.3 倍\n\n作者是 NeuralSplice 的开发方。@JoshuaSWarren 推出这个开源推理合成器，让你现有的 llama.cpp、vLLM、Ollama 等 20+ 引擎零修改，通过一个 OpenAI 兼容端口统一调度。\n\nREADME 说：它用跨引擎 KV 共享，在 24.5 万 token 的重复跟进上最多快 83.3 倍，因为复用状态而不是重新预填。\n\n适合已经在本地跑多个推理引擎、想加速长上下文对话的人。\n\n今天试：\n\n1. 克隆仓库后建虚拟环境，pip install -e ./composer -e ./layer-splice\n\n2. 跑 splice up，它会自动发现已运行的引擎\n\n3. 把客户端指向 http://127.0.0.1:18092/v1\n\n坑：Neural Conductor 目前只支持 Apple 神经引擎，其他 NPU 还在等硬件捐赠。（README）\n\n收藏这条：下次长对话本地模型卡在预填时，直接拿这个端口试。\n\n你现在本地推理主要卡在哪？\nA 长上下文预填慢\nB 单引擎切换麻烦\n评论区选一个\n\n来源：https://github.com/joshuaswarren/neuralsplice"
+    },
+    {
+      "id": "miu-20261221-03",
+      "status": "pending",
+      "text": "你以为连接器只能读？Claude 12月18日已能双向传文件\n\n作者是 Claude 的开发方。更新日志显示，12月18日文件传输正式上线。\n\n你可以让 Claude 把文件发到已连接应用，或把应用提供的文件保存下来，比如把做好的幻灯片直接放进云存储。\n\n它只对开发者已添加文件支持的目录连接器有效。Claude 会在向每个应用发送第一个文件前询问你。\n\nPro、Max 和 Ultra 计划已开启。Free 计划只在聊天中可用，还在逐步推送。Team 和 Enterprise 默认关闭，需所有者开启。\n\n可用在网页、Claude Desktop、iOS、Android 和 Claude Code（网页版 Claude Code 除外）。\n\n适合已连接支持文件的应用、想少手动搬文件的人。\n\n今天试：\n1. 确认计划已开启（Team 需管理员在设置里打开）\n2. 在聊天说「把这个文件发到我的 [应用名]」或「把应用里的这个文件保存下来」\n3. 第一次它会问确认\n\n坑：只对已加文件支持的连接器有效，不是所有连接器都能传。（更新日志）\n\n收藏这条：下次需要把 Claude 生成的文件直接存进已连接云盘时翻出来。\n\n你现在的 Claude 计划是？\nA Pro、Max 或 Ultra\nB Free、Team 或 Enterprise\n评论区选一个\n\n来源：https://claude.com/changelog/files-now-work-with-connectors"
     }
   ]
 }
