@@ -860,6 +860,20 @@
         "pascalorg/editor",
         "wrong-nebula/sculta"
       ]
+    },
+    {
+      "id": "miu-20261221-05",
+      "source_url": "https://github.com/mem0ai/mem0",
+      "line": "L8",
+      "appended_at": "2026-12-21T14:32:28+07:00",
+      "inbox_file": "20261221-1431-roundup-memory-knowledge.json",
+      "repos": [
+        "basicmachines-co/basic-memory",
+        "doobidoo/mcp-memory-service",
+        "getzep/graphiti",
+        "mem0ai/mem0",
+        "trailhq/trail-code"
+      ]
     }
   ]
 }
