@@ -846,6 +846,20 @@
       "line": "L1",
       "appended_at": "2026-12-21T10:07:17+07:00",
       "inbox_file": "20261221-1005-claude-connectors-files.json"
+    },
+    {
+      "id": "miu-20261221-04",
+      "source_url": "https://github.com/ahujasid/mcp-for-blender",
+      "line": "L8",
+      "appended_at": "2026-12-21T11:19:37+07:00",
+      "inbox_file": "20261221-1115-roundup-3d-modeling.json",
+      "repos": [
+        "ahujasid/mcp-for-blender",
+        "arjun988/blender-skills",
+        "neka-nat/freecad-mcp",
+        "pascalorg/editor",
+        "wrong-nebula/sculta"
+      ]
     }
   ]
 }
