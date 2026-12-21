@@ -569,6 +569,11 @@
       "id": "miu-20261221-01",
       "status": "pending",
       "text": "你以为AI能自己赚钱？Andon Labs 15次实验全亏钱\n\n@dravenip 说，Andon Labs 给AI 1000美元，让它自己开店，跑了15次，用Claude、ChatGPT和Gemini，每次三天多，全部亏钱。Claude卖得最多，698美元，最终还亏1013美元。\n\n它们能建网站、写广告、回邮件，缺的是已经信任你的客户。建筑变便宜了，让人相信你还是原来的代价。\n\n今天就能做：找一家本地小店，用AI先免费做5条评论回复，或重写一条房源描述，再发短消息：“看到这个，帮你做了这个，如果想要剩下的，周四给你。”\n\n收藏这条：下次有人说“用AI自动赚钱”时，对照这15次实验。\n\n你现在更想先帮谁做？\nA 本地牙医或餐馆\nB 自己认识的小商家\n评论区选一个\n\n来源：https://x.com/dravenip/status/2134307388383453326"
+    },
+    {
+      "id": "miu-20261221-02",
+      "status": "pending",
+      "text": "别再单独跑本地模型了：NeuralSplice 跨引擎最多快 83.3 倍\n\n作者是 NeuralSplice 的开发方。@JoshuaSWarren 推出这个开源推理合成器，让你现有的 llama.cpp、vLLM、Ollama 等 20+ 引擎零修改，通过一个 OpenAI 兼容端口统一调度。\n\nREADME 说：它用跨引擎 KV 共享，在 24.5 万 token 的重复跟进上最多快 83.3 倍，因为复用状态而不是重新预填。\n\n适合已经在本地跑多个推理引擎、想加速长上下文对话的人。\n\n今天试：\n\n1. 克隆仓库后建虚拟环境，pip install -e ./composer -e ./layer-splice\n\n2. 跑 splice up，它会自动发现已运行的引擎\n\n3. 把客户端指向 http://127.0.0.1:18092/v1\n\n坑：Neural Conductor 目前只支持 Apple 神经引擎，其他 NPU 还在等硬件捐赠。（README）\n\n收藏这条：下次长对话本地模型卡在预填时，直接拿这个端口试。\n\n你现在本地推理主要卡在哪？\nA 长上下文预填慢\nB 单引擎切换麻烦\n评论区选一个\n\n来源：https://github.com/joshuaswarren/neuralsplice"
     }
   ]
 }

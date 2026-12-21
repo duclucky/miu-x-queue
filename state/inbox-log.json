@@ -832,6 +832,13 @@
       "line": "L2",
       "appended_at": "2026-12-21T06:11:39+07:00",
       "inbox_file": "20261221-0609-dravenip-ai-services.json"
+    },
+    {
+      "id": "miu-20261221-02",
+      "source_url": "https://github.com/joshuaswarren/neuralsplice",
+      "line": "L3",
+      "appended_at": "2026-12-21T08:26:18+07:00",
+      "inbox_file": "20261221-0824-neuralsplice-local.json"
     }
   ]
 }
