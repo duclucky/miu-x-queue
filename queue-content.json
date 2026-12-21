@@ -594,6 +594,11 @@
       "id": "miu-20261221-06",
       "status": "pending",
       "text": "你以为简历写得漂亮就够？AI把传统信号都抹平了\n\n@johnarnold 说，高中文凭、高GPA、推荐信、polished 简历、个性化求职信、招聘测试，这些曾经可靠的信号都因为AI失去了价值。\n\n适合正在找工作、发现投了几十份没回音的人。\n\n今天试：\n1. 别只改简历，先找一个认识你的人做内推\n2. 准备一个真实项目链接，而不是AI写的描述\n3. 面试时主动展示你怎么用AI，并解释决策\n\n坑：只靠AI写的材料容易被当成假的。（来源帖）\n\n收藏这条：下次觉得简历已经完美却没面试时翻出来。\n\n你现在找工作主要靠什么？\nA 海投AI简历\nB 内推和真实项目\n评论区选一个\n\n来源：https://x.com/johnarnold/status/2134704106090717495"
+    },
+    {
+      "id": "miu-20261221-07",
+      "status": "pending",
+      "text": "别再让AI瞎翻文件了：SpannerCG 最多砍掉 50% Token\n\n@nikhilx22 转发了 Google Cloud 开源的 SpannerCG（MIT）。\n\n作者是 Google Cloud 的开发方。它把仓库索引成符号、调用路径和依赖的图，代理通过 MCP 查询，而不是反复读文件。\n\nGoogle 内部测试：最多省 50% Token，减少 65% 工具调用。\n\n适合用 Claude Code、Codex 或 Cursor 改大仓库、发现额度烧得快的人。\n\n今天试本地版：\n1. 确认 Node.js 版本 ≥22.16（node --version）\n2. npm i -g @google-cloud/spannercg\n3. 启动 Spanner Omni 容器（docker run -d --name spannercg-omni --network host --cpus=4 -v spannercg-omni:/spanner us-docker.pkg.dev/spanner-omni/images/spanner-omni:2026.r4-lts.1 start-single-server）\n4. spannercg setup --backend omni\n5. 在项目里 spannercg census 然后 spannercg index --store-source\n\n坑：没有 SCIP 文件时，符号引用靠名字匹配，不是编译器精确。（README）\n\n收藏这条：下次大仓库代理反复翻文件烧额度时翻出来。\n\n你现在代理主要卡在哪？\nA 翻文件找代码太慢\nB 写代码本身太慢\n评论区选一个\n\n来源：https://github.com/cloudspannerecosystem/spannercg"
     }
   ]
 }

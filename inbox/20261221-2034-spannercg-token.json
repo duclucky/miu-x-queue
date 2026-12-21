@@ -1,5 +1,0 @@
-{
-  "text": "别再让AI瞎翻文件了：SpannerCG 最多砍掉 50% Token\n\n@nikhilx22 转发了 Google Cloud 开源的 SpannerCG（MIT）。\n\n作者是 Google Cloud 的开发方。它把仓库索引成符号、调用路径和依赖的图，代理通过 MCP 查询，而不是反复读文件。\n\nGoogle 内部测试：最多省 50% Token，减少 65% 工具调用。\n\n适合用 Claude Code、Codex 或 Cursor 改大仓库、发现额度烧得快的人。\n\n今天试本地版：\n1. 确认 Node.js 版本 ≥22.16（node --version）\n2. npm i -g @google-cloud/spannercg\n3. 启动 Spanner Omni 容器（docker run -d --name spannercg-omni --network host --cpus=4 -v spannercg-omni:/spanner us-docker.pkg.dev/spanner-omni/images/spanner-omni:2026.r4-lts.1 start-single-server）\n4. spannercg setup --backend omni\n5. 在项目里 spannercg census 然后 spannercg index --store-source\n\n坑：没有 SCIP 文件时，符号引用靠名字匹配，不是编译器精确。（README）\n\n收藏这条：下次大仓库代理反复翻文件烧额度时翻出来。\n\n你现在代理主要卡在哪？\nA 翻文件找代码太慢\nB 写代码本身太慢\n评论区选一个\n\n来源：https://github.com/cloudspannerecosystem/spannercg",
-  "source_url": "https://github.com/cloudspannerecosystem/spannercg",
-  "line": "L3"
-}
