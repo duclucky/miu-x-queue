@@ -1,0 +1,5 @@
+{
+  "text": "Muse只会聊天？这5个仓库给它装上3D建模\n\n这些仓库给 bot 装上 Blender 控制、轻量3D引擎、建筑编辑、专业技能和 FreeCAD 能力，让3D建模自己干。\n\n🟢 ① ahujasid/mcp-for-blender ★40.3k｜Blender控制\n社区插件让任何LLM控制Blender做3D建模和场景，需要操作Blender时用。\nhttps://github.com/ahujasid/mcp-for-blender\n\n🟢 ② wrong-nebula/sculta ★34.3k｜轻量3D\n纯Rust轻量3D建模引擎，CLI和MCP，替代headless Blender，快速建模时用。\nhttps://github.com/wrong-nebula/sculta\n\n🟢 ③ pascalorg/editor ★26.5k｜建筑编辑\n开源3D建筑编辑器，MCP让agent编辑建筑模型，做架构设计时用。\nhttps://github.com/pascalorg/editor\n\n🟢 ④ arjun988/blender-skills ★8.8k｜Blender技能\n95个专业Blender技能给coding agent，MCP执行，做生产级3D资产时用。\nhttps://github.com/arjun988/blender-skills\n\n🟢 ⑤ neka-nat/freecad-mcp ★3.8k｜FreeCAD\n控制FreeCAD创建模型和跑FEM分析，需要精确CAD时用。\nhttps://github.com/neka-nat/freecad-mcp\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做3D建模和CAD时优先调用」\n\n⚠️ 多个用 curl|bash 或 uvx 安装，先读脚本。我加的。Blender和FreeCAD需本地安装软件。\n\n★ 数据：GitHub 页面，12月21日\n\n收藏这条：下次需要bot做3D模型或建筑时直接翻出来。\n你现在最想先补哪一项？\nA Blender控制\nB 轻量引擎\n评论区选一个",
+  "source_url": "https://github.com/ahujasid/mcp-for-blender",
+  "line": "L8"
+}
