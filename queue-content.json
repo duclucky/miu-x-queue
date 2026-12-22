@@ -609,6 +609,11 @@
       "id": "miu-20261222-02",
       "status": "pending",
       "text": "别再外挂3D软件了：Claude 3D Builds 12月21日已上线\n\nClaude官方12月21日更新日志宣布Claude 3D Builds进入beta。\n\n在Pro、Max和Ultra计划可用，网页、桌面应用、iOS和Android都支持。\n\n怎么开始：\n1. 打开聊天，说「用3D Builds设计一个耳机挂钩」，附上尺寸和材料。\n2. 或侧边栏Artifacts点+，选3D Builds。\n3. 先去设置>功能，打开Cloud code execution and file creation（创建和编辑文件）。（帮助页）\n\n可从描述、照片、草图或CAD文件开始，让Claude改或自己调。\n\n能Try it看物理模拟，做压力测试估计哪里会弯或断。注意只是估计，承重或安全的要实测试。\n\n导出STL或3MF给3D打印，STEP给其他CAD，还能给零件和组装步骤。\n\n坑：拒绝武器和版权角色；大设计可能慢。设计会占更多用量。（我加的）\n\n收藏这条：下次想 3D 打印小零件却不会建模时翻出来对照入口。\n\n你现在有 3D 打印机吗？\nA 有，想直接试\nB 没有，先看模型文件\n评论区选一个\n\n来源：https://claude.com/changelog/design-3d-parts-in-claude"
+    },
+    {
+      "id": "miu-20261222-03",
+      "status": "pending",
+      "text": "你以为不会写代码就做不了App？Deniz的游戏5天百万用户\n\n@densancar 说，他不会写代码，Claude Code帮他做了38-0-0足球游戏。\n\n5天内超100万用户，周末英国App Store免费游戏第一。\n\n自称6月起App赚超10万美元，利润率95-99%。\n\n今天试：\n1. 找一个极端重复的痛点，比如戒烟或防刷屏。\n2. 想好怎么赚钱，然后让Claude Code写代码。\n3. 设计成玩完就想分享，不给奖励。\n\n坑：大部分App不会上榜，这些数字花了几个月。（来源帖）\n\n收藏这条：下次有人说“不会代码就别做App”时翻出来。\n\n你现在更想先做哪种？\nA 解决重复痛点的小App\nB 先练Claude Code再想点子\n评论区选一个\n\n来源：https://x.com/densancar/status/2135043503075835908"
     }
   ]
 }
