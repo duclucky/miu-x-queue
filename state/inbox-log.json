@@ -909,6 +909,13 @@
       "line": "L2",
       "appended_at": "2026-12-22T18:05:17+07:00",
       "inbox_file": "20261222-1802-densancar-app-claude.json"
+    },
+    {
+      "id": "miu-20261222-04",
+      "source_url": "",
+      "line": "L7",
+      "appended_at": "2026-12-22T22:25:46+07:00",
+      "inbox_file": "20261222-2223-opinion-refactor-steps.json"
     }
   ]
 }
