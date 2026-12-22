@@ -604,6 +604,11 @@
       "id": "miu-20261222-01",
       "status": "pending",
       "text": "19M播放只值0？MethodByVid说2月1日起新号被挡\n\n@MethodByVid 12月20日发帖（约22.6万浏览）。作者在推自己的免费Telegram指南。\n\n2月1日起新频道Shorts入驻从10M升到20M合格观看（90天），已入驻的不受影响。他给35天冲10M计划：今晚建Brand Account频道，开双重验证。\n\n选成人美国利基（金融车商科技职业），RPM自称0.30-0.45美元/千次。4个标签：Claude写65-90字脚本、ElevenLabs配音、CapCut剪、Pexels素材。\n\n每天4条，共140条。别下原片重传，重写脚本+自己配音，否则会被判不真实。1月24日前在Studio提交申请。\n\n坑：冷号狂发140条垃圾视频会卡在1500观看牢里。先跟爆款节奏再量产。（来源帖）\n\n收藏这条：下次有人说“现在开Shorts还来得及”时翻出来对照日期。\n\n你现在Shorts频道状态？\nA 还没开或刚开不到10条\nB 已有频道在发但没到10M\n评论区选一个\n\n来源：https://x.com/MethodByVid/status/2134766153201549677"
+    },
+    {
+      "id": "miu-20261222-02",
+      "status": "pending",
+      "text": "别再外挂3D软件了：Claude 3D Builds 12月21日已上线\n\nClaude官方12月21日更新日志宣布Claude 3D Builds进入beta。\n\n在Pro、Max和Ultra计划可用，网页、桌面应用、iOS和Android都支持。\n\n怎么开始：\n1. 打开聊天，说「用3D Builds设计一个耳机挂钩」，附上尺寸和材料。\n2. 或侧边栏Artifacts点+，选3D Builds。\n3. 先去设置>功能，打开Cloud code execution and file creation（创建和编辑文件）。（帮助页）\n\n可从描述、照片、草图或CAD文件开始，让Claude改或自己调。\n\n能Try it看物理模拟，做压力测试估计哪里会弯或断。注意只是估计，承重或安全的要实测试。\n\n导出STL或3MF给3D打印，STEP给其他CAD，还能给零件和组装步骤。\n\n坑：拒绝武器和版权角色；大设计可能慢。设计会占更多用量。（我加的）\n\n收藏这条：下次想 3D 打印小零件却不会建模时翻出来对照入口。\n\n你现在有 3D 打印机吗？\nA 有，想直接试\nB 没有，先看模型文件\n评论区选一个\n\n来源：https://claude.com/changelog/design-3d-parts-in-claude"
     }
   ]
 }
