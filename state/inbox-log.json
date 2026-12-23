@@ -945,6 +945,13 @@
         "snyk/agent-scan",
         "tracecathq/tracecat"
       ]
+    },
+    {
+      "id": "miu-20261223-04",
+      "source_url": "https://x.com/DotComParker/status/2135094209699098899",
+      "line": "L2",
+      "appended_at": "2026-12-23T18:05:07+07:00",
+      "inbox_file": "20261223-1805-coloring-book-kdp.json"
     }
   ]
 }
