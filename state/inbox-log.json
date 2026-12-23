@@ -959,6 +959,13 @@
       "line": "L7",
       "appended_at": "2026-12-23T22:26:51+07:00",
       "inbox_file": "20261223-2225-opinion-lock-acceptance.json"
+    },
+    {
+      "id": "miu-20261224-01",
+      "source_url": "https://x.com/Grow_withAI/status/2134979179443822917",
+      "line": "L2",
+      "appended_at": "2026-12-24T06:10:51+07:00",
+      "inbox_file": "20261224-0608-claude-yt-prompts.json"
     }
   ]
 }
