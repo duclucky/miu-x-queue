@@ -624,6 +624,11 @@
       "id": "miu-20261223-01",
       "status": "pending",
       "text": "本地店还付1500美元建站？@twetsfyp用AI压到一下午\n\n@twetsfyp 说，taco店仍付1500美元做网站。AI builder让两周工作压到一下午。\n\n适合想接本地客户的人。\n\n今天试：\n1. Google Maps搜50家无网站或旧站的同一行业店（牙医、修车、美发）。\n2. 用Lovable、Bolt或v0花30-45分钟做样品首页。\n3. WhatsApp发给店主两行：我做了这个，喜欢就是你的。\n4. 报价250-500美元加每月25-50美元维护。\n\n坑：样品免费，之后必须收费，别免费送完再盼付钱。（来源帖）\n\n提示词：「Build a one-page website for [business name], a [trade] in [city]. Include: a headline that names the service and the city, a button to message on WhatsApp, 3 service cards with starting prices, 4 FAQs, a quote form with name, phone and what they need, a space for 3 reviews I'll fill in, and a footer with hours and address. Make it load fast and look good on mobile.」\n\n收藏这条：下次想接本地店建站订单时直接翻出来对照步骤。\n\n你现在更想先试哪种？\nA 本地网站+月费\nB AI UGC视频给品牌\n评论区选一个\n\n来源：https://x.com/twetsfyp/status/2134734021741383801"
+    },
+    {
+      "id": "miu-20261223-02",
+      "status": "pending",
+      "text": "Grok Bot 12月20日起能在Slack任意线程用自己名字回你，还帮你盯队友\n\n作者是 Grok 的开发方。更新日志显示，12月20日 Desktop 1.14.0+ 起，在任何Slack线程里@Bot，你的Bot就会用自己的名字和头像回你。\n\n还能直接私聊@Bot，读其他Bot的工作并移交任务。多人@时每人有自己的Bot。\n\n它会找对的队友来@，你安静时跟进，听语音条，注意消息编辑。\n\n也能私信多个队友收集回答，转发或分享到频道。\n\n适合团队已经用Slack、想让Bot直接在线程里干活的人。\n\n今天试：\n1. 确认Grok Bot Desktop ≥1.14.0\n2. 在Slack线程@Bot并说具体任务，比如「总结这个线程并提醒@张三」\n3. 第一次它可能要求连接账号\n\n坑：大频道里它保持安静除非被@，会先重新检查线程再回。（更新日志）\n\n收藏这条：下次团队Slack讨论要Bot参与时翻出来对照怎么@。\n\n你现在Slack里用Grok Bot吗？\nA 已经在用，想试试线程\nB 还没用，先看功能\n评论区选一个\n\n来源：https://grok.com/product/bot/changelog"
     }
   ]
 }

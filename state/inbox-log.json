@@ -923,6 +923,13 @@
       "line": "L2",
       "appended_at": "2026-12-23T06:12:12+07:00",
       "inbox_file": "20261223-0610-local-websites-ai.json"
+    },
+    {
+      "id": "miu-20261223-02",
+      "source_url": "https://grok.com/product/bot/changelog",
+      "line": "L1",
+      "appended_at": "2026-12-23T10:08:00+07:00",
+      "inbox_file": "20261223-1006-grok-bot-slack-thread.json"
     }
   ]
 }
