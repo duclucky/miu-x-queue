@@ -1,0 +1,5 @@
+{
+  "text": "想让 Muse 拥有安全检查能力？喂它这 6 个 GitHub 仓库\n\n这些仓库给 bot 装上技能扫描、代理扫描、红队测试和安全运营能力，让检查自己干。\n\n🟢 ① beenuar/AiSOC ★9.4k｜安全运营\nMCP 做告警融合和 AI 分诊，自托管无需 API key，处理安全事件时用。\nhttps://github.com/beenuar/AiSOC\n\n🟢 ② cisco-ai-defense/skill-scanner ★2.9k｜技能扫描\n扫描 agent 技能找提示注入和恶意模式，安装技能前用。\nhttps://github.com/cisco-ai-defense/skill-scanner\n\n🟢 ③ snyk/agent-scan ★3.4k｜代理扫描\n扫描已装代理、MCP 和技能的威胁，需 SNYK_TOKEN，检查环境时用。\nhttps://github.com/snyk/agent-scan\n\n🟢 ④ msoedov/agentic_security ★2.1k｜红队扫描\n对 LLM 端点做越狱和注入测试，CI 失败构建时用。\nhttps://github.com/msoedov/agentic_security\n\n🟢 ⑤ TracecatHQ/tracecat ★4.0k｜安全自动化\nMCP 把提示变成安全自动化，自托管或云，编排响应时用。\nhttps://github.com/TracecatHQ/tracecat\n\n🟢 ⑥ mukul975/Anthropic-Cybersecurity-Skills ★38.0k｜安全技能\n817 个网络安全技能给 agent，覆盖 ATT&CK 等框架，做安全任务时用。\nhttps://github.com/mukul975/Anthropic-Cybersecurity-Skills\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做安全检查和红队测试时优先调用」\n\n⚠️ AiSOC 用 curl|bash 或 iex 安装，先读脚本。我加的。多个需 API key 或账号。\n\n★ 数据：GitHub 页面，12月23日\n\n收藏这条：下次给新 bot 装安全技能前先扫一遍时直接翻出来。\n你现在最怕 bot 哪方面不安全？\nA 技能和 MCP 有恶意代码\nB 自己的代码被代理改出漏洞\n评论区选一个",
+  "source_url": "https://github.com/beenuar/AiSOC",
+  "line": "L8"
+}
