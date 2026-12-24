@@ -1,0 +1,5 @@
+{
+  "text": "别再盯着终端点允许了：创作者95%工作丢给Projects自动跑\n\n作者是 Claude Code 的开发方。@bcherny 说，他现在95%工作在Projects里，5%用Slack Tag，几乎不用CLI了。\n\n六个月前全切到云端，自动模式（免费，第二个Claude决定允许）让它跑更久不用盯着。\n\n今天试：打开Claude桌面App的Code标签，建一个Project，开自动模式，丢一个大任务比如「优化CI到5分钟内」。\n\n收藏这条：下次觉得Claude Code要一直看着时翻出来。\n\n你现在Claude Code主要在哪跑？\nA 本地终端，手动点允许\nB Projects或云端自动\n评论区选一个",
+  "source_url": "https://x.com/bcherny/status/2135821781680509089",
+  "line": "L5"
+}
