@@ -966,6 +966,21 @@
       "line": "L2",
       "appended_at": "2026-12-24T06:10:51+07:00",
       "inbox_file": "20261224-0608-claude-yt-prompts.json"
+    },
+    {
+      "id": "miu-20261224-02",
+      "source_url": "https://github.com/budtmo/docker-android",
+      "line": "L8",
+      "appended_at": "2026-12-24T11:17:28+07:00",
+      "inbox_file": "20261224-1115-roundup-mobile-automation.json",
+      "repos": [
+        "budtmo/docker-android",
+        "diygod/pinky",
+        "droidrun/mobilerun",
+        "getsentry/mobilebuildmcp",
+        "mobile-next/mobile-mcp",
+        "software-mansion/argent"
+      ]
     }
   ]
 }
