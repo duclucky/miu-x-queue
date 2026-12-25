@@ -1009,6 +1009,13 @@
       "line": "L2",
       "appended_at": "2026-12-25T06:08:51+07:00",
       "inbox_file": "20261225-0607-sleep-video-rpm.json"
+    },
+    {
+      "id": "miu-20261225-02",
+      "source_url": "https://x.com/MethodByVid/status/2135345105842430068",
+      "line": "L2",
+      "appended_at": "2026-12-25T18:05:39+07:00",
+      "inbox_file": "20261225-1803-methodbyvid-outlier-radar.json"
     }
   ]
 }
