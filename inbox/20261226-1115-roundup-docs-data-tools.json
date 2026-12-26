@@ -1,5 +1,0 @@
-{
-  "text": "Muse只会聊天？这6个仓库给它装上文档与数据工具\n\n这些仓库给 bot 装上文档转换、数据库查询、设计提取、知识编译和图标搜索能力，让处理文件和数据自己干。\n\n🟢 ① chrisryugj/kordoc ★3.4k｜文档转换\n把 HWP PDF Office 转 Markdown 或生成公文书，处理文档时用。\nhttps://github.com/chrisryugj/kordoc\n\n🟢 ② bytebase/dbhub ★4.2k｜数据库MCP\n一个端点连接多种数据库探索 schema 跑 SQL，查数据时用。\nhttps://github.com/bytebase/dbhub\n\n🟢 ③ dembrandt/dembrandt ★4.4k｜设计提取\n一命令提取网站设计系统生成 DESIGN.md 和 tokens，做网页时用。\nhttps://github.com/dembrandt/dembrandt\n\n🟢 ④ atomicstrata/llm-wiki-compiler ★2.4k｜知识编译\n把笔记 PDF 转成互联 Markdown wiki 带引用，建知识库时用。\nhttps://github.com/atomicstrata/llm-wiki-compiler\n\n🟢 ⑤ glincker/thesvg ★3.6k｜SVG图标\n8100+ 品牌 logo 云图标 SVG 搜索复制，做界面时用。\nhttps://github.com/glincker/thesvg\n\n🟢 ⑥ samanhappy/mcphub ★2.9k｜MCP网关\n自托管网关连接控制多个 MCP 服务器，管理工具时用。\nhttps://github.com/samanhappy/mcphub\n\n🔥 懒人玩法（我加的）：\n1. 复制整条帖子\n2. 发给 Muse / Grok Bot\n3. 附上「读完以上仓库，检查安全性与兼容性，按需安装，以后做文档转换、数据查询和设计提取时优先调用」\n\n⚠️ 多个需 API key 或数据库连接串；dembrandt 有可选云同步 key 和赞助商。安装用 npx，先读脚本。我加的。\n\n★ 数据：GitHub 页面，12月26日\n\n收藏这条：下次需要 bot 处理文档或查数据时直接翻出来。\n你现在最常让 bot 处理什么？\nA 文档和知识库\nB 数据库和设计\n评论区选一个",
-  "source_url": "https://github.com/chrisryugj/kordoc",
-  "line": "L8"
-}
