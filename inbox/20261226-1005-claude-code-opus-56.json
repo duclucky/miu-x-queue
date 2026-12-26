@@ -1,0 +1,5 @@
+{
+  "text": "你以为默认还是 5.5？Claude Code 12 月 21 日已换成 Opus 5.6\n\n更新日志：12 月 21 日的 2.1.354 起，Opus 5.6 和 Sonnet 5.6 成了大多数计划和提供商的默认模型。\n\nOpus 5.6 有 1M 上下文，每百万 token 输入 $4、输出 $20；Sonnet 5.6 是 $2/$10。\n\nEffort 默认从 medium 开始。你之前为 5.5 保存的 effort 等级或 auto-compact 窗口不继承，得用 /effort 或 /autocompact 重新设。\n\n企业计划上 5.6 一开始是关的，要管理员打开。打开前默认可能还是 Opus 5.5。\n\n想退回，直接输 /model claude-opus-5-5。\n\n不同提供商有额外限制：Bedrock 部分区域、Vertex、Foundry 的切换和配额问题见更新日志。\n\n我加的：升级后先跑 claude --version 确认版本，再检查 /model 和 /effort。\n\n收藏这条：下次升级 Claude Code 后发现 effort 不对或模型变了时，翻出来看。\n\n你现在的 Claude Code 默认模型是？\nA 已经是 Opus 5.6\nB 还是 5.5 或更旧\n评论区选一个\n\n来源：https://code.claude.com/docs/en/changelog",
+  "source_url": "https://code.claude.com/docs/en/changelog",
+  "line": "L1"
+}
