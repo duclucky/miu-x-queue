@@ -1030,6 +1030,13 @@
       "line": "L2",
       "appended_at": "2026-12-26T06:09:55+07:00",
       "inbox_file": "20261226-0607-deniz-claude-code.json"
+    },
+    {
+      "id": "miu-20261226-02",
+      "source_url": "https://code.claude.com/docs/en/changelog",
+      "line": "L1",
+      "appended_at": "2026-12-26T10:07:45+07:00",
+      "inbox_file": "20261226-1005-claude-code-opus-56.json"
     }
   ]
 }
