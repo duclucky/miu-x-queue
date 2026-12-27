@@ -1,3 +1,4 @@
+# Disabled automatic triggers per owner request (2026-12-27); manual run only
 name: inbox-to-queue
 
 # Moves ONE validated post from inbox/ into queue-content.json (see scripts/inbox_to_queue.py).
@@ -6,13 +7,7 @@ name: inbox-to-queue
 # the script finds an empty inbox and makes no commit, so this cannot loop.
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "inbox/**"
   workflow_dispatch:
-  schedule:
-    - cron: "*/10 * * * *"   # safety net: picks up files left behind by the 90-minute spacing
 
 permissions:
   contents: write

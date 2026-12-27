@@ -1,0 +1,64 @@
+name: Build sources/latest.json
+
+# Aggregates recent sources/*.json scout briefs into sources/latest.json.
+# Commits made with GITHUB_TOKEN do not start new workflow runs, and the commit
+# message carries [skip ci], so updating latest.json cannot loop.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'sources/*.json'
+      - '!sources/latest.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-sources-latest
+  cancel-in-progress: false
+
+jobs:
+  build-sources-latest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Build sources/latest.json
+        run: python3 scripts/build_sources_latest.py
+
+      - name: Commit and push if changed
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- sources/latest.json && [ -z "$(git ls-files --others --exclude-standard -- sources/latest.json)" ]; then
+            echo "sources/latest.json unchanged; nothing to commit."
+            exit 0
+          fi
+          git add -- sources/latest.json
+          git commit -q -m "chore(sources): update sources/latest.json [skip ci]"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "Pushed sources/latest.json"
+              exit 0
+            fi
+            echo "Push rejected (attempt $attempt); rebuilding on fresh main"
+            git fetch origin main
+            git reset -q --hard FETCH_HEAD
+            python3 scripts/build_sources_latest.py
+            if git diff --quiet -- sources/latest.json && [ -z "$(git ls-files --others --exclude-standard -- sources/latest.json)" ]; then
+              echo "sources/latest.json already current on main."
+              exit 0
+            fi
+            git add -- sources/latest.json
+            git commit -q -m "chore(sources): update sources/latest.json [skip ci]"
+            sleep $((attempt * 2))
+          done
+          echo "Giving up after 3 attempts" >&2
+          exit 1
