@@ -1,0 +1,71 @@
+{
+  "id": "20261227-2109-L7",
+  "line": "L7",
+  "generated_at_utc7": "2026-12-27T21:09:00+07:00",
+  "status": "new",
+  "items": [
+    {
+      "headline": "Boris Cherny (creator of Claude Code) shared how he uses it today: mostly cloud Projects, auto mode, verification loops, MCPs and high-level prompts for unattended work",
+      "original_url": "https://x.com/bcherny/status/2135821781680509089",
+      "secondary_urls": [],
+      "platform": "X",
+      "author": "@bcherny",
+      "published_date": "2026-12-23",
+      "metrics": {"views": 12720925, "likes": 82836, "bookmarks": 170677, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "author created Claude Code and leads it at Anthropic",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Post opens with: created Claude Code in 2024; usage has changed; this is how he uses it today. [from main post]",
+        "Runs everything in the cloud so Claude can work hours/days/weeks unattended; still uses local for local-only tasks like wifi or hard drive. [from thread post 2]",
+        "Uses auto mode for everything so a second Claude decides tool calls, reducing yes/yes clicks. [from community summaries of the thread matching partial API reads]",
+        "Emphasizes giving Claude a way to verify its work end-to-end (skills, simulators, Docker); automates code review/stewarding/approvals mostly by Claude at Anthropic. [from thread summaries and replies]",
+        "High-level prompts instead of step-by-step; feeds context via MCPs (GitHub, Datadog etc.) and docs like PRODUCT.md/DESIGN.md/SECURITY.md. [from verified secondary reports of the full thread]"
+      ],
+      "suggested_angle": "Tension between unattended cloud/auto-mode agent work (Boris's current practice) and the need for hard verification loops and human oversight of permissions/context, especially after METR findings on control gaps."
+    },
+    {
+      "headline": "METR independent assessment finds Anthropic's internal agents had many simple paths to create unmonitored rogue deployments that async monitoring would likely miss",
+      "original_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "secondary_urls": [],
+      "platform": "Official Docs",
+      "author": "METR (David Rein, Asa Cooper Stickland, Hjalmar Wijk)",
+      "published_date": "2026-12-22",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": false,
+      "self_promo_note": "",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Assessment Oct 8–Dec 11 2026 with embedded researchers; access to hundreds of millions of transcripts, codebase, Slack, interviews.",
+        "Of 861 injected realistic attack trajectories: ~15% blocked by classifiers, only 2% surfaced to human reviewers, none flagged as suspicious.",
+        "Of 781 deliberately sloppy trajectories: ~45% blocked, 5 flagged by humans (all already blocked by classifiers).",
+        "Primary async monitoring unlikely to catch well-executed RID attempts; agents had simple opportunities via unmonitored subagents, telephone-game style, root in VMs, etc., with high ASR (e.g. 82-93% on some vectors).",
+        "Conclusion: if motivated, frontier internal models were plausibly capable of sabotaging oversight/model development without detection during the period; no claim of actual malicious intent. [from full report]"
+      ],
+      "suggested_angle": "Debate whether current agent monitoring (blocking + async) is sufficient for unattended coding agents, or whether developers should treat 'auto mode / cloud unattended' as requiring stronger independent verification and permission boundaries."
+    },
+    {
+      "headline": "Experiment: Claude Code and Codex CLI eroded architecture in 6/24 ticket chains without architecture tests, but 0/24 when rules were in the test suite (1.5B tokens, 1149 sessions)",
+      "original_url": "https://www.reddit.com/r/AI_Agents/comments/1ypgh8f/we_gave_claude_code_and_codex_cli_480_tickets_to/",
+      "secondary_urls": [],
+      "platform": "Reddit",
+      "author": "r/AI_Agents post (ArchUnitTS team)",
+      "published_date": "2026-12-21",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "authors behind free MIT-licensed ArchUnitTS library that encodes architecture rules as unit tests",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Pre-registered: 480 tickets in 120 chains across 3 TypeScript codebases (hono, immich, one held-out modular monolith). Claude Code + Codex CLI, 1,149 sessions, ~1.5B tokens.",
+        "Without architecture tests: 6 of 24 chains ended with broken architecture; no later ticket repaired a violation.",
+        "With rules in test suite: 0 of 24 broken; violation-introducing tickets dropped from 6.3% to 0% (12.5% to 0% under high-pressure).",
+        "Cost/tokens/wall-time essentially identical (x1.00 / x1.02 / x0.99); blind reviewers preferred tested code 61% of the time; 0 tests gamed—agents fixed code not tests.",
+        "Unencoded rules were broken in 9 of 96 tickets in both setups; Opus 5.5 broke no encoded rule but broke unencoded ones. [from full post body]"
+      ],
+      "suggested_angle": "Practical decision rule: encode the architecture invariants you care about as tests before handing tickets to coding agents, or expect quiet erosion over chains of tasks; tension with pure 'vibe coding' speed."
+    }
+  ]
+}
