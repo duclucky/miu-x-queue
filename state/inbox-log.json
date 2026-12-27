@@ -1080,6 +1080,22 @@
       "line": "L1",
       "appended_at": "2026-12-27T10:08:38+07:00",
       "inbox_file": "20261227-1005-chatgpt-sound-gen.json"
+    },
+    {
+      "id": "miu-20261227-02",
+      "source_url": "https://github.com/SylphxAI/anymd",
+      "line": "L8",
+      "appended_at": "2026-12-27T14:04:23+07:00",
+      "inbox_file": "20261227-1402-roundup-local-docs.json",
+      "repos": [
+        "artokun/comfyui-mcp",
+        "datalayer/jupyter-mcp-server",
+        "lingcore/winshun",
+        "runesleo/x-reader",
+        "sylphxai/anymd",
+        "zereight/gitlab-mcp",
+        "zhitongblog/solomd"
+      ]
     }
   ]
 }
