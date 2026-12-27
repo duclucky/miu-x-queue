@@ -1073,6 +1073,13 @@
       "line": "L7",
       "appended_at": "2026-12-26T22:25:46+07:00",
       "inbox_file": "20261226-2223-opinion-diagnose-before-rewrite.json"
+    },
+    {
+      "id": "miu-20261227-01",
+      "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "line": "L1",
+      "appended_at": "2026-12-27T10:08:38+07:00",
+      "inbox_file": "20261227-1005-chatgpt-sound-gen.json"
     }
   ]
 }

@@ -1,5 +1,0 @@
-{
-  "text": "别再手动配音了：ChatGPT 付费版已能用文字生成音效\n\nOpenAI 帮助页显示，现在可以用文字提示在 Codex 和 Work 里生成并叠层真实音效、环境声、纯音乐和语音。\n\n这功能正在全球向所有付费 ChatGPT 计划的网页和桌面端推出。在 ChatGPT 里需要更高推理。目前不通过 API 提供。\n\n怎么用：\n1. 确认你是付费计划，打开网页或桌面端的 ChatGPT。\n2. 进入 Work 或 Codex，把推理调到更高。\n3. 直接输入提示，给现有项目加音效，或新建。\n\n可复制提示：「Add quiet rain throughout the scene and a creak when the door opens.」\n\n坑：免费版用不了，API 也不支持。要先升级付费再试。\n\n收藏这条：下次给视频或演示加背景音时直接翻出来用。\n\n你现在用 ChatGPT 做项目时，会加上音效吗？\nA 会，已经在用\nB 不会，还没试过\n评论区选一个\n\n来源：https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-  "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-  "line": "L1"
-}
