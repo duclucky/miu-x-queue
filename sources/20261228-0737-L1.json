@@ -1,0 +1,92 @@
+{
+  "id": "20261228-0737-L1",
+  "line": "L1",
+  "generated_at_utc7": "2026-12-28T07:37:00+07:00",
+  "status": "new",
+  "items": [
+    {
+      "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6: same price as 5.5, 1M context, thinking always on, Enterprise off by default",
+      "original_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "secondary_urls": ["https://claude.com/changelog", "https://code.claude.com/docs/en/changelog"],
+      "platform": "Official Docs",
+      "author": "Anthropic",
+      "published_date": "2026-12-21",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "Yes — author's own product (official vendor page)",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Released generally available December 21, 2026; Opus 5.6 and Sonnet 5.6 improve on 5.5 for coding and professional work. [from official announcement]",
+        "Pricing on Claude Platform same as 5.5: Opus $4/$20 per MTok, Sonnet $2/$10 per MTok; 1M context window, 128K max output. [from platform docs and changelog]",
+        "Thinking is always on (cannot disable; requests that turn it off error); structured outputs no longer guarantee schema match; thinking summaries no longer stream. [from changelog and announcement]",
+        "Available in Claude apps and Claude Code on paid plans; Sonnet 5.6 default on Free plan; Enterprise off by default (owner enables in Organization settings > Models; updates Jan 5 2027 unless opted out); also on AWS, Google Cloud, Microsoft Foundry. [from official announcement]",
+        "Holiday offer: up to 2x usage limits for eligible paid plans from Dec 21 to Jan 3 4 p.m. PT; Claude 3D Builds beta for designing/refining 3D models from descriptions. [from official announcement]"
+      ],
+      "suggested_angle": "Practical migration notes for coding workflows: same price but thinking always on and schema guarantees dropped, plus Enterprise admin gate and holiday usage boost."
+    },
+    {
+      "headline": "ChatGPT and Codex can now generate layered sound effects, ambience, music and speech from text prompts in projects",
+      "original_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "secondary_urls": ["https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"],
+      "platform": "Official Docs",
+      "author": "OpenAI Help Center",
+      "published_date": "2026-12-23",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "Yes — author's own product (official vendor page)",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "December 23, 2026 entry: use text prompts to generate and layer realistic sound effects, ambience, instrumental music, and speech in Codex and Work in ChatGPT. [from release notes]",
+        "Rolling out globally to all paid ChatGPT plans on web and desktop; in ChatGPT requires higher reasoning / Work; not available through the API or in Instant. [from release notes and dedicated help page]",
+        "Example prompt: “Add quiet rain throughout the scene and a creak when the door opens.” Adjust by describing changes. [from release notes]",
+        "Cannot generate songs, singing, voice cloning, or use uploaded audio as reference/input; creates new audio from text. [from generating-sound help page]",
+        "Enabled by default for eligible users; usage limits apply. [from dedicated help page]"
+      ],
+      "suggested_angle": "How to add ambient sound or effects to existing ChatGPT/Codex projects without leaving the tool, and the exact plan/reasoning requirements."
+    },
+    {
+      "headline": "ChatGPT Dot can now follow along and transcribe meetings using computer audio (macOS desktop, Business/Enterprise)",
+      "original_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "secondary_urls": ["https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt"],
+      "platform": "Official Docs",
+      "author": "OpenAI Help Center",
+      "published_date": "2026-12-22",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "Yes — author's own product (official vendor page)",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "December 22, 2026: with everyone’s permission, your dot can follow along and transcribe meetings using your computer’s audio so it doesn’t join as a participant. [from release notes]",
+        "While talking you can message the dot privately (e.g. “Did we agree to send the whole deck or just the pricing slide?”); it can proactively draft follow-ups you promised. [from release notes]",
+        "When you stop recording, it gives meeting notes and action items stored in ChatGPT Space. [from release notes]",
+        "Rolling out to eligible ChatGPT Business and Enterprise users globally in the macOS desktop app; on Enterprise, workspace admins must enable first. [from release notes]",
+        "Separate from the older Meetings plugin; dot uses computer audio without joining the call. [from meetings help page]"
+      ],
+      "suggested_angle": "Step-by-step for Business/Enterprise users to turn on meeting transcription with Dot on Mac, including the private messaging and action-item workflow."
+    },
+    {
+      "headline": "Google DeepMind rolls out cryptanalysis safeguards on Gemini Carbon and Neon to block breaking widely used cryptography",
+      "original_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "secondary_urls": [],
+      "platform": "Official Docs",
+      "author": "Google DeepMind",
+      "published_date": "2026-12-27",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "Yes — author's own product (official vendor page)",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "December 27, 2026: started rolling out safeguards on latest Gemini models (presently Carbon and Neon) to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions, or reduce complexity-class gaps that impact cryptography. [from official DeepMind blog]",
+        "Updating Generative AI Prohibited Use Policy to make explicit that using models to reduce the security of widely used cryptography is prohibited. [from official blog]",
+        "Defenders can still port code to post-quantum cryptography, use cryptographic libraries, do security reviews, rewrite for stronger security, and perform defensive operations. [from official blog]",
+        "Education and research still supported: studying cryptography/cryptanalysis algorithms, generating/checking mathematical proofs (e.g. Signal protocol), broader math and science. [from official blog]",
+        "Expects to affect only a limited number of very specific requests; continuous refinement to reduce false positives; Fairwind Program for cyberdefenders. [from official blog]"
+      ],
+      "suggested_angle": "What security researchers and developers can still ask Gemini about cryptography vs. what now gets blocked, and how it compares to recent Anthropic/OpenAI moves."
+    }
+  ]
+}
