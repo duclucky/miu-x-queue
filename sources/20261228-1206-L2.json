@@ -1,0 +1,50 @@
+{
+  "id": "20261228-1206-L2",
+  "line": "L2",
+  "generated_at_utc7": "2026-12-28T12:06:00+07:00",
+  "status": "new",
+  "items": [
+    {
+      "headline": "Deniz Sancar shares 8 concrete ways he made $514k self-reported with Claude since April 2026, including selling code, TikTok Shop, apps, software and freelancing, with start prompts",
+      "original_url": "https://x.com/densancar/status/2135043503075835908",
+      "secondary_urls": ["https://x.com/i/article/2133880567791771648"],
+      "platform": "X",
+      "author": "@densancar",
+      "published_date": "2026-12-21",
+      "metrics": {"views": 20934020, "likes": 21356, "bookmarks": 87909, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "Yes — cofounder of Virlo, promotes own products Yarigai and Skool community",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Self-reported $514,453.62 total business revenue since signing up for Claude on 21 April 2026; one method over $300k, another $97. Author is 24-year-old UK founder who cannot code.",
+        "8 ways ranked by self-reported earnings since April: 1. Software (Virlo over $315k, grew from ~$20k to $60k/mo), 2. Apps (over $120k since June, 95-99% margin, one game 1M+ users), 3. Posting content (~$40k, AdSense only part), 4. Digital marketing (over five figures from 2022 agency), 5. Freelancing (~$4k including $900/hour), 6. Dropshipping (around four figures), 7. AI TikTok Shop (money in challenges), 8. Selling code ($97 first sale of three source codes).",
+        "For each: how to start with Claude in 2027, a copy-paste prompt, and a mistake to dodge. Example for selling code: rebuild limited features of tools like Loom/Calendly, sell source for one-time price on Yarigai, buyer uses own AI to set up.",
+        "How to pick: no audience yet → freelancing or digital marketing; more time than cash → apps or selling code; already posting → content then TikTok Shop; long-term → dropshipping or software. Most posts/apps won't go viral; numbers took months not days.",
+        "Recommends bookmarking and pasting the whole article into Claude with a prompt to ask 5 questions about time, budget, skills, posting, and client willingness. [from full article text]"
+      ],
+      "suggested_angle": "Practical ranked menu of Claude-powered side paths with self-reported numbers and start prompts, but flag that the biggest software number comes from a pre-existing company and results vary widely by path."
+    },
+    {
+      "headline": "Pedro Pérez details step-by-step organic TikTok strategy using AI (Grok/GPT) to drive 150M+ views and app downloads with $0 ads, focusing on formats that convert not just views",
+      "original_url": "https://x.com/PerezHatesAI/status/2135359767216337176",
+      "secondary_urls": ["https://x.com/i/article/2134354101131419648"],
+      "platform": "X",
+      "author": "@PerezHatesAI",
+      "published_date": "2026-12-22",
+      "metrics": {"views": 394960, "likes": 824, "bookmarks": 3111, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "Yes — recommends Postiz for scheduling and promotes own Skool community",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Self-reported: 150M+ organic views, 40,000 users, $35,000 revenue from organic marketing for own mobile apps. Setup: 5 phones, 8 TikTok accounts per phone, up to 120 posts/day.",
+        "Step 1: Collect 60-80 viral formats by searching TikTok sorted by likes, categorize into AI slideshows, UGC, animated. Use AI (GPT-6.3 Astra) to analyze patterns in hooks, structure, triggers.",
+        "Step 2: Recreate 4-5 formats with AI by uploading screenshots, adapting to app/audience, generate variations. Prompt example given for analyzing and recreating structure without making app the main character.",
+        "Step 3-4: Post 3x/day per account (66% proven formats, 33% tests), leave 3h between. Prioritize formats that drive downloads over pure views (example: 1.7M view video 91 downloads vs 237k view with 107 downloads, 9x better conversion).",
+        "Step 5: Scale winners by generating 10-15 variations with AI and schedule via Postiz connected to Grok Bot. Start small with 2-3 accounts. [from full article text]"
+      ],
+      "suggested_angle": "Concrete AI-assisted TikTok volume system for app growth that prioritizes download conversion rate over vanity views, with exact collection, recreation and scaling steps."
+    }
+  ]
+}
