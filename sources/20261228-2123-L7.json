@@ -1,0 +1,50 @@
+{
+  "id": "20261228-2123-L7",
+  "line": "L7",
+  "generated_at_utc7": "2026-12-28T21:23:00+07:00",
+  "status": "new",
+  "items": [
+    {
+      "headline": "Official Claude Code best practices: keep CLAUDE.md short (<200 lines), use skills for procedures, hooks for hard rules, and give Claude verifiable checks instead of relying on old prompt habits",
+      "original_url": "https://code.claude.com/docs/en/best-practices",
+      "secondary_urls": [],
+      "platform": "Official Docs",
+      "author": "Claude Code Docs (Anthropic)",
+      "published_date": "2026-12-22",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "official product documentation for Claude Code",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Keep CLAUDE.md short (under 200 lines recommended); only include what Claude cannot find by reading the repo (commands, conventions, gotchas). Use /doctor to audit and suggest cuts. [from official docs]",
+        "Put team procedures and knowledge in skills (.claude/skills/<name>/SKILL.md) so they load on demand rather than every session. [from official docs]",
+        "Give Claude a check it can run (tests, typecheck, lint, build) so it can verify its own work; use Stop hooks or /goal to enforce. Models stop when work 'looks done' otherwise. [from official docs]",
+        "For rules that must not have exceptions (e.g. never read .env, always format), use deterministic hooks, deny rules or managed settings instead of CLAUDE.md guidelines. [from official docs]",
+        "Older advice is outdated: stop aggressively managing context or fully describing architecture in CLAUDE.md; current models are much better at reading the repo. [from official docs]"
+      ],
+      "suggested_angle": "Tension between high-level goal prompts and the practical need for short context files, on-demand skills, and hard verification checks/hooks to stop quiet failures; what to drop from old workflows."
+    },
+    {
+      "headline": "Context engineering patterns for AI agents: use explicit state/plans, external notes, compaction, and sub-agents to keep working context small and current over long tasks",
+      "original_url": "https://www.appliedaicourse.com/blog/free-courses/context-engineering-course/context-engineering-for-ai-agents/",
+      "secondary_urls": [],
+      "platform": "Official Docs",
+      "author": "Team Applied AI (reviewed by Shivank Agrawal)",
+      "published_date": "2026-12-23",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": false,
+      "self_promo_note": "",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "In the agent loop (read context → decide → tool call → add result → repeat), dozens of tool calls quickly fill the window with old results, dead ends and repeated info. [from full article]",
+        "Explicit state and plans: maintain a short to-do or JSON of completed/current steps/open questions and restate the plan near the end of context to keep the goal in focus. [from full article]",
+        "Structured notes outside the window (e.g. notes.md or memory tool) record key findings/decisions so the agent can continue after reset or compaction. [from full article]",
+        "Compaction: summarize goal, decisions, findings and next steps into a compact form, then start fresh context with the summary plus recent steps. [from full article]",
+        "Sub-agents isolate focused tasks (e.g. research 5 tools) in their own context and return short distilled results; pros include cleaner lead context and parallelism, cons are higher cost and possible duplication. [from full article]"
+      ],
+      "suggested_angle": "Whether developers should invest in explicit context infrastructure (external notes, compaction, sub-agents) now, or wait for larger windows and smarter models to reduce the need."
+    }
+  ]
+}
