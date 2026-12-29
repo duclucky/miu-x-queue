@@ -1,14 +1,46 @@
 {
-  "updated_at_utc7": "2026-12-28T21:23:44+07:00",
+  "updated_at_utc7": "2026-12-29T07:37:35+07:00",
   "window_days": 7,
-  "total_files_included": 4,
-  "total_items": 10,
+  "total_files_included": 5,
+  "total_items": 11,
   "by_line": {
-    "L1": 3,
+    "L1": 4,
     "L2": 2,
     "L7": 5
   },
   "items": [
+    {
+      "headline": "Claude Desktop v20.3155 updates (Dec 24 and Dec 28): new settings for artifact device access, skip approvals, embedded videos, and Design integration plus many SSH and stability fixes",
+      "original_url": "https://claude.com/docs/cowork/changelog",
+      "secondary_urls": [
+        "https://claude.com/docs/third-party/claude-desktop/configuration-changelog"
+      ],
+      "platform": "Official Docs",
+      "author": "Anthropic",
+      "published_date": "2026-12-28",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "bookmarks": null,
+        "upvotes": null,
+        "stars": null
+      },
+      "self_promo": true,
+      "self_promo_note": "Yes — author's own product (official vendor page)",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "v20.3155.2 dated 2026-12-28 (update to 20.3155.1 from 2026-12-24); bundled Claude Code 2.1.358; SSH helper version b1ed95ffed62b0c8bc4407649cafdd5df48a5df8. [from changelog]",
+        "Removed the separate Claude Design window; links to Claude Design now open the Design page in Claude’s main window or in the browser. [from changelog]",
+        "Added artifactsDeviceAccessEnabled (off by default): a live artifact can ask each person for the camera or microphone, save what it captures or send it to Claude; on Windows the camera works after app restart. [from changelog]",
+        "Added skipApprovalsEnabled (off by default): people can pick “Skip all approvals” for tasks so Claude uses tools, edits files, and fetches web pages without asking (blocked/ask tools stay restricted). [from changelog]",
+        "Added slide decks and designs to local Code sessions with /design and /slides (when artifactsEnabled plus design/slides flags); Claude asks before saving; small same-session changes need no re-approval. Also added embedded videos from YouTube, Vimeo, Loom, Google Drive in artifacts (off under HIPAA / disableNonessentialServices / Claude for Government by default). [from changelog]"
+      ],
+      "suggested_angle": "Practical admin and user settings newly available in Claude Desktop for safer or more autonomous task work, plus the Design merge and Code session artifact improvements that change daily workflows.",
+      "source_file": "20261229-0735-L1.json",
+      "line": "L1",
+      "scout_generated_at_utc7": "2026-12-29T07:35:00+07:00"
+    },
     {
       "headline": "Official Claude Code best practices: keep CLAUDE.md short (<200 lines), use skills for procedures, hooks for hard rules, and give Claude verifiable checks instead of relying on old prompt habits",
       "original_url": "https://code.claude.com/docs/en/best-practices",
