@@ -1,0 +1,50 @@
+{
+  "id": "20261229-1206-L2",
+  "line": "L2",
+  "generated_at_utc7": "2026-12-29T12:06:00+07:00",
+  "status": "new",
+  "items": [
+    {
+      "headline": "Codard details 10 AI businesses startable this month under $100 with concrete steps, tools, self-reported first-dollar timelines and month-6 ranges plus Grok Bot prompts",
+      "original_url": "https://x.com/0xcodard/status/2136817186866069698",
+      "secondary_urls": ["https://x.com/i/article/2132911480496689152"],
+      "platform": "X",
+      "author": "@0xcodard",
+      "published_date": "2026-12-26",
+      "metrics": {"views": 8600883, "likes": 2835, "bookmarks": 11947, "upvotes": null, "stars": null},
+      "self_promo": false,
+      "self_promo_note": "No \u2014 third-party educational post with free Grok Bot prompts, not selling own product",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "10 businesses ordered easiest to most technical, each with what it is, why it works now, example, how to start steps, tools, first dollar timeline, month-6 range (goals not promises), common mistake, and copy-paste Grok Bot prompt. Start under $100 with free AI chat.",
+        "Examples: AI clipping pages (first dollar 7-14 days, month-6 $300-$3,000, post 3-5 clips/day, use OpusClip); AI UGC video ads (7-21 days, $500-$5,000, sell test packs then monthly, label AI on TikTok since July 2026); websites for local businesses (7-21 days, $2,000-$8,000, free mockups then build + care plan).",
+        "AI agents and automations highest: first dollar 14-30 days, month-6 $3,000-$12,000, setup fee + monthly, lead with numbers like unpaid invoices. Faceless YouTube notes YouTube rules against generic AI content and new channel thresholds for ads from Feb 2027.",
+        "Three rules: one business one niche 30 days; sell to people who already pay for this; AI drafts you decide. Stacks like content (clipping + faceless + newsletter) or local tech (sites + receptionists + agents). Master prompt for personalized 7-day plan.",
+        "Earnings ranges assume steady work for six months and are goals not promises. [from replies] Some note ideas assume business owners can't prompt themselves and AI YouTube is cringeworthy."
+      ],
+      "suggested_angle": "Ranked menu of under-$100 AI side businesses with exact start steps, tools and self-reported timelines so readers can pick one niche and test for 30 days instead of guessing."
+    },
+    {
+      "headline": "Ronin breaks down full production process for an AI anime fight video using Claude, Higgsfield and Kling, self-reported $150 credits and 25 hours, plus monetization options beyond fan films",
+      "original_url": "https://x.com/DeRonin_/status/2136177848843182384",
+      "secondary_urls": [],
+      "platform": "X",
+      "author": "@DeRonin_",
+      "published_date": "2026-12-24",
+      "metrics": {"views": 3272184, "likes": 3877, "bookmarks": 4274, "upvotes": null, "stars": null},
+      "self_promo": false,
+      "self_promo_note": "No \u2014 third-party, shares free process and guide",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Self-reported: $150 burnt in credits, 122 shots, 25 hours of work for the AI anime fight video. Tools: Opus 5.6 / Claude for prompts and review, Kling 4.5, Higgsfield, Nano Banana 3, DaVinci Resolve for cutting.",
+        "Process steps: make whole story and shot list first with Claude; lock character sheets with Nano Banana before generation; write prompts as storyboards with header, characters, fixed rules, timed shot list; use Diko AI Film Director skills for scripting; upscale finished film with ByteDance Upscale on Higgsfield to 4K.",
+        "Monetization paths listed (not fan films due to IP): own original anime on YouTube/TikTok/Instagram; music videos for artists; ads for brands; game trailers/cutscenes for indie studios; storyboards/previz; prompt packs and templates; courses/workshops; platform contests.",
+        "Full step-by-step guide free in the thread, including glossary and practice video. Author notes he was a noob 5 days prior; tools write and draw but you still direct.",
+        "Thread includes detailed example prompts for fight scenes with pacing, camera, effects rules to avoid common generation issues."
+      ],
+      "suggested_angle": "Concrete AI video production workflow with exact tools, costs and shot process that readers can adapt for original content or client ads instead of fan works."
+    }
+  ]
+}
