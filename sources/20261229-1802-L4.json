@@ -1,0 +1,90 @@
+{
+  "id": "20261229-1802-L4",
+  "line": "L4",
+  "generated_at_utc7": "2026-12-29T18:02:00+07:00",
+  "status": "new",
+  "items": [
+    {
+      "headline": "Litespace Post-AI Job Market Index updated Dec 29 shows high-AI-exposure fields with deeper job-ad declines and a narrowed but positive AI pay premium",
+      "original_url": "https://www.litespace.io/research/post-ai-jobs",
+      "secondary_urls": ["https://www.litespace.io/research/post-ai-jobs/methodology"],
+      "platform": "Official Docs",
+      "author": "Litespace",
+      "published_date": "2026-12-29",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": false,
+      "self_promo_note": "No \u2014 third-party research index aggregating public data",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Updated Dec 29, 2026. In Nov 2026, U.S. job ads were 44.8% below the Dec 2021\u2013Nov 2022 average in high AI-exposure fields and 22.6% below in low-exposure fields (gap \u221222.2 pts). Over 12 months the adjusted gap was \u221218.7 pts. Gap predates ChatGPT.",
+        "U.S. overall active ads +5.9% YoY in Nov 2026, new ads \u22127.3%. AI mentions in U.S. postings reached 7.9% in Nov 2026 (3.5\u00d7 since Nov 2022). Survey: 24.7% of U.S. firms use AI in any function (+7.5 pts YoY), 29% expect use in 6 months.",
+        "AI pay gap (advertised salaries): same job function +$26,795; same function and employer +$13,270 (from 898 startup ads Dec 2026). Broader samples show larger gaps (e.g. +$48,000 all salaries). Skills such as AI Agents associated with +$31k median.",
+        "Hiring rate fell to 3.32% (year to Oct 2026) from 4.20% in 2022; layoff rate 1.07% vs 0.96%. Methodology notes figures describe patterns and cannot isolate AI effects from industry cycles or macro factors; measures openings not employed stock. [from methodology page]",
+        "High-exposure fields showed active ads rising in 13 of 17, new ads in 7 of 17. Graduates ages 22\u201327 had 5.23% unemployment in Sep 2026 vs 3.97% all workers."
+      ],
+      "suggested_angle": "High-exposure roles face larger posting declines yet still carry an advertised pay premium; readers can target skills (agents, LLMs) that show the biggest gaps while treating the exposure-posting link as correlational, not causal."
+    },
+    {
+      "headline": "AI Career Atlas counts 8,900 open roles at 75 AI companies as of 29 Dec 2026, with Python, LLMs, evals and agents dominating technical postings",
+      "original_url": "https://aicareeratlas.com/",
+      "secondary_urls": ["https://aicareeratlas.com/index/2026-12/"],
+      "platform": "Official Docs",
+      "author": "AI Career Atlas",
+      "published_date": "2026-12-29",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "Yes \u2014 site\u2019s own monthly hiring index measured from company job boards",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "As of 29 December 2026: 8,900 open roles at 75 AI companies (read nightly from each company\u2019s own job board). 4,720 technical (53%), 4,180 other (47%). 332 first seen in the last 7 days.",
+        "Top technical families: Software Eng 1,346; FDE / Applied 1,056; Infra / Hardware 1,000; Security 332; Research Engineer 226; AI / ML Engineer 177.",
+        "Share of technical postings naming skills: Python 48%, LLMs 27%, Evals 23%, Agents 22%, Kubernetes 18%, Go 16%. RAG 8%, PyTorch 8%.",
+        "Posted base ranges (where \u226510 postings disclose): AI Engineer $194K\u2013$319K (55% disclose), Software Engineer $200K\u2013$295K (63%), Forward Deployed Engineer $185K\u2013$267K (43%). [from site]",
+        "AI labs (16 companies) 2,691 open roles; AI infrastructure (20) 2,861. Data collected from public boards (Ashby, Greenhouse, Lever)."
+      ],
+      "suggested_angle": "Concrete open counts and skill frequencies at actual AI labs and infra companies so readers can prioritize Python + LLMs/evals/agents and target FDE or software-eng families that dominate openings."
+    },
+    {
+      "headline": "TimoScout lists 3,696 open AI jobs across 1,440 employers on 29 Dec 2026 with median yearly pay by role and 340 posted in the last 7 days",
+      "original_url": "https://www.timoscout.com/jobs",
+      "secondary_urls": [],
+      "platform": "Official Docs",
+      "author": "TimoScout",
+      "published_date": "2026-12-29",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "Yes \u2014 own job aggregator listing open AI roles from career sites",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "On 29 Dec 2026: 3,696 open AI jobs at 1,440 employers across 63 countries. 991 listed as remote. 1,082 showed pay. 340 posted in the last 7 days (95 in last 3 days, 3 today).",
+        "By role (open / last-7-days / median yearly USD of posted ranges): AI engineer 988 / 103 / $215,000; Machine learning engineer 321 / 21 / $226,000; AI research scientist 237 / 27 / $252,500; AI product manager 354 / 29 / $211,250.",
+        "Other: Forward deployed engineer 185 / 19 / $212,500; AI governance 256 / 19 / $243,428; Claude 678 / 56 / $197,500; MCP 553 / 52 / $207,500. Median calculated from yearly pay ranges; omitted if <10 jobs show pay.",
+        "Jobs grouped by role from employers\u2019 own career sites and approved direct posts. A job may appear in multiple rows. Remote noted only if explicitly listed."
+      ],
+      "suggested_angle": "Current open-role counts and median advertised pay by concrete title (AI engineer $215k, ML engineer $226k) so readers can benchmark expectations and scan the 340 fresh postings from the last week."
+    },
+    {
+      "headline": "Humans Wanted AI Work Index shows 11,802 open paid AI training projects on 155 platforms with $50/hr median listed start as of 29 Dec 2026",
+      "original_url": "https://humanswanted.io/ai-work-index",
+      "secondary_urls": [],
+      "platform": "Official Docs",
+      "author": "Humans Wanted",
+      "published_date": "2026-12-29",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "Yes \u2014 own index tracking paid AI training listings across platforms",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "As of December 29, 2026: 11,802 paid AI training projects open on 155 platforms. 4,307 of 9,567 distinct roles list an hourly rate; median listed start $50 an hour.",
+        "US: 3,015 open listings (2,562 distinct roles) on 70 platforms naming US or a US state and seen in last 48 hours. Median listed starting rate $50/hr across 1,433 that state a USD hourly rate. 332 ask for no particular expertise.",
+        "473 of the US listings first seen 23\u201329 Dec 2026. Top platforms by distinct US roles include Your Personal AI (525), micro1 (278), Mindrift (211). Figures are observations of what platforms publish, not proof of hiring or actual earnings.",
+        "Counted by reading each platform\u2019s own public listings of paid AI training work every few hours. Open-now counts include only listings seen on their board within 48 hours; a platform can close a listing at any time."
+      ],
+      "suggested_angle": "Concrete freelance-style demand and listed hourly rates for AI training work so readers can test platforms today, knowing the $50 median is advertised start rate only and listings close quickly."
+    }
+  ]
+}
