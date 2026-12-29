@@ -1,16 +1,138 @@
 {
-  "updated_at_utc7": "2026-12-29T18:05:07+07:00",
+  "updated_at_utc7": "2026-12-29T21:10:58+07:00",
   "window_days": 7,
-  "total_files_included": 8,
-  "total_items": 20,
+  "total_files_included": 9,
+  "total_items": 24,
   "by_line": {
     "L1": 4,
     "L2": 4,
     "L4": 4,
-    "L7": 5,
+    "L7": 9,
     "L8": 3
   },
   "items": [
+    {
+      "headline": "Anthropic engineer Addy Osmani publicly apologizes for undisclosed device fingerprinting test in Claude Desktop apps that ran broader system checks than needed for fraud prevention",
+      "original_url": "https://x.com/addyosmani/status/2137782466043654191",
+      "secondary_urls": [
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      ],
+      "platform": "X",
+      "author": "@addyosmani",
+      "published_date": "2026-12-29",
+      "metrics": {
+        "views": 1963419,
+        "likes": 4050,
+        "bookmarks": 2055,
+        "upvotes": null,
+        "stars": null
+      },
+      "self_promo": true,
+      "self_promo_note": "author works on Claude Code at Anthropic",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Facts stated by sources: The system fingerprinting check in Claude apps should have been more transparent; the code was broader than needed; tests are now off for everyone. [from main post]",
+        "Humans at Anthropic decide what ships; the change should not have gone out as it did; review process is being strengthened. [from main post]",
+        "Test ran Dec 15-27 on fewer than 10% of personal accounts, excluded Team/Enterprise, but could reach work laptops on personal accounts; data is being deleted. [from secondary support article and community summaries of discovery]",
+        "Opinions / stances in the debate: Author states users have every right to be upset over the code and lack of communication, and that users should not need extra tools to understand data use. [from main post]",
+        "Community notes and replies argue that reversing the test does not undo the issue, comparing to past rootkit cases. [from replies / community note]"
+      ],
+      "suggested_angle": "Tension between legitimate anti-fraud needs for coding agents/tools and the trust cost of undisclosed broader device checks; whether transparency and narrow scope should be non-negotiable for any local agent tooling.",
+      "source_file": "20261229-2108-L7.json",
+      "line": "L7",
+      "scout_generated_at_utc7": "2026-12-29T21:08:00+07:00"
+    },
+    {
+      "headline": "Experiment of 45 runs on Claude Code shows prompt fixes work for new rules, context files are ignored unless loaded, and only harness hooks reliably force corrections",
+      "original_url": "https://www.iconikai.com/blog/prompt-vs-context-vs-harness-engineering",
+      "secondary_urls": [],
+      "platform": "Official Docs",
+      "author": "Rakesh (Iconik AI)",
+      "published_date": "2026-12-25",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "bookmarks": null,
+        "upvotes": null,
+        "stars": null
+      },
+      "self_promo": true,
+      "self_promo_note": "author promotes Iconik harness platform that shares context across agents",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Facts stated by sources: On Dec 25 with Claude Code 2.1.352 and claude-haiku-5-5, task to add tax function; 5 runs per setup, total 45. Baseline and better prompt both 5/5 on known rounding, but baseline 0/5 on house rule of always rounding up. [from full article]",
+        "SPEC.md in folder was never opened in 0/5 runs for the new rule; loading it via --append-system-prompt made it 5/5. [from full article]",
+        "Harness with Stop hook was the only setup that caught a wrong first answer and forced a fix to 5/5. [from full article]",
+        "Opinions / stances in the debate: Author concludes prompt is best for new rules (cheap), context only works if explicitly loaded at start, harness is the only reliable guarantee via automated checks. [from full article]",
+        "Limitation noted: single task/model/day, not general proof. [from full article]"
+      ],
+      "suggested_angle": "Decision rule for AI coding workflows: put one-off rules in the prompt, standing facts only if force-loaded, and must-pass checks in hooks; debate whether investing in harness infrastructure beats just better prompts for most users.",
+      "source_file": "20261229-2108-L7.json",
+      "line": "L7",
+      "scout_generated_at_utc7": "2026-12-29T21:08:00+07:00"
+    },
+    {
+      "headline": "Claude Code shipped 18 version bumps in 16 days to 2.1.358, defaulting to Opus/Sonnet 5.6 with 1M context while effort defaults reset",
+      "original_url": "https://tech-insider.org/claude-code-latest-version-2-1-358-codex-cli-0-180-0-gemini-cli-release-pace/",
+      "secondary_urls": [
+        "https://usefulai.com/tools/claude-code/updates"
+      ],
+      "platform": "Official Docs",
+      "author": "Sofia Lindström",
+      "published_date": "2026-12-26",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "bookmarks": null,
+        "upvotes": null,
+        "stars": null
+      },
+      "self_promo": false,
+      "self_promo_note": "",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Facts stated by sources: From 2.1.340 on Dec 8 to 2.1.358 on Dec 24 is 18 bumps in 16 days (~1.1/day). [from article]",
+        "On Dec 21, Opus 5.6 and Sonnet 5.6 became default on most plans; each has 1M-token context; list prices $4/$20 per M for Opus 5.6, $2/$10 for Sonnet 5.6. [from article]",
+        "Effort now starts at medium on 5.6 models so prior 5.5 settings do not carry over; reset with /effort or /autocompact. [from article]",
+        "Opinions / stances in the debate: Rapid pace is presented as competitive pressure among coding agents (Claude Code, Codex CLI, Gemini CLI). [from article]"
+      ],
+      "suggested_angle": "Whether the speed of Claude Code releases (and model defaults changing) helps or hurts daily reliability for developers who need stable workflows, and what version-locking or changelog practices users should adopt.",
+      "source_file": "20261229-2108-L7.json",
+      "line": "L7",
+      "scout_generated_at_utc7": "2026-12-29T21:08:00+07:00"
+    },
+    {
+      "headline": "Grok Build user poteto reports 4,654 commits in 7 days with only 1 revert using light skills, heavy mechanical enforcement and multi-agent review queues",
+      "original_url": "https://x.com/poteto/status/2137749795133354178",
+      "secondary_urls": [],
+      "platform": "X",
+      "author": "@poteto",
+      "published_date": "2026-12-29",
+      "metrics": {
+        "views": 353228,
+        "likes": 5528,
+        "bookmarks": 5791,
+        "upvotes": null,
+        "stars": null
+      },
+      "self_promo": false,
+      "self_promo_note": "",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Facts stated by sources: Project managed in Grok Build with main coordinator Project, 2 other Projects, and 4 other people; multiplayer Projects for collaboration. [from main post]",
+        "Very light on skills and unstructured text; instead a ton of mechanical enforcement and extreme Shift Lefts. [from main post]",
+        "Stats (from images referenced in post and secondary quotes): 4,654 commits in 7 days, only 1 reverted (0.02%); ran 67,223 agents that week. [from secondary quote of the post / replies]",
+        "Opinions / stances in the debate: Author implies mechanical checks and dual independent agents + reproducible-bug reviews outperform heavy written rules or skills. [from main post and secondary summaries]"
+      ],
+      "suggested_angle": "Tension between 'light on skills/prompts, heavy on tests/hooks/queues' versus traditional CLAUDE.md/skills investment; whether the extreme low-revert multi-agent setup is practical for solo or small-team users of coding agents.",
+      "source_file": "20261229-2108-L7.json",
+      "line": "L7",
+      "scout_generated_at_utc7": "2026-12-29T21:08:00+07:00"
+    },
     {
       "headline": "Litespace Post-AI Job Market Index updated Dec 29 shows high-AI-exposure fields with deeper job-ad declines and a narrowed but positive AI pay premium",
       "original_url": "https://www.litespace.io/research/post-ai-jobs",
