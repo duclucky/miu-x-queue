@@ -1,0 +1,259 @@
+{
+  "id": "20261229-0934-L8",
+  "line": "L8",
+  "generated_at_utc7": "2026-12-29T09:34:00+07:00",
+  "status": "new",
+  "items": [
+    {
+      "headline": "Theme: social and trend research tools a bot can install for real-time community signals",
+      "original_url": "https://github.com/mvanhorn/last30days-skill",
+      "secondary_urls": [],
+      "platform": "GitHub",
+      "author": "mvanhorn",
+      "published_date": "2026-12-29",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": false,
+      "self_promo_note": "",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "last30days-skill searches Reddit, X, YouTube, TikTok, HN, Polymarket and more in parallel, scored by real engagement, with Grok Bot marketplace support. [from GitHub README]",
+        "Agent-Reach gives agents read access to Xiaohongshu, Bilibili, YouTube, Reddit, V2EX with zero API fees for core channels and explicit Grok Bot / Muse support. [from GitHub README]",
+        "TrendRadar aggregates multi-platform hot news with AI filtering, MCP for dialogue analysis, and Chinese push channels. [from GitHub README]",
+        "gpt-researcher conducts deep research using any LLM providers as an autonomous agent with MCP. [from GitHub description]",
+        "Scrapling handles stealth web scraping from single request to full crawl with MCP server support. [from GitHub description]"
+      ],
+      "suggested_angle": "Bot users can paste these links to give Muse or Grok Bot eyes on Chinese and global community signals before writing or deciding, without relying only on search engine results.",
+      "repos": [
+        {
+          "repo": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "stars": 88505,
+          "last_push": "2026-12-29",
+          "summary": "Agentic social search across Reddit, X, YouTube, TikTok, HN, Polymarket scored by real engagement [from GitHub README]",
+          "compatibility": "Claude Code, Codex, Cursor, Grok Bot marketplace, 50+ Agent Skills hosts [from GitHub README]",
+          "caveats": "Some sources need API keys or login (X, YouTube transcripts, LinkedIn via treg); setup wizard unlocks more [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "Panniantong/Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "stars": 128779,
+          "last_push": "2026-12-29",
+          "summary": "CLI and MCP for agents to search/read Xiaohongshu, Bilibili, YouTube, Reddit, V2EX, GitHub with zero API fees for defaults [from GitHub README]",
+          "compatibility": "Claude Code, Codex, Cursor, OpenClaw, Grok Bot, Meta Muse, any MCP or local command agent [from GitHub README]",
+          "caveats": "Sponsors listed (Bright Data etc.); some channels need login; cloud version paid; PyPI name collision warning [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "sansan0/TrendRadar",
+          "url": "https://github.com/sansan0/TrendRadar",
+          "stars": 64911,
+          "last_push": "2026-12-29",
+          "summary": "AI-driven hot news and trend monitor with multi-platform aggregation, RSS, web search, MCP and smart alerts [from GitHub description and README]",
+          "compatibility": "MCP clients for dialogue analysis [from GitHub README]",
+          "caveats": "Sponsors and donation channels; Docker or GitHub Actions deploy; frequency limits advised [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "assafelovic/gpt-researcher",
+          "url": "https://github.com/assafelovic/gpt-researcher",
+          "stars": 31387,
+          "last_push": "2026-12-29",
+          "summary": "Autonomous agent that conducts deep research on any data using any LLM providers with MCP support [from GitHub description]",
+          "compatibility": "MCP server [from GitHub topics]",
+          "caveats": "Requires LLM provider keys [from typical usage, confirmed in description]",
+          "self_promo": false
+        },
+        {
+          "repo": "D4Vinci/Scrapling",
+          "url": "https://github.com/D4Vinci/Scrapling",
+          "stars": 110900,
+          "last_push": "2026-12-29",
+          "summary": "Web scraping framework from single request to full-scale crawl with stealth, Playwright, MCP server [from GitHub description]",
+          "compatibility": "MCP server [from topics]",
+          "caveats": "None stated for API key in search results; Discord community [from description]",
+          "self_promo": false
+        },
+        {
+          "repo": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "stars": 96367,
+          "last_push": "2026-12-29",
+          "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server for geopolitics, conflicts, markets [from GitHub description]",
+          "compatibility": "MCP server, Gemini CLI extension [from topics]",
+          "caveats": "None stated for paid tier in search [from description]",
+          "self_promo": false
+        }
+      ],
+      "stars_read_at_utc7": "2026-12-29T09:34:00+07:00"
+    },
+    {
+      "headline": "Theme: design and diagram skills that give agents taste and visual structure",
+      "original_url": "https://github.com/Leonxlnx/taste-skill",
+      "secondary_urls": [],
+      "platform": "GitHub",
+      "author": "Leonxlnx",
+      "published_date": "2026-12-29",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": false,
+      "self_promo_note": "",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "taste-skill helps coding agents design websites, portfolios and dashboards with layout, copy and browser check, install via npx skills [from GitHub README]",
+        "impeccable provides design vocabulary for agents to polish, critique and catch AI slop [from GitHub description]",
+        "next-ai-draw-io lets agents draw and edit draw.io diagrams via chat, with MCP server [from GitHub description]",
+        "archify turns ideas or codebases into interactive diagrams, architecture diagnosis and PR walkthroughs as Agent Skill [from GitHub description]"
+      ],
+      "suggested_angle": "Install these so Muse or Grok Bot produces less generic AI pages and clearer diagrams instead of free-form layouts.",
+      "repos": [
+        {
+          "repo": "Leonxlnx/taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "stars": 134650,
+          "last_push": "2026-12-29",
+          "summary": "Agent skills for design taste: art direction, reference images, browser check for websites and dashboards [from GitHub README]",
+          "compatibility": "npx skills, Claude Code plugin, Codex plugin, Pi Agent [from GitHub README]",
+          "caveats": "Sponsors listed; Node 22+ and Chrome/Edge for browser checks; optional TasteCode desktop [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "stars": 132246,
+          "last_push": "2026-12-29",
+          "summary": "Design vocabulary for coding agents: polish, bolder, critique, audit to catch AI slop [from GitHub description]",
+          "compatibility": "Agent skills [from topics]",
+          "caveats": "None stated for API key [from description]",
+          "self_promo": false
+        },
+        {
+          "repo": "DayuanJiang/next-ai-draw-io",
+          "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+          "stars": 37754,
+          "last_push": "2026-12-29",
+          "summary": "Draw and edit draw.io diagrams by chatting with AI; web, desktop and MCP server for Claude Code, Cursor, Codex [from GitHub description]",
+          "compatibility": "MCP server for Claude Code, Cursor, Codex and VS Code [from description]",
+          "caveats": "None stated for paid tier [from description]",
+          "self_promo": false
+        },
+        {
+          "repo": "tt-a1i/archify",
+          "url": "https://github.com/tt-a1i/archify",
+          "stars": 115051,
+          "last_push": "2026-12-29",
+          "summary": "Turn any idea, plan or codebase into interactive diagram or one-page answer: 10 diagram types, architecture diagnosis, story video [from GitHub description]",
+          "compatibility": "Agent Skill for Claude Code, Codex, Cursor and more [from description]",
+          "caveats": "None stated [from description]",
+          "self_promo": false
+        },
+        {
+          "repo": "addyosmani/agent-skills",
+          "url": "https://github.com/addyosmani/agent-skills",
+          "stars": 127214,
+          "last_push": "2026-12-29",
+          "summary": "Production-grade engineering skills for AI coding agents [from GitHub description]",
+          "compatibility": "Claude Code, Codex, Cursor, skills [from topics]",
+          "caveats": "None stated for install script [from description]",
+          "self_promo": false
+        },
+        {
+          "repo": "garrytan/gstack",
+          "url": "https://github.com/garrytan/gstack",
+          "stars": 146246,
+          "last_push": "2026-12-29",
+          "summary": "Ship agent-written code you can trust: review, QA, destructive-command guard and PRs with evidence for Claude Code and other coding agents [from GitHub description]",
+          "compatibility": "Agent skills for Claude Code, Codex [from topics]",
+          "caveats": "None stated [from description]",
+          "self_promo": false
+        }
+      ],
+      "stars_read_at_utc7": "2026-12-29T09:34:00+07:00"
+    },
+    {
+      "headline": "Theme: memory and context tools that keep agent working memory local and efficient",
+      "original_url": "https://github.com/DeusData/codebase-memory-mcp",
+      "secondary_urls": [],
+      "platform": "GitHub",
+      "author": "DeusData",
+      "published_date": "2026-12-29",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": false,
+      "self_promo_note": "",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "codebase-memory-mcp builds a persistent local knowledge graph of code, docs and infrastructure with 17 MCP tools, no API key required. [from GitHub README]",
+        "context-mode is a free local plugin that keeps tool output out of the agent's context window with sandbox and SQLite search, 99% fewer bytes. [from GitHub description]",
+        "xerj is an AI search engine and MCP server that indexes code, docs, logs for BM25, vector and hybrid search. [from GitHub description]",
+        "headroom compresses tool outputs, logs and RAG chunks before they reach the LLM, reducing tokens 20-95%. [from GitHub description]",
+        "ruflo provides agent harness with adaptive memory, self-learning, federation and vector RAG. [from GitHub description]"
+      ],
+      "suggested_angle": "These reduce context bloat and give bots lasting project memory so long tasks do not lose earlier decisions.",
+      "repos": [
+        {
+          "repo": "DeusData/codebase-memory-mcp",
+          "url": "https://github.com/DeusData/codebase-memory-mcp",
+          "stars": 50444,
+          "last_push": "2026-12-29",
+          "summary": "Local code intelligence MCP: persistent graph of code, docs, infrastructure with 17 tools, hybrid LSP [from GitHub README]",
+          "compatibility": "48 agent surfaces including Claude Code, Codex; MCP tools [from GitHub README]",
+          "caveats": "curl|bash or PowerShell install script; antivirus false positive possible; optional CBM Lens beta [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "stars": 45042,
+          "last_push": "2026-12-29",
+          "summary": "Free local plugin that keeps tool output out of coding agent's context; sandbox and SQLite FTS5 search, 99% fewer bytes [from GitHub description]",
+          "compatibility": "Claude Code, Codex, Pi, OpenCode, Gemini CLI, Copilot CLI and more [from description]",
+          "caveats": "Zero telemetry stated [from description]",
+          "self_promo": false
+        },
+        {
+          "repo": "xerj-org/xerj",
+          "url": "https://github.com/xerj-org/xerj",
+          "stars": 28046,
+          "last_push": "2026-12-29",
+          "summary": "AI search engine and MCP server: indexes code, docs, logs, JSONL/CSV, PDFs for BM25, vector, hybrid search and agent memory [from GitHub description]",
+          "compatibility": "MCP server, Claude Code, Cursor [from topics]",
+          "caveats": "None stated for API key [from description]",
+          "self_promo": false
+        },
+        {
+          "repo": "headroomlabs-ai/headroom",
+          "url": "https://github.com/headroomlabs-ai/headroom",
+          "stars": 82716,
+          "last_push": "2026-12-29",
+          "summary": "Compress tool outputs, logs, files and RAG chunks before LLM: 20% fewer tokens for coding, 60-95% for JSON [from GitHub description]",
+          "compatibility": "Library, proxy, MCP server [from description]",
+          "caveats": "None stated [from description]",
+          "self_promo": false
+        },
+        {
+          "repo": "ruvnet/ruflo",
+          "url": "https://github.com/ruvnet/ruflo",
+          "stars": 85562,
+          "last_push": "2026-12-29",
+          "summary": "Agent harness with adaptive memory, self-learning intelligence, federation, vector RAG, native Claude Code / Codex integration [from GitHub description]",
+          "compatibility": "Claude Code, Codex, Hermes and more; MCP [from topics]",
+          "caveats": "None stated for install [from description]",
+          "self_promo": false
+        },
+        {
+          "repo": "oraios/serena",
+          "url": "https://github.com/oraios/serena",
+          "stars": 32593,
+          "last_push": "2026-12-29",
+          "summary": "MCP toolkit for coding: semantic retrieval and editing capabilities, the IDE for your agent [from GitHub description]",
+          "compatibility": "MCP server, Claude, Claude Code, Codex, JetBrains [from topics]",
+          "caveats": "None stated [from description]",
+          "self_promo": false
+        }
+      ],
+      "stars_read_at_utc7": "2026-12-29T09:34:00+07:00"
+    }
+  ]
+}
