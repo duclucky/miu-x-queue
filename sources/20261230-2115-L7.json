@@ -1,0 +1,48 @@
+{
+  "id": "20261230-2115-L7",
+  "line": "L7",
+  "generated_at_utc7": "2026-12-30T21:15:00+07:00",
+  "status": "new",
+  "items": [
+    {
+      "headline": "Analysis of 101k HN comments shows Claude Code sentiment fell 24 points from +19 in 2025 to -5 in H2 2026, with Codex pulling ahead and switches reversing",
+      "original_url": "https://www.agenticcodingweekly.com/p/hacker-news-sentiment-towards-coding-harnesses",
+      "secondary_urls": ["https://www.reddit.com/r/ClaudeAI/comments/1yusumx/in_2025_hacker_news_loved_claude_code_in_2026_its/"],
+      "platform": "Official Docs",
+      "author": "Prashant (Agentic Coding Weekly)",
+      "published_date": "2026-12-27",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": false,
+      "self_promo_note": "",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Facts stated by sources: Analyzed 101,756 HN comments from Jan 2025 to Dec 23 2026 across Claude Code, Codex, Cursor, Copilot, OpenCode, Pi. Claude Code net sentiment +19 in 2025 to -5 in H2 2026. [from full article]",
+        "Praise for Claude Code dropped from 42 to 24 per 100 comments; complaints stable ~30, shifted toward privacy/security/guardrails. Codex praised for output quality (46% of praise). [from full article]",
+        "Switches: H2 2025 into Claude Code (106 in vs 42 away); H2 2026 reverse (55 in vs 110 out), mostly to Codex (161 vs 31 back). Claude Code still leads stated use at 31% in Q4. [from full article]",
+        "Opinions / stances in the debate: Author notes overall decline in sentiment toward all major harnesses; Pi highest at +18 in Q4. Methodology used GPT models for labeling with bootstrap confidence. [from full article]"
+      ],
+      "suggested_angle": "Tension in which coding agent to standardize on now: Claude Code's lead in use is eroding as sentiment and switches favor Codex/Pi; decision rule around output quality vs ecosystem lock-in and privacy concerns."
+    },
+    {
+      "headline": "Personal 30-day usage of 27B tokens across Claude Code, Codex, Cursor and Grok shows ~96% cache reads, with model choice (not volume) driving costs",
+      "original_url": "https://www.reddit.com/r/CursorAI/",
+      "secondary_urls": [],
+      "platform": "Reddit",
+      "author": "r/CursorAI",
+      "published_date": "2026-12-30",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": false,
+      "self_promo_note": "",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Facts stated by sources: 27B tokens in 30 days: Claude Code 16.1B (97% cache, $5,368 list, $0.33/M), Codex 5.4B (96%, $1,091, $0.20/M), Cursor 4.7B (93%, $3,164, $0.68/M), Grok CLI 1.0B (93%, $650, $0.64/M). Total ~$10,300 at list, $0.38/M blended. [from Reddit post snippet]",
+        "Cache reads ~96% across tools; this is how agents work. Grok more expensive than expected on this workload due to cache-read pricing. [from Reddit post]",
+        "Model choice, not volume, is where the money goes. Reads are majority of tokens and significant cost share. [from Reddit post]",
+        "Opinions / stances in the debate: Author concludes pick models by cache-read price rather than input price for agent workloads. [from Reddit post]"
+      ],
+      "suggested_angle": "Practical cost decision rule for heavy agent users: optimize for cache-read pricing and keep context stable rather than chasing lowest input price; tension between tool loyalty and actual blended cost."
+    }
+  ]
+}
