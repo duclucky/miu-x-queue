@@ -1,0 +1,240 @@
+{
+  "id": "20261230-0931-L8",
+  "line": "L8",
+  "generated_at_utc7": "2026-12-30T09:31:00+07:00",
+  "status": "new",
+  "items": [
+    {
+      "headline": "Theme: video editing and short-video production tools a bot user can install",
+      "original_url": "https://github.com/heygen-com/hyperframes",
+      "secondary_urls": [],
+      "platform": "GitHub",
+      "author": "heygen-com",
+      "published_date": "2026-12-30",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": false,
+      "self_promo_note": "",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "hyperframes turns HTML/CSS/JS into deterministic MP4 videos via agent skills and MCP [from GitHub README]",
+        "OpenMontage orchestrates end-to-end video from prompts with quality gates and provider scoring [from GitHub README]",
+        "video-shotcraft builds editable Remotion product promos from shot recipe cards [from GitHub README]",
+        "brag generates short launch videos from existing projects in one command [from GitHub README]",
+        "MoneyPrinterTurbo automates HD short video generation from topic or keyword [from GitHub README]"
+      ],
+      "suggested_angle": "Bot users can paste these links so Muse or Grok Bot edits or generates short videos from code or prompts instead of only describing them.",
+      "repos": [
+        {
+          "repo": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "stars": 116412,
+          "last_push": "2026-12-30",
+          "summary": "Open-source AI video editor: write HTML, render MP4 with skills and MCP [from GitHub README]",
+          "compatibility": "Claude Code, Codex, Cursor, Gemini CLI; MCP for Claude/ChatGPT/Grok [from GitHub README]",
+          "caveats": "Node.js 22.19+ and FFmpeg required; optional Pro plan for advanced models [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "OpenMontageInc/OpenMontage",
+          "url": "https://github.com/OpenMontageInc/OpenMontage",
+          "stars": 91913,
+          "last_push": "2026-12-24",
+          "summary": "Agentic video production system from plain-language prompts to final render [from GitHub README]",
+          "compatibility": "Claude Code, Cursor, Copilot, Codex, Windsurf via instruction files [from GitHub README]",
+          "caveats": "Python 3.10+, FFmpeg, Node; API keys or GPU for generation; human approval gates [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "Vincentwei1021/video-shotcraft",
+          "url": "https://github.com/Vincentwei1021/video-shotcraft",
+          "stars": 29854,
+          "last_push": "2026-12-29",
+          "summary": "AI video skill for cinematic editable product promos with Remotion recipes [from GitHub README]",
+          "compatibility": "Claude Code and Codex via npx skills add [from GitHub README]",
+          "caveats": "Node, FFmpeg, Puppeteer; optional HiAPI key; Remotion company license possible [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "latent-spaces/brag",
+          "url": "https://github.com/latent-spaces/brag",
+          "stars": 25193,
+          "last_push": "2026-12-21",
+          "summary": "One-command launch video from a project, powered by Hyperframes [from GitHub README]",
+          "compatibility": "Claude Code, Codex, Cursor and other skills hosts [from GitHub README]",
+          "caveats": "Node.js 22+, FFmpeg, Hyperframes dependency [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "harry0703/MoneyPrinterTurbo",
+          "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+          "stars": 151342,
+          "last_push": "2026-12-29",
+          "summary": "AI workflow to generate HD short videos from topic or keyword [from GitHub README]",
+          "compatibility": "CLI, WebUI, Docker; usable by agents [from GitHub README]",
+          "caveats": "API keys for LLMs/TTS/video generation; FFmpeg [from GitHub README]",
+          "self_promo": false
+        }
+      ],
+      "stars_read_at_utc7": "2026-12-30T09:31:00+07:00"
+    },
+    {
+      "headline": "Theme: marketing copy, SEO and human writing skills a bot can install",
+      "original_url": "https://github.com/coreyhaines31/marketingskills",
+      "secondary_urls": [],
+      "platform": "GitHub",
+      "author": "coreyhaines31",
+      "published_date": "2026-12-29",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "author promotes related services and sponsorships in README",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "marketingskills provides CRO, copywriting, SEO and growth workflows as Agent Skills [from GitHub README]",
+        "humanizer rewrites AI-generated prose to sound human while preserving facts [from GitHub README]",
+        "claude-skills includes 52 marketing skills for content, SEO, CRO and channels [from GitHub README]",
+        "Kami supplies layout rules so agents export content to PDF, PNG and PPTX [from GitHub README]",
+        "linkedin-skills writes human-sounding LinkedIn posts, comments and cadences [from GitHub README]"
+      ],
+      "suggested_angle": "Install these so Muse or Grok Bot produces less generic marketing copy and export-ready docs without leaving the agent.",
+      "repos": [
+        {
+          "repo": "coreyhaines31/marketingskills",
+          "url": "https://github.com/coreyhaines31/marketingskills",
+          "stars": 69456,
+          "last_push": "2026-12-29",
+          "summary": "Marketing skills for CRO, copywriting, SEO, analytics and growth [from GitHub README]",
+          "compatibility": "Claude Code, Codex, Cursor, Windsurf and Agent Skills hosts [from GitHub README]",
+          "caveats": "Partner integrations may need paid credentials; author promotes own services [from GitHub README]",
+          "self_promo": true
+        },
+        {
+          "repo": "blader/humanizer",
+          "url": "https://github.com/blader/humanizer",
+          "stars": 85767,
+          "last_push": "2026-12-28",
+          "summary": "Agent skill that removes AI writing signs from prose [from GitHub README]",
+          "compatibility": "Claude Code, Codex, Cursor via npx skills [from GitHub README]",
+          "caveats": "May add details; not for bypassing detectors; prose only [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "alirezarezvani/claude-skills",
+          "url": "https://github.com/alirezarezvani/claude-skills",
+          "stars": 31763,
+          "last_push": "2026-12-03",
+          "summary": "Large collection including 52 marketing skills for content and SEO [from GitHub README]",
+          "compatibility": "Claude Code, Codex, Gemini CLI, Cursor [from GitHub README]",
+          "caveats": "Install via plugin or conversion; some skills need bundles [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "tw93/Kami",
+          "url": "https://github.com/tw93/Kami",
+          "stars": 13223,
+          "last_push": "2026-12-26",
+          "summary": "Layout rules and templates for agents to export PDF, PNG, PPTX [from GitHub README]",
+          "compatibility": "Claude Code, Codex, Cursor via npx skills [from GitHub README]",
+          "caveats": "CJK fonts needed for Chinese; WeasyPrint and python-pptx dependencies [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "sergebulaev/linkedin-skills",
+          "url": "https://github.com/sergebulaev/linkedin-skills",
+          "stars": 9424,
+          "last_push": "2026-12-23",
+          "summary": "12 skills for human-sounding LinkedIn posts, comments and publishing cadence [from GitHub README]",
+          "compatibility": "Claude Code, Codex and SKILL.md readers [from GitHub README]",
+          "caveats": "Paid Claude plan recommended; optional Apify/Publora API tokens [from GitHub README]",
+          "self_promo": false
+        }
+      ],
+      "stars_read_at_utc7": "2026-12-30T09:31:00+07:00"
+    },
+    {
+      "headline": "Theme: more reliable coding, review and security tools a bot can install",
+      "original_url": "https://github.com/DietrichGebert/ponytail",
+      "secondary_urls": [],
+      "platform": "GitHub",
+      "author": "DietrichGebert",
+      "published_date": "2026-12-14",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": false,
+      "self_promo_note": "",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "ponytail makes agents think like a lazy senior: minimal necessary code plus validation [from GitHub README]",
+        "chrome-devtools-mcp gives agents live Chrome DevTools control via MCP [from GitHub README]",
+        "open-code-review produces line-level review comments with hybrid deterministic + LLM [from GitHub README]",
+        "SkillSpector scans skills for prompt injection, exfiltration and supply-chain risks before install [from GitHub README]",
+        "planning-with-files keeps plans, findings and progress in Markdown so work resumes after context reset [from GitHub README]"
+      ],
+      "suggested_angle": "These reduce silent failures and generic code so bots ship smaller, checked changes instead of long untested diffs.",
+      "repos": [
+        {
+          "repo": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "stars": 221954,
+          "last_push": "2026-12-14",
+          "summary": "Makes AI agent think like the laziest senior: minimal code, never skip tests or security [from GitHub README]",
+          "compatibility": "Claude Code, Codex, Cursor, OpenCode, Gemini and many more [from GitHub README]",
+          "caveats": "Requires skill-capable host; install via marketplace or copy files [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "stars": 64973,
+          "last_push": "2026-12-29",
+          "summary": "Chrome DevTools MCP server and CLI for coding agents to inspect and automate browser [from GitHub README]",
+          "compatibility": "MCP clients including Claude, Cursor, Copilot [from GitHub README]",
+          "caveats": "Exposes browser content; optional usage stats and CrUX calls [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "github/github-mcp-server",
+          "url": "https://github.com/github/github-mcp-server",
+          "stars": 35643,
+          "last_push": "2026-12-23",
+          "summary": "Official MCP server for reading repos, managing issues/PRs and analyzing code [from GitHub README]",
+          "compatibility": "MCP hosts with remote or local Docker [from GitHub README]",
+          "caveats": "Requires GitHub PAT with scopes; lockdown mode is best-effort [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "alibaba/open-code-review",
+          "url": "https://github.com/alibaba/open-code-review",
+          "stars": 62346,
+          "last_push": "2026-12-29",
+          "summary": "Hybrid code review CLI: deterministic rules + LLM agent for line-level comments [from GitHub README]",
+          "compatibility": "Claude Code, Codex, Cursor via skills; OpenAI/Anthropic models [from GitHub README]",
+          "caveats": "LLM provider API key for native mode [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "NVIDIA/SkillSpector",
+          "url": "https://github.com/NVIDIA/SkillSpector",
+          "stars": 31160,
+          "last_push": "2026-12-29",
+          "summary": "Security scanner for agent skills: prompt injection, exfiltration, supply-chain risks [from GitHub README]",
+          "compatibility": "Python, Docker; MCP for Claude Code/Codex as guardrail [from GitHub README]",
+          "caveats": "LLM analysis sends content to provider unless disabled; static only [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "OthmanAdi/planning-with-files",
+          "url": "https://github.com/OthmanAdi/planning-with-files",
+          "stars": 28869,
+          "last_push": "2026-12-28",
+          "summary": "Markdown planning skill to resume after context reset and record tests [from GitHub README]",
+          "compatibility": "Claude Code, Codex, Cursor, OpenCode and 60+ via Agent Skills [from GitHub README]",
+          "caveats": "Requires trust for install; PLAN_ID for parallel plans [from GitHub README]",
+          "self_promo": false
+        }
+      ],
+      "stars_read_at_utc7": "2026-12-30T09:31:00+07:00"
+    }
+  ]
+}
