@@ -1,0 +1,50 @@
+{
+  "id": "20261230-0735-L1",
+  "line": "L1",
+  "generated_at_utc7": "2026-12-30T07:35:00+07:00",
+  "status": "new",
+  "items": [
+    {
+      "headline": "Grok Build 2.0.31 auto-retries capacity errors like rate limits and keeps skills available across linked folders; 2.0.30 adds live nested subagent views and combined effort/mode controls",
+      "original_url": "https://grok.com/product/changelog",
+      "secondary_urls": ["https://grok.com/product/build/changelog"],
+      "platform": "Official Docs",
+      "author": "Grok / xAI",
+      "published_date": "2026-12-29",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "Yes — author's own product (official vendor page)",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Grok Build 2.0.31 (Dec 29, 2026): Turns wait out temporary model capacity errors automatically like rate limits instead of failing early. [from changelog]",
+        "Skills in [skills] paths and ~/.agents/skills stay available when a disabled or filtered .claude/skills or .cursor/skills folder also links to them. [from changelog]",
+        "Grok Build 2.0.30 (Dec 28, 2026): Nested subagents show their messages and tool calls live in their own view, with approval prompts appearing in the right view and heading. [from changelog]",
+        "Effort and mode can be set together (such as /effort high cost) on models that support both; --effort accepts model modes without overwriting an earlier selection, and modes can be selected after Speed or by name. [from changelog]",
+        "2.0.30 also includes faster session listing with fewer file reads, restored memory file editing, preserved output from backgrounded shell commands, and improved handling of slow model responses and interrupted deletes. [from changelog]"
+      ],
+      "suggested_angle": "Practical reliability wins for long agent sessions in Grok Build: automatic retries on capacity and live visibility into nested subagents so you can steer or approve without losing progress."
+    },
+    {
+      "headline": "Google December 2026 AI recap: Gemini Helium matches top scores with 40%+ fewer output tokens and lower coding costs; Titanium finds 5x more vulns; Nano Banana 3 for object-level image edits",
+      "original_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "secondary_urls": [],
+      "platform": "Official Docs",
+      "author": "Google Team",
+      "published_date": "2026-12-29",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "Yes — author's own product (official vendor page)",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Gemini Helium matches Hydrogen’s top intelligence score while using over 40% fewer output tokens, and cuts estimated live coding costs by 20% to 30% in internal tests; rolling out across Gemini API, Google AI Studio, Antigravity, Gemini for business, Gemini app (everyone via Auto), and AI Mode in Search for Google AI Pro and Ultra. [from blog]",
+        "Gemini Titanium, frontier cybersecurity model, discovered 5x more verified vulnerabilities than competing models in Chrome team’s CodeMender agent tests, and uncovered a critical unauthenticated access bypass in 15 minutes in Wiz’s Red Agent where 370 prior agent-hours found none. [from blog]",
+        "Nano Banana 3 allows isolating and editing individual objects without disturbing the rest of the scene, splitting visuals into editable layers, generating transparent backgrounds, consistent subjects across multi-turn edits, and upscaling up to 8K. [from blog]",
+        "Lyria 4 maps songs into timestamped sections and instruments for co-producing multi-track music without regenerating everything; Gemini Live Duplex 1 enables simultaneous seeing, hearing, and speaking. [from blog]",
+        "New speech-to-text models (Transcribe Live 1 for real-time across 88 languages, Transcribe 1 for up to 8 hours across 93 languages) handle noise and specialized terms; Gemini Decision 2 outputs calibrated probability scores for multimodal questions in one step at $0.10 per million input tokens with zero output fees. [from blog]"
+      ],
+      "suggested_angle": "Cost and precision upgrades readers can try now: Helium for cheaper high-quality coding/workflows, Nano Banana 3 for targeted image edits, and Titanium for security scanning that surfaces more real issues faster."
+    }
+  ]
+}
