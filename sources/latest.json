@@ -1,17 +1,113 @@
 {
-  "updated_at_utc7": "2026-12-31T15:25:52+07:00",
+  "updated_at_utc7": "2026-12-31T18:04:50+07:00",
   "window_days": 7,
-  "total_files_included": 15,
-  "total_items": 37,
+  "total_files_included": 16,
+  "total_items": 40,
   "by_line": {
     "L1": 6,
     "L2": 7,
     "L3": 2,
-    "L4": 4,
+    "L4": 7,
     "L7": 11,
     "L8": 7
   },
   "items": [
+    {
+      "headline": "Viral X post shares free tool willaitakemyjob.tech that uses Anthropic Economic Index data to show what share of your job AI already does and where to go in 2027",
+      "original_url": "https://x.com/JamesMalsawm/status/2138466936195551256",
+      "secondary_urls": [
+        "https://willaitakemyjob.tech"
+      ],
+      "platform": "X",
+      "author": "@JamesMalsawm",
+      "published_date": "2026-12-31",
+      "metrics": {
+        "views": 2319910,
+        "likes": 1565,
+        "bookmarks": 1929,
+        "upvotes": null,
+        "stars": null
+      },
+      "self_promo": false,
+      "self_promo_note": "No — third-party tool shared by independent poster",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Post published Thu Dec 31 2026 02:47:03 GMT, with 2.32M views, 1565 likes, 1929 bookmarks as read this run.",
+        "Tool covers 756 jobs, free. Type your job to see what AI already does, how much of your salary that is, what still needs you, and where to go in 2027.",
+        "Data sources: real use of Claude at work from Anthropic Economic Index Dec 2026, tasks from O*NET, median pay from US Bureau of Labor Statistics 2025. [from site]",
+        "Example: programmers are already 75% gone. Output includes your plan for 2027, what keeps a human in this job, pay and demand, safer jobs that pay more. [from site]",
+        "Site is third-party, not official Anthropic."
+      ],
+      "suggested_angle": "Quick free check of your current job's AI exposure percentage and remaining human tasks so readers can decide which skills to build or which safer high-pay roles to target this week.",
+      "source_file": "20261231-1802-L4.json",
+      "line": "L4",
+      "scout_generated_at_utc7": "2026-12-31T18:02:00+07:00"
+    },
+    {
+      "headline": "AI Career Atlas AI Engineer page updated Dec 31 shows 174 open roles at AI companies with $265k median posted base midpoint and evals/agents/LLMs as top skills",
+      "original_url": "https://aicareeratlas.com/roles/ai-engineer/",
+      "secondary_urls": [
+        "https://aicareeratlas.com/"
+      ],
+      "platform": "Official Docs",
+      "author": "AI Career Atlas",
+      "published_date": "2026-12-31",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "bookmarks": null,
+        "upvotes": null,
+        "stars": null
+      },
+      "self_promo": true,
+      "self_promo_note": "Yes — site’s own monthly hiring index measured from company job boards",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "As of 2026-12-31: 174 open AI Engineer roles. Median posted base range $194K–$319K from 96 postings (55% disclose); median midpoint $265K. Half of posted ranges have midpoint between $222K and $311K.",
+        "Remote: 10%. Top hiring: Sierra (31), Wayve (20), Nebius (18), Scale AI (9), OpenAI (9), Databricks (7), Perplexity (7), Applied Intuition (6), Glean (5), xAI (5).",
+        "Skills in postings: Evals 64% (n=112, +3 pt), LLMs 55% (n=96, +5 pt), Python 51% (n=89), Agents 49% (n=85, +5 pt), RAG/retrieval 41% (n=72, +5 pt), Go 32%.",
+        "December 2026 Index counted 3 more openings than November 2026 among companies measured in both months. Data read nightly from company boards (Ashby, Greenhouse, Lever).",
+        "Posted ranges are base only; equity and bonus not included."
+      ],
+      "suggested_angle": "Target the 174 open AI Engineer seats at labs like Sierra and OpenAI by prioritizing evals, agents and LLMs on your resume, knowing the advertised base midpoint is $265k.",
+      "source_file": "20261231-1802-L4.json",
+      "line": "L4",
+      "scout_generated_at_utc7": "2026-12-31T18:02:00+07:00"
+    },
+    {
+      "headline": "TimoScout lists 1,058 open AI engineer jobs at 558 employers on 31 Dec 2026 with $214k median and 112 posted in the last 7 days",
+      "original_url": "https://www.timoscout.com/jobs/ai-engineer-jobs",
+      "secondary_urls": [
+        "https://www.timoscout.com/jobs"
+      ],
+      "platform": "Official Docs",
+      "author": "TimoScout",
+      "published_date": "2026-12-31",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "bookmarks": null,
+        "upvotes": null,
+        "stars": null
+      },
+      "self_promo": true,
+      "self_promo_note": "Yes — own job aggregator listing open AI roles from career sites",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Updated 31 Dec 2026: 1,058 open AI engineer jobs (titles not naming machine learning, AI agents or forward deployed) at 558 employers. 274 showed pay; median of midpoints from 246 yearly USD ranges is $214,050.",
+        "275 listed as remote (26%). 112 posted in the last 7 days, 68 in the last 3 days, 0 today.",
+        "Jobs taken from employers’ own career sites and approved direct posts. A remote job can still be limited to one country.",
+        "Median calculated from yearly pay ranges in US dollars; about half of midpoints above and half below the median.",
+        "Separate lists exist for ML engineer, AI agent, forward deployed etc."
+      ],
+      "suggested_angle": "Scan the 112 fresh AI engineer postings from the last week and use the $214k advertised median as a benchmark while checking the remote filter carefully for country limits.",
+      "source_file": "20261231-1802-L4.json",
+      "line": "L4",
+      "scout_generated_at_utc7": "2026-12-31T18:02:00+07:00"
+    },
     {
       "headline": "Unsloth Creative Studio unifies local image, audio and video generation in one open-source desktop app",
       "original_url": "https://x.com/UnslothAI/status/2138283930663149622",
