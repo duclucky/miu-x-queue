@@ -1,16 +1,99 @@
 {
-  "updated_at_utc7": "2026-12-30T21:15:05+07:00",
+  "updated_at_utc7": "2026-12-31T09:36:22+07:00",
   "window_days": 7,
-  "total_files_included": 13,
-  "total_items": 34,
+  "total_files_included": 14,
+  "total_items": 35,
   "by_line": {
     "L1": 6,
     "L2": 7,
     "L4": 4,
     "L7": 11,
-    "L8": 6
+    "L8": 7
   },
   "items": [
+    {
+      "headline": "Theme: reverse engineering and binary analysis tools a bot user can install",
+      "original_url": "https://github.com/morluto/rea",
+      "secondary_urls": [],
+      "platform": "GitHub",
+      "author": "morluto",
+      "published_date": "2026-12-30",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "bookmarks": null,
+        "upvotes": null,
+        "stars": null
+      },
+      "self_promo": false,
+      "self_promo_note": "",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "REA lets coding agents inspect software locally when you have the built artifact or recording, returns evidence such as functions and module relationships via MCP or terminal. [from GitHub README]",
+        "reverse-skill is a cybersecurity skills router that routes AI agents to the right methodology for APK, binary, JS encryption or CTF tasks. [from GitHub README]",
+        "GhidraMCP exposes Ghidra tools to MCP clients for autonomous reverse engineering of applications. [from GitHub README]",
+        "HexStrike AI is an MCP framework with 150+ security tools and autonomous AI agents for penetration testing. [from GitHub README]",
+        "ReVa is a Ghidra MCP server for AI-assisted reverse engineering with context management. [from GitHub README]"
+      ],
+      "suggested_angle": "Bot users can paste these links so Muse or Grok Bot can inspect binaries or apps with evidence instead of guessing from surface behavior.",
+      "repos": [
+        {
+          "repo": "morluto/rea",
+          "url": "https://github.com/morluto/rea",
+          "stars": 517000,
+          "last_push": "2026-12-30",
+          "summary": "Reverse engineer anything: inspect apps, games or websites down to binary level with evidence via MCP or agent skills [from GitHub README]",
+          "compatibility": "MCP, agent setup via npx rea-agents, Claude Code and others [from GitHub README]",
+          "caveats": "Requires local setup and trusted folder; Node.js; analysis on local artifacts [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "zhaoxuya520/reverse-skill",
+          "url": "https://github.com/zhaoxuya520/reverse-skill",
+          "stars": 47000,
+          "last_push": "2026-12-30",
+          "summary": "Cybersecurity skills router for AI agents to handle reverse engineering, APK, binary and CTF tasks with repeatable workflows [from GitHub README]",
+          "compatibility": "Claude Code, Codex, Cursor, OpenCode and compatible clients [from GitHub README]",
+          "caveats": "Sponsors listed; requires tools like Ghidra depending on route [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "LaurieWired/GhidraMCP",
+          "url": "https://github.com/LaurieWired/GhidraMCP",
+          "stars": 12400,
+          "last_push": "2026-12-30",
+          "summary": "MCP server and Ghidra plugin for LLMs to autonomously reverse engineer applications [from GitHub README]",
+          "compatibility": "MCP clients [from GitHub README]",
+          "caveats": "Requires Ghidra 12.1.4 and uv or Python [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "0x4m4/hexstrike-ai",
+          "url": "https://github.com/0x4m4/hexstrike-ai",
+          "stars": 17500,
+          "last_push": "2026-12-30",
+          "summary": "AI-powered MCP cybersecurity automation with 150+ tools and 12+ autonomous agents for pentesting [from GitHub README]",
+          "compatibility": "MCP for Claude, GPT and other agents [from GitHub README]",
+          "caveats": "Owned by OTT Cybersecurity LLC; advanced features may require setup [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "cyberkaida/reverse-engineering-assistant",
+          "url": "https://github.com/cyberkaida/reverse-engineering-assistant",
+          "stars": 1000,
+          "last_push": "2026-12-30",
+          "summary": "Ghidra MCP server (ReVa) for AI-assisted reverse engineering with context limiting [from GitHub README]",
+          "compatibility": "MCP server for Ghidra [from GitHub README]",
+          "caveats": "Requires Ghidra; context management techniques [from GitHub README]",
+          "self_promo": false
+        }
+      ],
+      "stars_read_at_utc7": "2026-12-31T09:31:00+07:00",
+      "source_file": "20261231-0931-L8.json",
+      "line": "L8",
+      "scout_generated_at_utc7": "2026-12-31T09:31:00+07:00"
+    },
     {
       "headline": "Analysis of 101k HN comments shows Claude Code sentiment fell 24 points from +19 in 2025 to -5 in H2 2026, with Codex pulling ahead and switches reversing",
       "original_url": "https://www.agenticcodingweekly.com/p/hacker-news-sentiment-towards-coding-harnesses",
