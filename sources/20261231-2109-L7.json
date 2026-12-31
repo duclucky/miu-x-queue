@@ -1,0 +1,52 @@
+{
+  "id": "20261231-2109-L7",
+  "line": "L7",
+  "generated_at_utc7": "2026-12-31T21:09:00+07:00",
+  "status": "new",
+  "items": [
+    {
+      "headline": "Claude Code creator Boris Cherny shares 12 tips on his current workflow: 95% in Projects and cloud, auto mode, verify skills, routines, and asking for harder tasks",
+      "original_url": "https://x.com/bcherny/status/2135821781680509089",
+      "secondary_urls": [],
+      "platform": "X",
+      "author": "@bcherny",
+      "published_date": "2026-12-23",
+      "metrics": {"views": 13225960, "likes": 83860, "bookmarks": 172295, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "author is the creator of Claude Code at Anthropic",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Facts stated by sources: Does 95% of work in Projects (created from Code tab in Claude desktop app) and 5% in Slack Tag; rarely uses CLI anymore. Gives Projects big tasks; Claude orchestrates subagents and bubbles up when it needs help. [from thread replies]",
+        "Runs everything in the cloud (switched ~6 months ago); local sessions only for laptop-specific tasks like debugging wifi. Claude can run unattended for hours, days or weeks. [from thread replies]",
+        "Uses auto mode for everything: a second Claude decides whether to allow tool calls (free on all plans). If it blocks wrongly, use /permissions to teach it. [from thread replies]",
+        "Gives Claude a way to test the app end-to-end (iOS simulator, Chrome extension, Docker) via a verify skill in .claude/skills/; this is the one tip that has not changed in a year. [from thread replies]",
+        "Documents product/design principles and threat models in docs/PRODUCT.md, docs/DESIGN.md, docs/SECURITY.md; threat models stop Claude from being overly conservative. Connects MCPs (GitHub, Slack, Datadog, BigQuery, Google Docs). [from thread replies]",
+        "Opinions / stances in the debate: Author states models are much more capable now so ask for bigger/harder tasks (fix all tests and keep them fixed, design and build whole systems); if it fails, try again in a month or two. [from thread replies]"
+      ],
+      "suggested_angle": "Tension between local CLI control/babysitting and cloud Projects + auto mode + self-verification for longer unattended runs; decision rule on when the trust cost of auto-approval and cloud is worth the productivity gain."
+    },
+    {
+      "headline": "Anthropic engineer Addy Osmani shares 12 practices for handing Claude Code bigger work while staying in control: teach app startup as skill, outcome prompts, Stop hooks, adversarial subagents",
+      "original_url": "https://x.com/addyosmani/status/2136723307953262903",
+      "secondary_urls": ["https://addyo.substack.com/p/how-to-hand-claude-code-bigger-work"],
+      "platform": "X",
+      "author": "@addyosmani",
+      "published_date": "2026-12-26",
+      "metrics": {"views": 1611325, "likes": 4940, "bookmarks": 14295, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "author works on Claude Code at Anthropic",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Facts stated by sources: Teach Claude how to start and test the app once (tests passing does not mean the app starts); save as a skill via /run-skill-generator. Example: demo server skill written in ~30 seconds covering startup, token, ports. [from Substack full article]",
+        "Give the whole ambitious problem instead of one fix: in a project with 12 crash reports, Claude traced 11 to two root causes, fixed and tested both. [from Substack]",
+        "Describe the outcome and a measurable target, leave the steps to Claude: CSV export of 20,000 readings went from 3.2s to ~40ms (~80x faster); Claude found 3 bottlenecks. [from Substack]",
+        "Use a Stop hook in .claude/settings.json to run tests before Claude finishes; if they fail (exit 2), it continues fixing. After 8 blocks it ends the turn. [from Substack]",
+        "Before a big job, have Claude interview you one question at a time (with its best guess); challenge conclusions with a fresh subagent that tries to disprove findings by running the code. [from Substack]",
+        "Opinions / stances in the debate: Author argues models are ready for larger delegated tasks if given verification loops, outcome specs, and human gates on hard-to-roll-back changes; keep CLAUDE.md under 200 lines. [from Substack]"
+      ],
+      "suggested_angle": "How much verification and outcome-definition is enough before handing whole problem classes to an agent; tension between micromanaging steps (safer but slower) versus measurable goals + hooks (higher leverage if the checks hold)."
+    }
+  ]
+}
