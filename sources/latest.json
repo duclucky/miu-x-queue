@@ -1,16 +1,81 @@
 {
-  "updated_at_utc7": "2026-12-31T09:36:22+07:00",
+  "updated_at_utc7": "2026-12-31T15:25:52+07:00",
   "window_days": 7,
-  "total_files_included": 14,
-  "total_items": 35,
+  "total_files_included": 15,
+  "total_items": 37,
   "by_line": {
     "L1": 6,
     "L2": 7,
+    "L3": 2,
     "L4": 4,
     "L7": 11,
     "L8": 7
   },
   "items": [
+    {
+      "headline": "Unsloth Creative Studio unifies local image, audio and video generation in one open-source desktop app",
+      "original_url": "https://x.com/UnslothAI/status/2138283930663149622",
+      "secondary_urls": [
+        "https://github.com/unslothai/unsloth"
+      ],
+      "platform": "X",
+      "author": "@UnslothAI",
+      "published_date": "2026-12-30",
+      "metrics": {
+        "views": 169950,
+        "likes": 1690,
+        "bookmarks": 1136,
+        "upvotes": null,
+        "stars": 86100
+      },
+      "self_promo": true,
+      "self_promo_note": "Yes — author's own product (official Unsloth AI account)",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Unsloth Creative Studio is a unified interface for generating and editing images, video and audio 100% locally, supporting FLUX 3, Qwen-Image, MiniMax-H3, Kokoro and more.",
+        "Works on Mac, Windows, Linux; custom kernels for fast inference and training; can deploy and access anywhere.",
+        "Install via native desktop apps from releases or unsloth.ai/download, or curl install.sh then unsloth studio, or Docker, or core pip/uv install. [from GitHub README]",
+        "Dual license: Apache 2.0 for core package, AGPL-3.0 for Studio/Desktop UI. Supports GGUF, MLX, multi-GPU, agents, MCP, browser/computer use. [from GitHub README]",
+        "Release v0.1.944-beta on Dec 30 added Creative Studio, GGUF safety scanner, >10% faster decode for Qwen4, PyTorch on-demand saving 1-2GB. [from GitHub release notes]"
+      ],
+      "suggested_angle": "Local all-in-one creative suite that replaces separate ComfyUI / Stable Diffusion / TTS setups for Chinese readers who want private image/video/audio generation without cloud costs or API keys.",
+      "source_file": "20261231-1523-L3.json",
+      "line": "L3",
+      "scout_generated_at_utc7": "2026-12-31T15:23:00+07:00"
+    },
+    {
+      "headline": "Stream Agents open-sources a Go framework for building production text, voice and video AI agents with sovereign control",
+      "original_url": "https://x.com/tschellenbach/status/2137940388937937140",
+      "secondary_urls": [
+        "https://github.com/getstream/agents"
+      ],
+      "platform": "X",
+      "author": "@tschellenbach",
+      "published_date": "2026-12-29",
+      "metrics": {
+        "views": 499396,
+        "likes": 1086,
+        "bookmarks": 201,
+        "upvotes": null,
+        "stars": 8292
+      },
+      "self_promo": true,
+      "self_promo_note": "Yes — author's own product (GetStream founder, powers their internal agents)",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Go framework for text, voice and video agents; powers all internal Agent use cases at GetStream. Previously used Python.",
+        "Focus on speed, sovereign AI (switch models, cost control, self-host), and sensible defaults for search, knowledge, skills, telephony, sandboxes, memory, persistence. [from GitHub README]",
+        "CLI setup with curl getstream.io/cli.sh then getstream agents init; SDKs for Python, Node, Go, Ruby, PHP, .NET, Rust; client SDKs for Swift, Kotlin, React, Flutter. [from GitHub README]",
+        "Includes cost controls with spend limits, built-in simulations and monitoring, HIPAA/SOC 2 compliance, free tier with $25 inference credit and quotas. [from GitHub README]",
+        "Author continues in replies: continuous AI prompt benchmarking for time and token usage; performance with custom QUIC for audio, WARP for video, Go+Redis caching. [from replies]"
+      ],
+      "suggested_angle": "Production-ready agent backend that lets readers build text/voice/video agents faster than custom Python stacks, with built-in cost control and self-host options for privacy-conscious users.",
+      "source_file": "20261231-1523-L3.json",
+      "line": "L3",
+      "scout_generated_at_utc7": "2026-12-31T15:23:00+07:00"
+    },
     {
       "headline": "Theme: reverse engineering and binary analysis tools a bot user can install",
       "original_url": "https://github.com/morluto/rea",
