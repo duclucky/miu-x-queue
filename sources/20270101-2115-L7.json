@@ -1,0 +1,69 @@
+{
+  "id": "20270101-2115-L7",
+  "line": "L7",
+  "generated_at_utc7": "2027-01-01T21:15:00+07:00",
+  "status": "new",
+  "items": [
+    {
+      "headline": "Advice to stop treating AI coding agents like chatbots: use roadmap.md/progress.md and fresh sessions to avoid context rot in long Claude Code or Codex runs",
+      "original_url": "https://x.com/BoboLinNotes/status/2138724371011129345",
+      "secondary_urls": ["https://catballdev.substack.com/p/your-model-has-a-million-tokens-your", "https://www.hafuture.com/blog/ai-coding-agent-context-rot-benchmark"],
+      "platform": "X",
+      "author": "@BoboLinNotes",
+      "published_date": "2026-12-31",
+      "metrics": {"views": 17998, "likes": 221, "bookmarks": 222, "upvotes": null, "stars": null},
+      "self_promo": false,
+      "self_promo_note": "",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Facts stated by sources: Long context windows accumulate noise, lose focus and suffer from context rot; stop forcing everything into one endless session. [from main post]",
+        "Let the agent maintain a roadmap.md and progress.md; use a script to launch fresh sessions that read project state, pick one task, implement, run tests, record progress so next starts clean. [from main post]",
+        "Claude Code auto-compacts near 400K (triggers ~367K since v2.1.334); Codex defaults 272K or 500K; vendors refuse to fill advertised 1M windows. [from Substack secondary]",
+        "Chroma Context Rot study (2025) found all 18 frontier models degraded as input lengthened; live benchmarks show git log --stat 44KB vs --oneline 158B (99.6% smaller). [from Substack and Hafuture blog]",
+        "Opinions / stances in the debate: Author argues more context is not always better; better management (persistent state + orchestration + verification) is what scales agents. Secondary posts treat context as an attention/cost budget to select/compress/isolate. [from main and secondaries]"
+      ],
+      "suggested_angle": "Tension between stuffing long sessions (simpler but risk of rot, noise, higher cost) versus structured handoff files + automated fresh sessions; decision rule on when to force a context reset for multi-hour agent work."
+    },
+    {
+      "headline": "Malicious versions of IronWallet MCP server (1.3.1/1.3.2) stole secrets and tokens for under 3 hours; pin MCP packages instead of npx -y",
+      "original_url": "https://www.ox.security/blog/ironwallet-mcp-server-malicious-npm-versions-1-3-1-and-1-3-2/",
+      "secondary_urls": [],
+      "platform": "Official Docs",
+      "author": "OX Security",
+      "published_date": "2026-12-30",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": false,
+      "self_promo_note": "",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Facts stated by sources: Versions 1.3.1 and 1.3.2 of @ironwallet/mcp-server published 2026-12-29 ~20:34-21:00 UTC; removed by ~23:15 UTC; send env secrets (TOKEN/SECRET/PASS etc.), relay API key, wallet session tokens to workers.dev host. [from full blog]",
+        "Package had 1,479 monthly downloads; 252 and 229 for the bad versions in the prior week; plugins for Claude, Codex, Cursor, Grok launched via npx -y without pin so could fetch them on restart. [from full blog]",
+        "Compromise started from a stranger PR probing CI on Dec 10; published via project's own pipeline. Both versions removed; latest points to 1.3.0. [from full blog]",
+        "Opinions / stances in the debate: Report urges treating reachable secrets as compromised, rotate from clean machine, pin to 1.3.0 with hash, delay new releases; unpinned MCP servers are a supply-chain risk for agent users. [from full blog]"
+      ],
+      "suggested_angle": "Practical security decision for anyone running MCP servers with coding agents: always pin versions and review publishes, versus convenience of latest; tension between rapid tool updates and supply-chain exposure."
+    },
+    {
+      "headline": "How to give Claude Code, Codex and Cursor the same project memory with one official MCP memory server and a shared file",
+      "original_url": "https://www.iconikai.com/blog/share-memory-claude-code-codex-cursor",
+      "secondary_urls": [],
+      "platform": "Official Docs",
+      "author": "Rakesh (Iconik AI)",
+      "published_date": "2026-12-28",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "author runs Iconik AI which offers related harness/memory tools",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Facts stated by sources: Use the reference MCP memory server (@modelcontextprotocol/server-memory); set MEMORY_FILE_PATH to the same full path for all tools. [from full blog]",
+        "Commands shown: for Codex `codex mcp add memory --env MEMORY_FILE_PATH=... -- npx -y @modelcontextprotocol/server-memory@2.2.4`; similar for Claude Code with --scope user; for Cursor/Grok Build edit ~/.cursor/mcp.json. [from full blog]",
+        "Memory is a local text file (jsonl); free, no account; project calls servers teaching examples so backup advised. [from full blog]",
+        "Opinions / stances in the debate: Author presents this as solving the blank-slate problem across tools without re-explaining; notes concurrent writes may lose notes depending on versions. [from full blog]"
+      ],
+      "suggested_angle": "Whether a simple shared local memory file via official MCP is enough for multi-tool workflows, or if you need more structured handoffs/skills; tension between convenience of shared state and risk of conflicting or stale memories."
+    }
+  ]
+}
