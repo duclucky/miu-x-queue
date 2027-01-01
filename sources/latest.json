@@ -1,17 +1,111 @@
 {
-  "updated_at_utc7": "2027-01-01T09:32:18+07:00",
+  "updated_at_utc7": "2027-01-01T12:08:06+07:00",
   "window_days": 7,
-  "total_files_included": 19,
-  "total_items": 44,
+  "total_files_included": 20,
+  "total_items": 47,
   "by_line": {
     "L1": 8,
-    "L2": 7,
+    "L2": 10,
     "L3": 2,
     "L4": 7,
     "L7": 12,
     "L8": 8
   },
   "items": [
+    {
+      "headline": "Miles Deutscher shares a 5-step AI UGC playbook for 2027 with exact tools, portfolio method, workflow and paths to $3k-$30k/mo retainers or in-house roles",
+      "original_url": "https://x.com/milesdeutscher/status/2137160341155181011",
+      "secondary_urls": [],
+      "platform": "X",
+      "author": "@milesdeutscher",
+      "published_date": "2026-12-27",
+      "metrics": {
+        "views": 40813,
+        "likes": 231,
+        "bookmarks": 594,
+        "upvotes": null,
+        "stars": null
+      },
+      "self_promo": false,
+      "self_promo_note": "No — third-party educational playbook, author runs agency but post shares free roadmap",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Step 1: Learn 3 core tools in order — Muse for realistic AI influencer/talking-head UGC, Seedance for animated/product demo/stylized motion, Claude for scripting, motion graphics, captions and editing. Don't chase 50 apps.",
+        "Step 2: Build public portfolio — pick 3 brands already running paid ads (check Meta Ad Library), remake their best ad as 3 short 15-sec spec videos using the tools, post publicly on X/TikTok/Reels and tag brands.",
+        "Step 3: Repeatable system — Grok Bot always-on scanner + Meta Ad Library to spot winning formats daily; Muse + Seedance for base footage; Claude to script hooks, generate graphics/captions/edits; output 5+ hook variations by swapping first 3 seconds.",
+        "Step 4 paths: Brand retainers $3K-$6K/mo by DMing 20 active spenders a finished 15-sec spec then $1k-$2k test pack to monthly; own organic pages for affiliate/product/email; Head of Content role up to $30k/mo using portfolio as proof (author had employee offered that).",
+        "Step 5 math: Stage 1 (mo 1-2) 2 paid test packs $3k; Stage 2 (mo 2-4) 2 retainers $6k-$10k/mo; Stage 3 (mo 4+) 4-5 retainers $20k-$30k/mo. Tool stack ~$200-$300/mo, 90%+ gross margin. Numbers are author's observed paths."
+      ],
+      "suggested_angle": "Zero-to-one AI UGC system with the exact 3-tool stack and portfolio-to-retainer steps so a reader can make 3 spec videos this week and start DMing brands.",
+      "source_file": "20270101-1206-L2.json",
+      "line": "L2",
+      "scout_generated_at_utc7": "2027-01-01T12:06:00+07:00"
+    },
+    {
+      "headline": "BigName Miracle outlines how to build a faceless YouTube channel using Claude AI with niche selection, script prompts, tool stack and growth rules, self-reported high RPM potential",
+      "original_url": "https://x.com/BigName_Miracle/status/2136711373409181941",
+      "secondary_urls": [
+        "https://x.com/i/article/2136704976520876032"
+      ],
+      "platform": "X",
+      "author": "@BigName_Miracle",
+      "published_date": "2026-12-26",
+      "metrics": {
+        "views": 67739,
+        "likes": 102,
+        "bookmarks": 209,
+        "upvotes": null,
+        "stars": null
+      },
+      "self_promo": false,
+      "self_promo_note": "No — third-party guide, ends with follow ask but no paid product",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Choose high-earning niches: Finance, Technology, Business, Luxury, Documentaries for better ad rates and interest.",
+        "Use Claude with specific prompt for curiosity-driven scripts with strong hooks and storytelling; fact-check outputs.",
+        "Tool stack: Claude for research/scripts, ElevenLabs for voiceovers, Midjourney/Flux for visuals, Runway/Pika for video gen, CapCut/Premiere for editing. One person can run full production.",
+        "Growth rules: Win first 5 seconds with shocking stats/questions/discoveries; batch create multiple videos weekly; optimize titles, thumbnails, hooks, pacing for CTR.",
+        "Self-reported revenue example: 5M views could generate $25k-$50k at $5-$10 per 1,000 views (varies by niche/audience/location). AI handles repetitive work; success needs strategy and continuous improvement, not just uploading."
+      ],
+      "suggested_angle": "Practical Claude-centric stack and first-5-seconds rules for starting a faceless YouTube channel in high-RPM niches without showing face or hiring a team.",
+      "source_file": "20270101-1206-L2.json",
+      "line": "L2",
+      "scout_generated_at_utc7": "2027-01-01T12:06:00+07:00"
+    },
+    {
+      "headline": "AI Agency Inner Circle publishes a 180-day plan to build a $500K/year AI consultancy with phased outreach, tiered pricing and math for 12 builds plus maintenance",
+      "original_url": "https://x.com/AiInnerCircle/status/2137965514102104509",
+      "secondary_urls": [
+        "https://x.com/i/article/2137963669937852416"
+      ],
+      "platform": "X",
+      "author": "@AiInnerCircle",
+      "published_date": "2026-12-29",
+      "metrics": {
+        "views": 51241,
+        "likes": 292,
+        "bookmarks": 1137,
+        "upvotes": null,
+        "stars": null
+      },
+      "self_promo": true,
+      "self_promo_note": "Yes — author's own community and paid Operators Workshop (Jan 17-20 2027)",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Projected $531k: 12 builds/year at $30k = $360k; 20 audits at $3k = $36k; maintenance for 9 clients at $3k/mo for 45 months = $135k. Based on 99 interviews with agency owners.",
+        "2027 adjustments: clients can build agents themselves so offers need paid audits ($3k-$15k), mandatory training ($9.5k-$25k), required maintenance. Pricing tiers by company revenue: $2M-$10M audit $2.5-3.5k / build $20-35k / maint $2.5-4k mo; higher for larger.",
+        "Phase 1 (days 1-14): one buyer type ($2M+), problem hook, paid first step, one channel, one proven result. Phase 2 (15-45): high-volume outreach (e.g. 35k-110k cold emails/mo) for 1+ qualified call/week.",
+        "Phase 3 (46-90): discovery calls, live proposals including training/maintenance, price at 10-20% of problem cost, first build by day 90. Phase 4-5: deliver in 8-10 weeks, keep outreach, stack recurring, one new build/month.",
+        "Common failures: selling only builds, quitting early, low outreach volume, targeting under $2M companies, pausing outreach while delivering, not booking next steps. Checklist emphasizes daily activity."
+      ],
+      "suggested_angle": "Phased 180-day math and outreach volume for an AI agency targeting $2M+ companies so readers can see the exact buyer, pricing and activity levels needed instead of generic 'start an agency' advice.",
+      "source_file": "20270101-1206-L2.json",
+      "line": "L2",
+      "scout_generated_at_utc7": "2027-01-01T12:06:00+07:00"
+    },
     {
       "headline": "Theme: diagram and visualization skills a bot user can install",
       "original_url": "https://github.com/cathrynlavery/diagram-design",
