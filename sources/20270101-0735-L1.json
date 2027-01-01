@@ -1,0 +1,50 @@
+{
+  "id": "20270101-0735-L1",
+  "line": "L1",
+  "generated_at_utc7": "2027-01-01T07:35:00+07:00",
+  "status": "new",
+  "items": [
+    {
+      "headline": "Grok Build 1.0.123 (Dec 30): Inline image previews in terminals like Kitty/Ghostty, thinking blocks hidden by default, and sessions on older Linux distros",
+      "original_url": "https://x.ai/cli/changelogs/1.0.123.external.md",
+      "secondary_urls": ["https://grok.com/product/build/changelog"],
+      "platform": "Official Docs",
+      "author": "xAI",
+      "published_date": "2026-12-30",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "Yes — author's own product (official vendor page)",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "In Grok Build 2.0, image files embedded in chat replies show an inline preview in terminals such as Kitty, Ghostty and WezTerm, and clicking the preview opens the image. [from changelog]",
+        "In Grok Build 2.0, thinking blocks are hidden by default; turn on \"Show thinking blocks\" in /settings to see them again. [from changelog]",
+        "In Grok Build 2.0, sessions start on Alpine, NixOS and Linux distributions with a glibc older than 2.28. [from changelog]",
+        "Remote Control chats started from your phone work again, without the \"Sign in required\" error. Cloud sessions show their subagents again, live and after you reopen the session. [from changelog]",
+        "On Windows, the first launch of a new Grok Build 2.0 version waits up to 5 seconds when another program, such as an antivirus scanner, holds its files. [from changelog]"
+      ],
+      "suggested_angle": "Small but usable CLI quality-of-life fixes in Grok Build 2.0: hide thinking noise by default, preview images without leaving the terminal, and run on more Linux setups."
+    },
+    {
+      "headline": "Google Antigravity CLI v1.6.5–v1.6.7 (Dec 29–31): Faster streaming for headless runs, more responsive Remote Control, and dozens of stability fixes",
+      "original_url": "https://discuss.ai.google.dev/t/antigravity-cli-updates-v1-6-5-v1-6-6-faster-streaming-remote-control-and-stability-fixes/219821",
+      "secondary_urls": ["https://github.com/google-antigravity/antigravity-cli/releases"],
+      "platform": "Official Docs",
+      "author": "Rehat_Chugh (Google)",
+      "published_date": "2026-12-30",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "Yes — author's own product (official vendor announcement)",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Remote Control over WebRTC is more responsive on slow or congested connections by prioritizing small interactive actions and active streams ahead of bulk background syncs. [from official post]",
+        "Headless -p and --input-format stream-json runs now stream response text as it arrives instead of pacing through the typing animation, and unauthenticated runs fail immediately with a clear agy login prompt. [from official post]",
+        "v1.6.7 (released 31 Dec): Added --hidden and --agent filters to agy conversations clean; improved memory usage for deletions; fixed long conversations dropping steps and clipboard paste on Windows. [from GitHub releases]",
+        "Fixed local workspaces opened through symlinks or Windows directory junctions being treated as outside the workspace during accept-edits and auto mode file writes. [from official post]",
+        "Fixed direct GEMINI_API_KEY sessions dropping prior-turn thinking on thinking-capable Gemini models, and fixed streamed responses with growing citations keeping duplicate entries. [from official post]"
+      ],
+      "suggested_angle": "Practical speed and reliability upgrades for Antigravity CLI power users who rely on Remote Control or long headless agent runs."
+    }
+  ]
+}
