@@ -1,17 +1,81 @@
 {
-  "updated_at_utc7": "2027-01-01T12:08:06+07:00",
+  "updated_at_utc7": "2027-01-01T15:25:13+07:00",
   "window_days": 7,
-  "total_files_included": 20,
-  "total_items": 47,
+  "total_files_included": 21,
+  "total_items": 49,
   "by_line": {
     "L1": 8,
     "L2": 10,
-    "L3": 2,
+    "L3": 4,
     "L4": 7,
     "L7": 12,
     "L8": 8
   },
   "items": [
+    {
+      "headline": "Agent-Reach gives AI agents free read-only access to 14 platforms including Xiaohongshu, Bilibili, Reddit and YouTube via one CLI with zero API fees",
+      "original_url": "https://x.com/wuyi_ai/status/2136732288251764952",
+      "secondary_urls": [
+        "https://github.com/Panniantong/Agent-Reach"
+      ],
+      "platform": "X",
+      "author": "@wuyi_ai",
+      "published_date": "2026-12-26",
+      "metrics": {
+        "views": 387738,
+        "likes": 1416,
+        "bookmarks": 3265,
+        "upvotes": null,
+        "stars": 131900
+      },
+      "self_promo": false,
+      "self_promo_note": "No — third-party (post by @wuyi_ai, not the repo owner Panniantong)",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "Local free MIT version: send to your agent the install prompt with the docs/install.md link; agent handles uv and setup. [from GitHub README]",
+        "Read-only by design; login state stays local on your machine, never uploaded. Supports Claude Code, Codex, Cursor, OpenClaw. [from GitHub README]",
+        "14 platforms: default no-login for Bilibili, V2EX, GitHub, YouTube, Web; optional for XiaoHongShu, Reddit, etc.; experimental for Twitter. [from GitHub README]",
+        "Last push Dec 28 2026; stars 131.9k; actively maintained with Claude Code plugin. [from GitHub page]"
+      ],
+      "suggested_angle": "Practical free way for Chinese readers to let Claude Code or Muse pull full posts, comments and subtitles from Xiaohongshu, Bilibili and Reddit without API keys or paid scrapers.",
+      "source_file": "20270101-1524-L3.json",
+      "line": "L3",
+      "scout_generated_at_utc7": "2027-01-01T15:24:00+07:00"
+    },
+    {
+      "headline": "LastKV open-sources extreme KV cache compression claiming 90% GPU memory cut and 4.49x throughput at 1M context while retaining 95.5% scores",
+      "original_url": "https://www.reddit.com/r/LocalLLaMA/comments/1yxzezk/cai_zefan_the_chinese_researcher_who_claimed_to/",
+      "secondary_urls": [
+        "https://github.com/Zefan-Cai/LastKV"
+      ],
+      "platform": "Reddit",
+      "author": "u/MundanePercentage674",
+      "published_date": "2026-12-31",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "bookmarks": null,
+        "upvotes": 1479,
+        "stars": 800
+      },
+      "self_promo": false,
+      "self_promo_note": "No — third-party (Reddit post, not the repo owner Zefan-Cai)",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Cai Zefan open-sourced LastKV claiming complete solution to KV Cache challenge: Global KV Cache GPU memory usage reduced by 90%, retains 95.5% of original model average benchmark score, throughput with million-token context reaches 4.49× the original.",
+        "Unified PyTorch + Triton library for 1-layer shared KV cache inference and training across 3D, video and LLMs; supports up to 41x compression. [from GitHub README]",
+        "Install with pip install -e . ; vLLM plugin available; checkpoints on Hugging Face. [from GitHub README]",
+        "Last push Dec 30 2026; MIT license (with some Apache overlays); not archived, not a fork. [from GitHub page]",
+        "Reddit post has 1479 upvotes; comments note some claims may be conditional and quality tradeoffs. [from replies]"
+      ],
+      "suggested_angle": "For local LLM users on limited VRAM, a new open-source KV compression method that could enable much longer context on consumer GPUs, with the usual caveats on exact quality retention.",
+      "source_file": "20270101-1524-L3.json",
+      "line": "L3",
+      "scout_generated_at_utc7": "2027-01-01T15:24:00+07:00"
+    },
     {
       "headline": "Miles Deutscher shares a 5-step AI UGC playbook for 2027 with exact tools, portfolio method, workflow and paths to $3k-$30k/mo retainers or in-house roles",
       "original_url": "https://x.com/milesdeutscher/status/2137160341155181011",
