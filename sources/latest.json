@@ -1,17 +1,81 @@
 {
-  "updated_at_utc7": "2027-01-01T15:25:13+07:00",
+  "updated_at_utc7": "2027-01-01T18:05:53+07:00",
   "window_days": 7,
-  "total_files_included": 21,
-  "total_items": 49,
+  "total_files_included": 22,
+  "total_items": 51,
   "by_line": {
     "L1": 8,
     "L2": 10,
     "L3": 4,
-    "L4": 7,
+    "L4": 9,
     "L7": 12,
     "L8": 8
   },
   "items": [
+    {
+      "headline": "TimoScout AI Jobs Report updated 1 Jan 2027 lists 3,846 open AI jobs at 1,348 employers with LLMs/agents/Python as top skills and US pay typically $180k-$250k",
+      "original_url": "https://www.timoscout.com/ai-jobs-report",
+      "secondary_urls": [
+        "https://www.timoscout.com/jobs"
+      ],
+      "platform": "Official Docs",
+      "author": "TimoScout",
+      "published_date": "2027-01-01",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "bookmarks": null,
+        "upvotes": null,
+        "stars": null
+      },
+      "self_promo": true,
+      "self_promo_note": "Yes — own job aggregator compiling the report from career sites",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Updated 1 Jan 2027: 3,846 open AI jobs at 1,348 employers across 63 countries.",
+        "Remote share 25%. Top skills by share of jobs: LLMs and generative AI 58%, AI agents 56%, Python 46%.",
+        "US jobs that publish pay show typical range $180k to $250k a year. Example role ranges: AI Engineering $176k-$250k, AI Leadership $225k-$300k.",
+        "Top companies: Amazon 302 jobs, Anthropic 78, OpenAI 77, JPMorgan Chase 72.",
+        "Seniority: Mid-level 37% (1,437 jobs), Lead or manager 21%, Senior 19%."
+      ],
+      "suggested_angle": "Use the skill frequencies (LLMs 58%, agents 56%, Python 46%) and advertised US pay bands to prioritize resume keywords and set realistic salary targets while scanning the 3,846 current openings.",
+      "source_file": "20270101-1803-L4.json",
+      "line": "L4",
+      "scout_generated_at_utc7": "2027-01-01T18:03:00+07:00"
+    },
+    {
+      "headline": "AI Career Atlas January 2027 Hiring Index shows 8,896 open roles at 77 AI companies (4,717 technical), down 313 vs December, with Python in 48% of technical postings",
+      "original_url": "https://aicareeratlas.com/index/",
+      "secondary_urls": [
+        "https://aicareeratlas.com/"
+      ],
+      "platform": "Official Docs",
+      "author": "AI Career Atlas",
+      "published_date": "2027-01-01",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "bookmarks": null,
+        "upvotes": null,
+        "stars": null
+      },
+      "self_promo": true,
+      "self_promo_note": "Yes — site’s own monthly hiring index measured from company job boards",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "As of 1 January 2027: 8,896 open roles at 77 AI companies, 4,717 technical.",
+        "Against December 2026 among 75 companies measured both months: −313 openings. Software Eng 1,342 (−124), FDE/Applied 1,048 (−38), Infra/Hardware 1,007 (−52).",
+        "Skills share of technical postings: Python 48% (±0 pt), LLMs 27% (+1), Evals 22% (+1), Agents 22% (+1), Kubernetes 18%.",
+        "Posted base examples: Software Eng $200K–$294K (63% disclose), Research Engineer $225K–$423K (57% disclose).",
+        "Data read from public job boards (Ashby, Greenhouse, Lever); reposts count once; issue frozen on publication."
+      ],
+      "suggested_angle": "Track the month-over-month drop in openings at tracked AI companies while still targeting the dominant technical families and the skills (Python, LLMs, evals, agents) that appear most often in current postings.",
+      "source_file": "20270101-1803-L4.json",
+      "line": "L4",
+      "scout_generated_at_utc7": "2027-01-01T18:03:00+07:00"
+    },
     {
       "headline": "Agent-Reach gives AI agents free read-only access to 14 platforms including Xiaohongshu, Bilibili, Reddit and YouTube via one CLI with zero API fees",
       "original_url": "https://x.com/wuyi_ai/status/2136732288251764952",
