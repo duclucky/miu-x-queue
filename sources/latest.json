@@ -1,17 +1,110 @@
 {
-  "updated_at_utc7": "2027-01-01T07:37:21+07:00",
+  "updated_at_utc7": "2027-01-01T09:32:18+07:00",
   "window_days": 7,
-  "total_files_included": 18,
-  "total_items": 43,
+  "total_files_included": 19,
+  "total_items": 44,
   "by_line": {
     "L1": 8,
     "L2": 7,
     "L3": 2,
     "L4": 7,
     "L7": 12,
-    "L8": 7
+    "L8": 8
   },
   "items": [
+    {
+      "headline": "Theme: diagram and visualization skills a bot user can install",
+      "original_url": "https://github.com/cathrynlavery/diagram-design",
+      "secondary_urls": [],
+      "platform": "GitHub",
+      "author": "cathrynlavery",
+      "published_date": "2026-04-16",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "bookmarks": null,
+        "upvotes": null,
+        "stars": null
+      },
+      "self_promo": false,
+      "self_promo_note": "",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "diagram-design produces editorial self-contained HTML+SVG diagrams with 54 types and brand matching, no Mermaid slop [from GitHub README]",
+        "drawio-skill generates editable .drawio from natural language, code, Terraform, SQL or OpenAPI with incremental sync and CI checks [from GitHub README]",
+        "lieflat-charts turns data into polished interactive HTML charts or reports with Lupi/Glance styles [from GitHub README]",
+        "effective-html provides skills for self-contained HTML diagrams, wireframes and prototypes [from GitHub README]",
+        "graphify and Understand-Anything turn codebases into interactive knowledge graphs for query and exploration [from GitHub READMEs]"
+      ],
+      "suggested_angle": "Bot users can paste these links so Muse or Grok Bot produces clean, editable diagrams or visual code maps instead of generic boxes or long text descriptions.",
+      "repos": [
+        {
+          "repo": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "stars": 85004,
+          "last_push": "2027-01-01",
+          "summary": "Editorial diagrams as one self-contained HTML + SVG file with 54 types, no shadows, no Mermaid slop [from GitHub README]",
+          "compatibility": "Claude Code, Codex, Cursor, Qoder, GitHub Copilot, Factory Droid, Pi via npx skills add or plugin marketplace [from GitHub README]",
+          "caveats": "None stated for API key; optional doctor; LittleMight company listings [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "Agents365-ai/drawio-skill",
+          "url": "https://github.com/Agents365-ai/drawio-skill",
+          "stars": 11554,
+          "last_push": "2026-12-31",
+          "summary": "Turns natural language, code, Terraform/K8s, SQL, OpenAPI into editable .drawio with incremental sync, multi-view, CI tests [from GitHub README]",
+          "compatibility": "Claude Code, Cursor, Copilot, Codex, Hermes and Agent Skills hosts; optional MCP [from GitHub README]",
+          "caveats": "Requires draw.io desktop CLI; Graphviz optional; MITNC-1.0 [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "larashero3-dotcom/lieflat-charts",
+          "url": "https://github.com/larashero3-dotcom/lieflat-charts",
+          "stars": 7301,
+          "last_push": "2026-12-31",
+          "summary": "Data visualization Skill for polished interactive HTML charts, PPT or reports with Lupi/Glance styles [from GitHub README]",
+          "compatibility": "Claude Code, Codex and SKILL.md compatible agents via npx skills add [from GitHub README]",
+          "caveats": "PolyForm Noncommercial; full pack with more templates is paid [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "plannotator/effective-html",
+          "url": "https://github.com/plannotator/effective-html",
+          "stars": 4542,
+          "last_push": "2027-01-01",
+          "summary": "Agent skills for self-contained HTML artifacts including architecture/sequence diagrams, wireframes, prototypes [from GitHub README]",
+          "compatibility": "Claude Code, Codex via npx skills add or plugin [from GitHub README]",
+          "caveats": "None stated for API key [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "Graphify-Labs/graphify",
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "stars": 167597,
+          "last_push": "2027-01-01",
+          "summary": "Turns codebase into queryable knowledge graph with interactive graph.html, every edge explained, local AST [from GitHub README]",
+          "compatibility": "Claude Code, Cursor, Codex, Gemini CLI and 20+ via graphify install [from GitHub README]",
+          "caveats": "Python 3.11+ and uv/pipx; optional paid cloud [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "KnowifyLab/Understand-Anything",
+          "url": "https://github.com/KnowifyLab/Understand-Anything",
+          "stars": 98572,
+          "last_push": "2027-01-01",
+          "summary": "Analyzes codebase into interactive knowledge graph dashboard with summaries, tours, domain views [from GitHub README]",
+          "compatibility": "Claude Code plugin, Codex, Cursor, Copilot, Gemini CLI via marketplace or install script [from GitHub README]",
+          "caveats": "curl|bash install script; initial analysis token-heavy; optional paid Cloud from $5/mo [from GitHub README]",
+          "self_promo": false
+        }
+      ],
+      "stars_read_at_utc7": "2027-01-01T09:31:00+07:00",
+      "source_file": "20270101-0931-L8.json",
+      "line": "L8",
+      "scout_generated_at_utc7": "2027-01-01T09:31:00+07:00"
+    },
     {
       "headline": "Grok Build 1.0.123 (Dec 30): Inline image previews in terminals like Kitty/Ghostty, thinking blocks hidden by default, and sessions on older Linux distros",
       "original_url": "https://x.ai/cli/changelogs/1.0.123.external.md",
