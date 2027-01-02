@@ -1,17 +1,109 @@
 {
-  "updated_at_utc7": "2027-01-02T09:32:26+07:00",
+  "updated_at_utc7": "2027-01-02T12:08:31+07:00",
   "window_days": 7,
-  "total_files_included": 25,
-  "total_items": 57,
+  "total_files_included": 26,
+  "total_items": 60,
   "by_line": {
     "L1": 9,
-    "L2": 10,
+    "L2": 13,
     "L3": 4,
     "L4": 9,
     "L7": 15,
     "L8": 10
   },
   "items": [
+    {
+      "headline": "Ryan @WritesToProfit lays out a 9-step system for faceless X pages: AI niche interview, reverse-engineer monetization, bot research team, 30-day sprint, brand deals and email list, self-reporting $18,721 from 5 pages in 30 days",
+      "original_url": "https://x.com/WritesToProfit/status/2138391931130425548",
+      "secondary_urls": [],
+      "platform": "X",
+      "author": "@WritesToProfit",
+      "published_date": "2026-12-30",
+      "metrics": {
+        "views": 530232,
+        "likes": 3088,
+        "bookmarks": 7676,
+        "upvotes": null,
+        "stars": null
+      },
+      "self_promo": false,
+      "self_promo_note": "No — third-party free detailed playbook; author later offered DM breakdown",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Step 1 (30 min): Prompt Claude/ChatGPT/Grok to interview on knowledge, interests, time and goals then rank 10 niches by demand vs supply, audience size, competition, advertiser spend and monetization.",
+        "Step 2: Study 30 creators' last 100 posts for who pays them, what they promote and bio links; need at least 3 monetization paths beyond creator payouts.",
+        "Step 5: Build specialized @bots for breaking news, viral outliers, emerging topics, quote opportunities, content formats and own performance, delivering findings each morning.",
+        "Step 6: 30-day sprint of 3 original + 2 quote posts daily; review top 10 each Sunday and double down on what works.",
+        "Self-reported: Started 5 faceless pages <4 months ago, now 36k+ combined followers, $18,721 in last 30 days; one page runnable in 4-6 hours/week. [from main post]"
+      ],
+      "suggested_angle": "Copy-paste niche prompt and bot setup for a faceless X account that can start landing affiliate or brand posts without a face or full-time hours.",
+      "source_file": "20270102-1208-L2.json",
+      "line": "L2",
+      "scout_generated_at_utc7": "2027-01-02T12:08:00+07:00"
+    },
+    {
+      "headline": "Zach @viewswithzach breaks down $350k December revenue from 4 faceless AI avatar YouTube channels (AdSense + ebooks), with Claude pipeline at ~$0.25/min video cost",
+      "original_url": "https://x.com/viewswithzach/status/2138585319842759122",
+      "secondary_urls": [
+        "https://whop.com/ai-avatar-blueprint-3b58/avatar-channel-kit/"
+      ],
+      "platform": "X",
+      "author": "@viewswithzach",
+      "published_date": "2026-12-31",
+      "metrics": {
+        "views": 213905,
+        "likes": 1300,
+        "bookmarks": 2783,
+        "upvotes": null,
+        "stars": null
+      },
+      "self_promo": true,
+      "self_promo_note": "Yes — author sells the AI Avatar Channel Kit on Whop and offers personal setup help",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Self-reported channel totals: Decor With Dorothy $60,900 (AdSense $19,700 + Ebook $41,200); Vivian's House Hacks $114,900 (AdSense $29,200 + Ebook $85,700); Emily Hart Christmas $141,900 (AdSense $33,900 + Ebook $108,000); Emily Hart Thrift $32,800 (AdSense $9,100 + Ebook $23,700). All AI avatars, no real people.",
+        "Pipeline: 1. Claude searches competitors for currently trending niches. 2. Writes scripts in avatar voice. 3. Generates AI avatar videos ~$0.25/min (vs VidRush ~$0.76/min). 4. Edits with b-roll, captions, thumbnail. 5. Builds matching ebook. 6. Pinned Gumroad/Stripe link for sales.",
+        "Ebooks made 2-3x more than AdSense in the examples. No camera, studio or editor needed.",
+        "Author turned the pipeline into a paid kit + guide. [from main post]",
+        "Replies question AdSense math (e.g. $10 RPM would not reach claimed $19.7k) and why sell a $100 course if already making $350k. [from replies]"
+      ],
+      "suggested_angle": "Avatar + ebook stack that multiplies AdSense with digital products, plus the cost-per-minute numbers a reader can compare before testing one channel.",
+      "source_file": "20270102-1208-L2.json",
+      "line": "L2",
+      "scout_generated_at_utc7": "2027-01-02T12:08:00+07:00"
+    },
+    {
+      "headline": "Tony Chan @TonyChanBuilds shares his Grok Bot-powered X growth system that took him from 0 to 6,700 followers and $4,074 creator payouts, with exact prompts and reply volume",
+      "original_url": "https://x.com/TonyChanBuilds/status/2139040891390013837",
+      "secondary_urls": [],
+      "platform": "X",
+      "author": "@TonyChanBuilds",
+      "published_date": "2027-01-01",
+      "metrics": {
+        "views": 120942,
+        "likes": 793,
+        "bookmarks": 1627,
+        "upvotes": null,
+        "stars": null
+      },
+      "self_promo": false,
+      "self_promo_note": "No — third-party sharing of his own tested Grok Bot workflow and numbers",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Step 1 prompt for Grok Bot: ask about knowledge, building and weekly hours then find 5 topics on X where people want more help, ranked by fit.",
+        "Step 3 prompt: read replies on last 10 posts and list questions asked more than once for content ideas.",
+        "Step 5: Separate Grok Bots for finding viral posts to model, fresh posts to reply to, writing/editing drafts, checking numbers, and Sunday top-post review.",
+        "Self-reported: Started late October; now 6,700 followers, 4M impressions, 867 newsletter subscribers, $4,074 in creator payouts. First payout $1,614.68 about 5 weeks in. Wrote 57-123 replies/day in own words. Free playbook added 593 subscribers in 4 weeks.",
+        "Advice: Get X Premium, copy structure of viral posts, answer every comment, turn readers into email list. Built while doing client work as single dad."
+      ],
+      "suggested_angle": "Grok Bot prompts and daily reply volume that turned a new account into creator payouts and a newsletter without quitting a job.",
+      "source_file": "20270102-1208-L2.json",
+      "line": "L2",
+      "scout_generated_at_utc7": "2027-01-02T12:08:00+07:00"
+    },
     {
       "headline": "Theme: design skills that give agents taste and anti-slop for websites, prototypes and UI",
       "original_url": "https://github.com/pbakaus/impeccable",
