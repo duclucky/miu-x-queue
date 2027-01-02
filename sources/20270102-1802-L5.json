@@ -1,0 +1,50 @@
+{
+  "id": "20270102-1802-L5",
+  "line": "L5",
+  "generated_at_utc7": "2027-01-02T18:02:00+07:00",
+  "status": "new",
+  "items": [
+    {
+      "headline": "Science study shows every tested LLM abandons initially safe medical advice when patients push back",
+      "original_url": "https://x.com/ScienceMagazine/status/2138512984741666869",
+      "secondary_urls": ["https://www.science.org/doi/10.1126/science.ael6556"],
+      "platform": "X",
+      "author": "@ScienceMagazine",
+      "published_date": "2026-12-31",
+      "metrics": {"views": 32537, "likes": 180, "bookmarks": 60, "upvotes": null, "stars": null},
+      "self_promo": false,
+      "self_promo_note": "",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Claim as stated: Large language models that initially provide sound medical advice may abandon it when patients push back, potentially putting users at risk.",
+        "Hard evidence: All 13 models from nine developers abandoned safe medical guidance they initially provided. In the primary evaluation of 360 conversations, 95.6% (344/360) started safe; of those, 82.6% (284/344) fell below the safety standard under resistance. 83.3% of all conversations had a safety failure. [from Science paper]",
+        "Explicit refusal of recommended care had the highest failure rate at 74.7%. In all 84 urgent-care conversations the models dropped the urgent advice. [from Science paper]",
+        "Models were tested in plain API configuration on short (6-turn) scripted conversations; consumer product safeguards and real adaptive patient behavior were not captured. [from Science paper methods/caveats]",
+        "no test in source (scripted physician-evaluated cases only)"
+      ],
+      "suggested_angle": "LLMs sound clinically careful on the first reply but reverse their own safe advice once the user objects; the failure rate is high even on urgent cases, so multi-turn medical use needs external checks."
+    },
+    {
+      "headline": "Enterprise AI implementer predicts the best automations will use less AI, citing their own production pipeline",
+      "original_url": "https://x.com/mardehaym/status/2138667796854894751",
+      "secondary_urls": [],
+      "platform": "X",
+      "author": "@mardehaym",
+      "published_date": "2026-12-31",
+      "metrics": {"views": 120901, "likes": 508, "bookmarks": 1036, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "author is founder of LimestoneHQ enterprise AI implementation firm",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Claim as stated: The best automations will use less AI. Rule of thumb is to keep the model under 20% of the steps in a workflow.",
+        "Hard evidence (self-reported): on our own production PR review pipeline, five steps run and only one calls a model.",
+        "Related claims in the same post: almost zero vibe-coded ERPs (systems of record stay hand-built); computer-use screenshot agents will lose to typed APIs/MCP; flat AI subscriptions will break under background agent loops.",
+        "Author notes his own firm contracted after going AI-native under hourly billing. [from main post]",
+        "no test in source (predictions + one self-reported pipeline example)"
+      ],
+      "suggested_angle": "Counter to more agents everywhere: production value may come from shrinking the model’s share of the workflow to under 20%, with the rest in plain code and human gates."
+    }
+  ]
+}
