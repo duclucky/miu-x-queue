@@ -1,0 +1,29 @@
+{
+  "id": "20270102-0735-L1",
+  "line": "L1",
+  "generated_at_utc7": "2027-01-02T07:35:00+07:00",
+  "status": "new",
+  "items": [
+    {
+      "headline": "Claude Desktop Dec 31 config update: new @ file mentions from Drive/Box, browser cookie import, SSH startDirectory, and other admin controls for Code sessions and plugins",
+      "original_url": "https://claude.com/docs/third-party/claude-desktop/configuration-changelog",
+      "secondary_urls": ["https://claude.com/docs/cowork/changelog"],
+      "platform": "Official Docs",
+      "author": "Anthropic",
+      "published_date": "2026-12-31",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": true,
+      "self_promo_note": "Yes — author's own product (official vendor page)",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Added mcpFileMentionsEnabled (boolean, off by default): if true, users can type @ in a chat or task on their computer to reference a file from Google Drive or Box where managedMcpServers has them. What they type after @ goes to that service before they send the message. [from configuration changelog]",
+        "Added builtinBrowserDataImportEnabled (boolean, off by default): with builtinBrowserEnabled on, users can import another browser’s cookies and, from Chrome-based ones, saved site data so Claude can use those sites signed in as them (Windows: only Firefox; not available with the Enterprise Admin Console). [from configuration changelog]",
+        "sshConfigs entries can now set startDirectory: the folder on the SSH host where new Code sessions start. It begins with / or ~/. Older versions ignore it. [from configuration changelog]",
+        "builtinBrowserDefaultDomainPolicy under block: sites in builtinBrowserAllowedDomains now open for Claude even if allowedEgressHosts leaves them out. Their pages load pictures, files, and frames only from addresses that you allow. [from configuration changelog]",
+        "userPluginMarketplacesEnabled: most plugins from marketplaces that users add in the Claude tab now also run in Code sessions on the computer, unless this is false or Claude Code’s managed settings list allowed or blocked marketplaces. [from configuration changelog]"
+      ],
+      "suggested_angle": "New admin-configurable settings in Claude Desktop that let teams enable @-mentions of Drive/Box files in local chats, import browser sessions for signed-in work, and control SSH session starting folders plus plugin sync into Code."
+    }
+  ]
+}
