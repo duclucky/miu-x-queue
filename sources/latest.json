@@ -1,17 +1,81 @@
 {
-  "updated_at_utc7": "2027-01-02T12:08:31+07:00",
+  "updated_at_utc7": "2027-01-02T15:25:01+07:00",
   "window_days": 7,
-  "total_files_included": 26,
-  "total_items": 60,
+  "total_files_included": 27,
+  "total_items": 62,
   "by_line": {
     "L1": 9,
     "L2": 13,
-    "L3": 4,
+    "L3": 6,
     "L4": 9,
     "L7": 15,
     "L8": 10
   },
   "items": [
+    {
+      "headline": "ECC open-sources a full Claude Code engineering system with 72 agents, 330 skills and security hooks, hitting 333k stars",
+      "original_url": "https://x.com/claudecode84/status/2138891743370314036",
+      "secondary_urls": [
+        "https://github.com/affaan-m/ECC"
+      ],
+      "platform": "X",
+      "author": "@claudecode84",
+      "published_date": "2027-01-01",
+      "metrics": {
+        "views": 491233,
+        "likes": 3270,
+        "bookmarks": 5192,
+        "upvotes": null,
+        "stars": 333314
+      },
+      "self_promo": false,
+      "self_promo_note": "No — third-party (post by @claudecode84, not the repo owner affaan-m)",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "Anthropic-related hackathon winner open-sourced ECC as a complete AI agent engineering toolkit for Claude Code with agents, skills, commands, rules, hooks and real-world examples.",
+        "Current counts: 72 agents (planning, review, build repair, security, architecture, domain), 330 skills (TDD, security, docs, frontend, data, ML, ops), 99 commands. [from GitHub README]",
+        "Install recommended via npx ecc-universal@2.2.3 setup for guided Claude Code plugin; works with Codex, Cursor, Gemini and others via adapters; do not stack installs. [from GitHub README]",
+        "MIT licensed; last push Jan 2 2027; includes AgentShield for scanning prompts/hooks/MCP; official sources only warning against third-party mirrors. [from GitHub README]",
+        "Post claims 68 agents/286 skills/94 commands (older numbers); author is independent maintainer funded by sponsors and Pro, not Anthropic executive. [from replies / README]"
+      ],
+      "suggested_angle": "Practical way for Chinese readers to turn Claude Code or similar into a structured engineering team that plans, tests, reviews and secures code without starting from scratch each session.",
+      "source_file": "20270102-1522-L3.json",
+      "line": "L3",
+      "scout_generated_at_utc7": "2027-01-02T15:22:00+07:00"
+    },
+    {
+      "headline": "REA (Reverse Engineer Anything) becomes 3rd largest GitHub project with 520k stars, letting agents reverse-engineer apps and binaries via MCP",
+      "original_url": "https://x.com/vincent_koc/status/2137345280253292866",
+      "secondary_urls": [
+        "https://github.com/morluto/rea"
+      ],
+      "platform": "X",
+      "author": "@vincent_koc",
+      "published_date": "2026-12-28",
+      "metrics": {
+        "views": 200267,
+        "likes": 938,
+        "bookmarks": 905,
+        "upvotes": null,
+        "stars": 519916
+      },
+      "self_promo": false,
+      "self_promo_note": "No — third-party (post by @vincent_koc, not the core maintainers)",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "REA lets coding agents inspect software locally (binaries, Electron, Android, websites, firmware) and return evidence like functions, modules, network requests; setup with npx rea-agents setup.",
+        "Supports native decompilers (Hopper, Ghidra, IDA), Frida for runtime, MCP and CLI; showcases include rebuilding Notion clipboard, Aegis 2FA, games. [from GitHub README]",
+        "MIT license; 519,916 stars; last push Dec 30 2026; not archived, not a fork; Node.js required, only for software you own or are authorized to analyze. [from GitHub page and README]",
+        "Official account confirmed third largest all-time on GitHub; growing fast with local AI models. [from quoted post]",
+        "Disclaimer stresses lawful use only; no cracked tools authorized. [from GitHub README]"
+      ],
+      "suggested_angle": "For users who want their AI agent to understand and reimplement features from existing apps or binaries locally, with evidence, instead of guessing from screenshots.",
+      "source_file": "20270102-1522-L3.json",
+      "line": "L3",
+      "scout_generated_at_utc7": "2027-01-02T15:22:00+07:00"
+    },
     {
       "headline": "Ryan @WritesToProfit lays out a 9-step system for faceless X pages: AI niche interview, reverse-engineer monetization, bot research team, 30-day sprint, brand deals and email list, self-reporting $18,721 from 5 pages in 30 days",
       "original_url": "https://x.com/WritesToProfit/status/2138391931130425548",
