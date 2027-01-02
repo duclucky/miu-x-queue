@@ -1,0 +1,156 @@
+{
+  "id": "20270102-0931-L8",
+  "line": "L8",
+  "generated_at_utc7": "2027-01-02T09:31:00+07:00",
+  "status": "new",
+  "items": [
+    {
+      "headline": "Theme: design skills that give agents taste and anti-slop for websites, prototypes and UI",
+      "original_url": "https://github.com/pbakaus/impeccable",
+      "secondary_urls": [],
+      "platform": "GitHub",
+      "author": "pbakaus",
+      "published_date": "2025-11-16",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": false,
+      "self_promo_note": "",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "impeccable installs skills for polish, critique, audit and anti-slop detection with 63 deterministic rules, works with Muse and Grok Build [from GitHub README]",
+        "taste-skill gives coding agents art direction, layout, copy and browser checks for websites instead of generic AI pages [from GitHub README]",
+        "open-design is a local-first collaborative AI design workspace with skills and MCP for agents including Grok Build [from GitHub README]",
+        "huashu-design produces shippable HTML-native designs for web, App prototypes, PPTX, infographics and Xiaohongshu from one sentence [from GitHub README]",
+        "emilkowalski/skills provides animation, UI polish and design engineering skills based on Vercel and Linear experience [from GitHub README]"
+      ],
+      "suggested_angle": "Bot users can paste these links so Muse or Grok Bot designs pages and UI with better taste and fewer generic AI tells instead of cream backgrounds and pill buttons.",
+      "repos": [
+        {
+          "repo": "pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "stars": 135147,
+          "last_push": "2027-01-02",
+          "summary": "Design vocabulary for coding agents: steer, critique, audit and catch AI slop before it ships [from GitHub README]",
+          "compatibility": "Claude Code, Grok Build, Codex CLI, GitHub Copilot, Devin, Replit, Gemini CLI, OpenCode, Antigravity, Kiro, Trae, Muse and more [from GitHub README]",
+          "caveats": "No account needed; optional telemetry; npx install; design hook available on some tools [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "Leonxlnx/taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "stars": 136313,
+          "last_push": "2027-01-02",
+          "summary": "Agent skills for art direction, reference images, layout, copy and local browser checks for websites and dashboards [from GitHub README]",
+          "compatibility": "Claude Code, Codex, Pi Agent and npx skills CLI hosts [from GitHub README]",
+          "caveats": "Sponsors listed; Node 22+ and Chrome/Edge for browser checks; MIT [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "nexu-io/open-design",
+          "url": "https://github.com/nexu-io/open-design",
+          "stars": 114353,
+          "last_push": "2027-01-02",
+          "summary": "Collaborative AI design agent workspace: prototypes, motion, slides, images with skills and MCP [from GitHub README]",
+          "compatibility": "Claude Code, Codex, Cursor, DeepSeek Harness, Grok Build, OpenCode and 20+ agents via MCP or native [from GitHub README]",
+          "caveats": "Paid cloud option with plans; local Apache 2.0; BYOK possible [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "alchaincyf/huashu-design",
+          "url": "https://github.com/alchaincyf/huashu-design",
+          "stars": 33141,
+          "last_push": "2027-01-02",
+          "summary": "One-sentence to shippable design: web, App prototypes, editable PPTX, infographics, Xiaohongshu graphics, 92 style library [from GitHub README]",
+          "compatibility": "Claude Code, Cursor, Codex, DeepSeek Harness, WorkBuddy and any skills host via npx skills [from GitHub README]",
+          "caveats": "MIT; requires full skill folder not just SKILL.md; Chinese-friendly but agent-agnostic [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "emilkowalski/skills",
+          "url": "https://github.com/emilkowalski/skills",
+          "stars": 69960,
+          "last_push": "2027-01-02",
+          "summary": "Skills for designers and engineers: animation curves, UI polish, gestures, layout shifts based on Vercel/Linear experience [from GitHub README]",
+          "compatibility": "Claude Code plugin or npx skills add; any Agent Skills host [from GitHub README]",
+          "caveats": "Newsletter signup optional; skills namespaced under emil: [from GitHub README]",
+          "self_promo": false
+        }
+      ],
+      "stars_read_at_utc7": "2027-01-02T09:31:00+07:00"
+    },
+    {
+      "headline": "Theme: context window management, memory and local knowledge tools a bot user can install",
+      "original_url": "https://github.com/upstash/context7",
+      "secondary_urls": [],
+      "platform": "GitHub",
+      "author": "upstash",
+      "published_date": "2025-03-26",
+      "metrics": {"views": null, "likes": null, "bookmarks": null, "upvotes": null, "stars": null},
+      "self_promo": false,
+      "self_promo_note": "",
+      "already_covered_by_miu": false,
+      "already_covered_date": null,
+      "verified_facts": [
+        "context7 pulls up-to-date version-specific library docs and examples into the agent via CLI skills or MCP [from GitHub README]",
+        "codebase-memory-mcp builds a local persistent knowledge graph of code, docs and infrastructure for MCP queries [from GitHub README]",
+        "context-mode keeps tool outputs out of the context window in a local SQLite index, free plugin [from GitHub README]",
+        "headroom compresses tool outputs, logs and RAG chunks locally before they reach the LLM, with wrap for Grok [from GitHub README]",
+        "xerj is a local-first AI search engine and MCP server for code, docs, logs and agent memory in one Rust binary [from GitHub README]"
+      ],
+      "suggested_angle": "These keep long sessions usable by cutting token waste and giving the bot local memory or fresh docs so it does not forget or hallucinate APIs.",
+      "repos": [
+        {
+          "repo": "upstash/context7",
+          "url": "https://github.com/upstash/context7",
+          "stars": 67262,
+          "last_push": "2027-01-02",
+          "summary": "Up-to-date docs and code examples for libraries straight into coding agents [from GitHub README]",
+          "compatibility": "CLI + Skills or MCP; Cursor, Claude, ChatGPT, VS Code and many clients [from GitHub README]",
+          "caveats": "API key recommended for higher rate limits; free tier; MIT [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "DeusData/codebase-memory-mcp",
+          "url": "https://github.com/DeusData/codebase-memory-mcp",
+          "stars": 50547,
+          "last_push": "2027-01-02",
+          "summary": "Local MCP server with persistent knowledge graph for code, docs, config and infra [from GitHub README]",
+          "compatibility": "MCP clients; installer for 48 agents including Claude Code, Codex [from GitHub README]",
+          "caveats": "curl|bash or PowerShell install script; local no API key; optional CBM Lens beta [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "stars": 45651,
+          "last_push": "2027-01-02",
+          "summary": "Free local plugin that sandboxes tool output and keeps only requested parts in context [from GitHub README]",
+          "compatibility": "Claude Code, Codex, Gemini CLI, OpenCode, Pi, Copilot CLI and 11 agents [from GitHub README]",
+          "caveats": "Paid Context Mode Gateway subscription separate; ELv2 license; Node 24+ [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "headroomlabs-ai/headroom",
+          "url": "https://github.com/headroomlabs-ai/headroom",
+          "stars": 82932,
+          "last_push": "2027-01-02",
+          "summary": "Compresses tool outputs, logs, files and RAG before LLM; library, proxy, MCP and agent wrap [from GitHub README]",
+          "compatibility": "Claude Code, Codex, Grok CLI, Cursor, Copilot, OpenCode and more via wrap or MCP [from GitHub README]",
+          "caveats": "Local only, no content sent; Apache 2.0; optional enterprise [from GitHub README]",
+          "self_promo": false
+        },
+        {
+          "repo": "xerj-org/xerj",
+          "url": "https://github.com/xerj-org/xerj",
+          "stars": 27864,
+          "last_push": "2027-01-02",
+          "summary": "Local AI search engine and MCP server for code, docs, logs, agent memory with BM25 + vector [from GitHub README]",
+          "compatibility": "MCP native; Claude Code, Cursor and any MCP client; 18 harnesses [from GitHub README]",
+          "caveats": "curl | sh install; Apache 2.0; optional model download; --insecure for local [from GitHub README]",
+          "self_promo": false
+        }
+      ],
+      "stars_read_at_utc7": "2027-01-02T09:31:00+07:00"
+    }
+  ]
+}
